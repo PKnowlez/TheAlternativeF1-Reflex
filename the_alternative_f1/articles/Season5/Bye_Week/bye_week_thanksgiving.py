@@ -5,11 +5,25 @@ article = {
     "title": "What are the odds?",
     "blurb": "So you think you've got a chance to win it all? In a season unlike any other, technically you just might.",
     "content": [
-        "Historically tied to the same number of unique winners as Season 4, however in S4 it took 10 feature races and this season it only took 7. In other seasons, they have gotten to their maximum number of unique feature race winners in as little as 8 feature races (S2 and S3). Season 1 took 15 feature races.\n\nWith sprints included Season 5 has the most unique race winners with 6 different drivers winning races.",
+        "The league is 8 races into a historic 14 race season. With half of the sprint races complete and just over half of the feature races finalized, a few major trends have appeared. Historically, this season is tied with Season 4 for the number of unique feature race winners. In S4 it took 10 feature races, while this season it has only taken 7. Looking across other seasons, the league has reached maximum numbers of unique feature race winners in as little as 8 feature races (Season 2 and Season 3) and at most in 15 feature races (Season 1). With sprints included in this statistic, Season 5 has the most unique race winners with 6 different drivers winning races.",
 
-        "After 8 races the top 4 teams are spread over 71.5 points\nSeason 4 104\nSeason 3 67\nSeason 2 42\nSeason 1 230\n\nWhole field spread by 234.5\nS4 194\nS3 149\nS2 208\nS1 269\n\n327 points left for a team to score (1-2 all races and sprints + 24 bonus points)",
+        "Comparing this season to other seasons, front runners are spread in a rather standard way that has been seen before on a number of occasions. Below, is the spread for the top four teams and full field per season:",
 
-        "Down to through Mercedes, because if a team 1-2s all the races and sprints and scores the 24 bonus points they will outscore a 3-4 finish which is only 195 points, giving a spread of 132 points",
+        rx.unordered_list(
+            rx.list_item("Season 5 71.5 points and 234.5 points", margin_bottom="2"),
+            rx.list_item("Season 4 104 points and 194 points", margin_bottom="2"),
+            rx.list_item("Season 3 67 points and 149 points", margin_bottom="2"),
+            rx.list_item("Season 2 42 points and 208 points", margin_bottom="2"),
+            rx.list_item("Season 1 230 points and 269 points", margin_bottom="2"),
+            list_style_type="disc",
+            color="#E0E0E0",
+            font_size="md",
+            line_height="1.7",
+            padding_left="24px",
+            margin_bottom="4",
+        ),
+
+        "With 6 races and 3 sprints remaining, along with a number of bonus points per race, there is a total of 327 points left for a team to score (1-2 all races and sprints + 24 bonus points). Examining the standings, down through 5th place Mercedes, a team can surpass Cadillac with 1-2s in all of the remaining races and sprints (along with all 4 bonus points per race). This is because scoring a 3-4 finish is only 195 points, giving a spread of 132 points to Cadillac if they were to simply finish 3-4 for each race going forward.",
 
         rx.heading(
             "Front Runners",
