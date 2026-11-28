@@ -57,9 +57,9 @@ article = {
             font_family="Outfit",
         ),
 
-        "For Mercedes, we are teetering on the requirement of a double DNF for Cadillac per race to work. The requirement is outscoring by 21 points per race and a point per sprint.",
+        "For Mercedes, we are teetering on the requirement of a double DNF for Cadillac per race to work. The true requirement is to outscore Cadillac by 21 points per race and a point per sprint. Which, for a team with only one driver consistently racing, is an extremely challenging reality to face. It is certainly possible, however, pigs will likely fly before it happens.",
 
-        "Haas is in a similar boat, needing to outscore Cadillac by 29 points per race. This, in the most opportunistic scenarios might be a task too tall this season. But still mathematically possible, even if the Cadillac duo finishes races low in the standings each week.",
+        "Haas is in a similar boat, needing to outscore Cadillac by 29 points per race. This, in the most opportunistic scenarios, might be a task too tall this season. But still mathematically possible, even if the Cadillac duo finishes races low in the standings each week. If the Haas duo does begin to average 29 points per race, there is a real possibility that both Brently and Matthew will earn their first win during that run which would only add to this historic season even more.",
 
         rx.grid(
             zoomable_image(
@@ -149,9 +149,9 @@ article = {
             font_family="Outfit",
         ),
 
-        "Outscoring Cadillac by 38.5 points per race will allow Audi to overcome the deficit. However, this is more points than any team has scored in a single race all season with both Cadillac (Australia) and McLaren (Suzuka) scoring 37 points as a team.",
+        "Outscoring Cadillac by 38.5 points per race will allow Audi to overcome the deficit. However, this is a greater average per race than any team has scored in a single race all season with both Cadillac (Australia) and McLaren (Suzuka) scoring 37 points. While certainly not impossible, we would need to see Boz return with immaculate form and Evelo begin to cement himself as one of the greatest rookies of all time. All while still needing Cadillac to double DNF in multiple races.",
 
-        "For our last place constructor, Williams, the odds are nearly impossible. The math is still on their side but they need full league DNFs and double podiums, which means days where both drivers show up and race.",
+        "For our last place constructor, Williams, the odds are nearly impossible. The math is still on their side but they need full league DNFs and double podiums, which means days where both drivers show up and race. So far, the team's track record says 7th overall might be a major win.",
 
         rx.box(
             image_carousel(["/thealternativef1-cloudflare/Season5/Race_Recap/Spa/s4.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Suzuka/s13.png", "/thealternativef1-cloudflare/Season5/Preseason/Mexico/mex6.png", "/thealternativef1-cloudflare/Season5/Preseason/Mexico/mex7.png", "/thealternativef1-cloudflare/Season5/Preseason/Vegas/V1.png"]),
@@ -168,7 +168,7 @@ article = {
             font_family="Outfit",
         ),
 
-        "Finally, Cadillac, our current leaders, simply can allow their opponents to outscore them, on average, by the following:",
+        "Finally, Cadillac, our current leaders, simply can allow their opponents to outscore them, on average, by the following averages per race and sprint and still come away with the championship:",
 
         rx.unordered_list(
             rx.list_item("Ferrari: 5.32/race & 1.70/sprint", margin_bottom="2"),
@@ -240,6 +240,17 @@ article = {
             width="100%",
             margin_y="4",
         ),
+
+        rx.heading(
+            "Driver Championship",
+            size="4",
+            color="#00b4da",
+            margin_top="6",
+            margin_bottom="3",
+            font_family="Outfit",
+        ),
+
+        "",
     ],
     "image": "",
     "author": "A Joint Patrick & The Intern Production",
