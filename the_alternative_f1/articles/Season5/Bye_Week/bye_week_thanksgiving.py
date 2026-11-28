@@ -42,6 +42,12 @@ article = {
 
         "For Red Bull, unfortunately, the task might not be possible based on previous driver records and current streakiness. However, to make it happen, the duo needs to score 12 points more than Cadillac per race. Realistically to do this, they must average 1st and at least 2 points from their second driver with Cadillac averaging 3rd place and a DNF per race. There are other permutations of this analysis that do not require Cadillac DNFs, but realistically this is the most feasible path because of both Ferrari and McLaren gaining ground over the last few races, and Eddie's likelihood to #ThinkDifferent.",
 
+        rx.box(
+            image_carousel([]),
+            width="100%",
+            margin_y="4",
+        ),
+
         rx.heading(
             "Midfield",
             size="4",
@@ -55,6 +61,14 @@ article = {
 
         "Haas is in a similar boat, needing to outscore Cadillac by 29 points per race. This, in the most opportunistic scenarios might be a task too tall this season. But still mathematically possible, even if the Cadillac duo finishes races low in the standings each week.",
 
+        rx.grid(
+
+            columns="2",
+            spacing="3",
+            width="100%",
+            margin_y="4",
+        ),
+
         rx.heading(
             "Back Markers",
             size="4",
@@ -67,6 +81,12 @@ article = {
         "Outscoring Cadillac by 38.5 points per race will allow Audi to overcome the deficit. However, this is more points than any team has scored in a single race all season with both Cadillac (Australia) and McLaren (Suzuka) scoring 37 points as a team.",
 
         "For our last place constructor, Williams, the odds are nearly impossible. The math is still on their side but they need full league DNFs and double podiums, which means days where both drivers show up and race.",
+
+        rx.box(
+            image_carousel([]),
+            width="100%",
+            margin_y="4",
+        ),
 
         rx.heading(
             "Cadillac",
@@ -93,6 +113,14 @@ article = {
             line_height="1.7",
             padding_left="24px",
             margin_bottom="4",
+        ),
+
+        rx.grid(
+
+            columns="2",
+            spacing="3",
+            width="100%",
+            margin_y="4",
         ),
     ],
     "image": "",
