@@ -254,7 +254,9 @@ article = {
 
         "Let's start it off with a little overall analysis. You nerds are so much better than last year, or maybe way worse, not really sure. But it means that 5th place is only 56 points behind this season. Yeah, just two wins and a reasonable performance in a sprint separates Jairo and Jelly. And, the top 5 is made up of 5 different teams. Honestly gang, that is pretty lit or whatever the kids are saying today. ",
 
-        "So let's talk about Jairo. This guy...last season he was leading the league at this point. Now he is washed and in 5th. (Ok not as washed as like Patrick who isn't even in the top 5, but still washed.) And if I hear any of you say \"cap, cap, cap\" on that verdict, you can suck my ****. Ok, ok, back to how can Jairo win the championship? Yeah he probably cant. Maybe Randy can show up and murder the top 4 each race? That seems like the best choice, no cap. Or I guess, he can win out. I think that probably does it. Didn't do the math tho.",
+        "So let's talk about Jairo. This guy...last season he was leading the league at this point. Now he is washed and in 5th. (Ok not as washed as like Patrick who isn't even in the top 5, but still washed.) And if I hear any of you say \"cap, cap, cap\" on that verdict, you can suck my ****. Ok, ok, back to how can Jairo win the championship? Yeah he probably cant. Maybe Randy can show up and murder the top 4 each race? That seems like the best choice, no cap. Or I guess, he can win out. I think that probably does it. Didn't do the math tho. Let's be realistic, a podium finish gets him a sick trophy so maybe that's the real win this season.",
+
+        "So yeah, Jairo is \"in it\" but like, not really. Now Nick on the other had, is...pretty much in the same position actually. The legend himself has been stuck in no-man's land this season. Can't consistently win, can't stop yelling about the battery, and can't stop getting touched by other drivers either. Pause. Ok, so what's he possibly got? Well only about a win behind, so maybe I guess he could get all the way up and win it all. But maybe more importantly for his legacy, getting ahead of Jaden and snubbing the controllers from a podium position. Will he listen to Palpatine, \"Good! Use your aggressive feelings, boy. Let the hate flow through you,\" or will he fall to 5th and finish the lowest he ever has in league history? My vote? Oh, I am all for the antihero controller narrative personally. Let's see what happens.",
 
         "Now for each driver in the top 5 I would like to assign them a mid-season superlative. Enjoy.",
 
@@ -270,6 +272,18 @@ article = {
             line_height="1.7",
             padding_left="24px",
             margin_bottom="4",
+        ),
+
+        rx.vstack(
+            zoomable_image(
+                src="",
+                width="100%",
+                border_radius="md",
+                box_shadow="0 4px 12px rgba(0,0,0,0.3)",
+            ),
+            align_items="center",
+            width="100%",
+            margin_y="4",
         ),
     ],
     "image": "",
