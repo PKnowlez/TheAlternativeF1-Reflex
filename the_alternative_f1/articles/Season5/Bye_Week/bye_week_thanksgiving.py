@@ -62,8 +62,15 @@ article = {
         "Haas is in a similar boat, needing to outscore Cadillac by 29 points per race. This, in the most opportunistic scenarios might be a task too tall this season. But still mathematically possible, even if the Cadillac duo finishes races low in the standings each week.",
 
         rx.grid(
-
-            columns="2",
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Preseason/Vegas/V13.png",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            columns="3",
             spacing="3",
             width="100%",
             margin_y="4",
