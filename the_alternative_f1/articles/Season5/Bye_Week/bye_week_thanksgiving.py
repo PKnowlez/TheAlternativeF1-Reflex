@@ -23,7 +23,7 @@ article = {
             margin_bottom="4",
         ),
 
-        "With 6 races and 3 sprints remaining, along with a number of bonus points per race, there is a total of 327 points left for a team to score (1-2 all races and sprints + 24 bonus points). Examining the standings, down through 5th place Mercedes, a team can surpass Cadillac with 1-2s in all of the remaining races and sprints (along with all 4 bonus points per race). This is because scoring a 3-4 finish is only 195 points, giving a spread of 132 points to Cadillac if they were to simply finish 3-4 for each race going forward.",
+        "With 6 races and 3 sprints remaining, along with bonus points per race, there is a total of 327 points left for a team to score (1-2 all races and sprints + 24 bonus points). Examining the standings, down through 5th place Mercedes, a team can surpass Cadillac with 1-2s in all of the remaining races and sprints (along with all 4 bonus points per race). This is because scoring a 3-4 finish is only 195 points, giving a spread of 132 points to Cadillac if they were to simply finish 3-4 for each race going forward.",
 
         "Let's take a moment to review each team's path to victory. For the most part this will be an analytical best path to win conversation. However, The Intern has requested that they provide a lookback at a few of their favorite memes per team from this season. Additionally, for some of our beloved front running drivers, there might even be some new tomfoolery.",
 
@@ -36,7 +36,7 @@ article = {
             font_family="Outfit",
         ),
 
-        "For Ferrari, the championship is still completely in their hands. If they run the table and finish 1-2 in each race and sprint, they will win the championship. No matter what Cadillac does, including if scoring all the bonus points, Ferrari will cover. Though, a more likely path is by outscoring Cadillac by 6 points per race and by 1 point in the sprints. This is essentially placing 1st and 5th each race with one bonus point while Cadillac places 2nd and 4th with no bonus points. This means Jaden needs to come out swinging with wins and Leo needs to avoid any silly contact, spins, and penalties. If Jaden does come out with a few back-to-back wins, he would become the 6th feature race winner this season, pushing this season into the outright lead in that statistic.",
+        "For Ferrari, the championship is still completely in their hands. If they run the table and finish 1-2 in each race and sprint, they will win the championship. No matter what Cadillac does, including scoring all the bonus points, Ferrari will cover. Though, a more likely path is by outscoring Cadillac by 6 points per race and by 1 point in the sprints. This is essentially placing 1st and 5th each race with one bonus point while Cadillac places 2nd and 4th with no bonus points. This means Jaden needs to come out swinging with wins and Leo needs to avoid any silly contact, spins, and penalties. If Jaden does come out with a few wins, he would become the 6th feature race winner this season, pushing this season into the outright lead in that statistic.",
 
         "The task grows a bit for McLaren but is similarly doable by outscoring Cadillac by 11 points per race. In this scenario Cadillac would need to average 2nd and 5th while McLaren would need to average 1st and 4th. The Papaya can also run the table and take the win away from Cadillac. However, there is a bit more ambiguity in there since they are third and Ferrari still stands in their way. But 1-2 finishes more than likely score a championship for the dynamic veteran duo.",
 
@@ -59,7 +59,7 @@ article = {
 
         "For Mercedes, we are teetering on the requirement of a double DNF for Cadillac per race to work. The true requirement is to outscore Cadillac by 21 points per race and a point per sprint. Which, for a team with only one driver consistently racing, is an extremely challenging reality to face. It is certainly possible, however, pigs will likely fly before it happens.",
 
-        "Haas is in a similar boat, needing to outscore Cadillac by 29 points per race. This, in the most opportunistic scenarios, might be a task too tall this season. But still mathematically possible, even if the Cadillac duo finishes races low in the standings each week. If the Haas duo does begin to average 29 points per race, there is a real possibility that both Brently and Matthew will earn their first win during that run which would only add to this historic season even more.",
+        "Haas is in a similar boat, needing to outscore Cadillac by 29 points per race. This, in the most opportunistic scenarios, might be a task too tall this season. But still mathematically possible, even if the Cadillac duo finishes races low in the standings each week. If the Haas duo does begin to average 29 points per race, there is a real possibility that both Brently and Matthew will earn their first in season wins during that run which would only add to this historic season even more.",
 
         rx.grid(
             zoomable_image(
@@ -151,7 +151,7 @@ article = {
 
         "Outscoring Cadillac by 38.5 points per race will allow Audi to overcome the deficit. However, this is a greater average per race than any team has scored in a single race all season with both Cadillac (Australia) and McLaren (Suzuka) scoring 37 points. While certainly not impossible, we would need to see Boz return with immaculate form and Evelo begin to cement himself as one of the greatest rookies of all time. All while still needing Cadillac to double DNF in multiple races.",
 
-        "For our last place constructor, Williams, the odds are nearly impossible. The math is still on their side but they need full league DNFs and double podiums, which means days where both drivers show up and race. So far, the team's track record says 7th overall might be a major win.",
+        "For our last place constructor, Williams, the odds are nearly impossible. The math is still on their side but they need full league DNFs and double podiums, which means days where both drivers show up and race. So far, the team's track record says 7th overall might be the biggest win they can achieve.",
 
         rx.box(
             image_carousel(["/thealternativef1-cloudflare/Season5/Race_Recap/Spa/s4.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Suzuka/s13.png", "/thealternativef1-cloudflare/Season5/Preseason/Mexico/mex6.png", "/thealternativef1-cloudflare/Season5/Preseason/Mexico/mex7.png", "/thealternativef1-cloudflare/Season5/Preseason/Vegas/V1.png"]),
@@ -168,7 +168,7 @@ article = {
             font_family="Outfit",
         ),
 
-        "Finally, Cadillac, our current leaders, simply can allow their opponents to outscore them, on average, by the following averages per race and sprint and still come away with the championship:",
+        "Finally, Cadillac, our current league leaders, simply can allow their opponents to outscore them, on average, by the following averages per race and sprint and still come away with the championship:",
 
         rx.unordered_list(
             rx.list_item("Ferrari: 5.32/race & 1.70/sprint", margin_bottom="2"),
