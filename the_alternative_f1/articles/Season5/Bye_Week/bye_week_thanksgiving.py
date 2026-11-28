@@ -277,20 +277,8 @@ article = {
             padding_left="24px",
             margin_bottom="4",
         ),
-
-        rx.vstack(
-            zoomable_image(
-                src="",
-                width="100%",
-                border_radius="md",
-                box_shadow="0 4px 12px rgba(0,0,0,0.3)",
-            ),
-            align_items="center",
-            width="100%",
-            margin_y="4",
-        ),
     ],
-    "image": "",
+    "image": "/thealternativef1-cloudflare/Season5/Bye_Week/Mid-Season_Leaders.png",
     "author": "A Joint Patrick & The Intern Production",
     "date": "November 28, 2026",
     "season": 5,
