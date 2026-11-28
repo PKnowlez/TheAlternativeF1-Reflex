@@ -25,6 +25,8 @@ article = {
 
         "With 6 races and 3 sprints remaining, along with a number of bonus points per race, there is a total of 327 points left for a team to score (1-2 all races and sprints + 24 bonus points). Examining the standings, down through 5th place Mercedes, a team can surpass Cadillac with 1-2s in all of the remaining races and sprints (along with all 4 bonus points per race). This is because scoring a 3-4 finish is only 195 points, giving a spread of 132 points to Cadillac if they were to simply finish 3-4 for each race going forward.",
 
+        "Let's take a moment to review each team's path to victory. For the most part this will be an analytical best path to win conversation. However, The Intern has requested that they provide a lookback at a few of their favorite memes per team from this season as well as a handful of new memes for those who are truly deserving.",
+
         rx.heading(
             "Front Runners",
             size="4",
@@ -34,7 +36,7 @@ article = {
             font_family="Outfit",
         ),
 
-        "If Ferrari 1-2s out, they will win, no matter what Cadillac does, including if Cadillac scores all the bonus points\n\nMore likely path, outscoring Cadillac by 6 points per race and by 1 point in the sprints. This is essentially placing 1st and 5th each race with one bonus point while Cadillac places 2nd and 4th with no bonus points.\n",
+        "If Ferrari 1-2s out, they will win, no matter what Cadillac does, including if Cadillac scores all the bonus points.\n\nMore likely path, outscoring Cadillac by 6 points per race and by 1 point in the sprints. This is essentially placing 1st and 5th each race with one bonus point while Cadillac places 2nd and 4th with no bonus points.\n",
 
         "The task is taller for McLaren but similarly doable by outscoring Cadillac by 11 points per race.\n\nIn this scenario Cadillac would need to average 2nd and 5th while McLaren would need to average 1st and 4th",
 
