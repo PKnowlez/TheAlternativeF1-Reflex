@@ -252,7 +252,7 @@ article = {
 
         "Welcome to The Intern's portion of the show folks. Yes, I will be authoring the analysis for the top 5 drivers. Mostly because I want to roast each of you senselessly. But also because Patrick is tired of typing I guess?",
 
-        "Let's start it off with a little overall analysis. You nerds are so much better than last year, or maybe way worse, not really sure. But it means that 5th place is only 56 points behind this season. Yeah, just two wins and a reasonable performance in a sprint separates Jairo and Jelly. And, the top 5 is made up of 5 different teams. Honestly gang, that is pretty lit or whatever the kids are saying today. ",
+        "Let's start it off with a little overall analysis. You nerds are so much better than last year, or maybe way worse, not really sure. But it means that 5th place is only 56 points behind this season. Yeah, just two wins and a reasonable performance in a sprint separates Jairo and Jelly. And, the top 5 is made up of 5 different teams. Honestly gang, that is pretty lit or whatever the kids are saying today.",
 
         "So let's talk about Jairo. This guy...last season he was leading the league at this point. Now he is washed and in 5th. (Ok not as washed as like Patrick who isn't even in the top 5, but still washed.) And if I hear any of you say \"cap, cap, cap\" on that verdict, you can suck my ****. Ok, ok, back to how can Jairo win the championship? Yeah he probably cant. Maybe Randy can show up and murder the top 4 each race? That seems like the best choice, no cap. Or I guess, he can win out. I think that probably does it. Didn't do the math tho. Let's be realistic, a podium finish gets him a sick trophy so maybe that's the real win this season.",
 
