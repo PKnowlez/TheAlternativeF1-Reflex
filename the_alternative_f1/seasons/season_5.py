@@ -1,4 +1,5 @@
 from the_alternative_f1.constructor_colors import CONSTRUCTOR_COLORS
+from the_alternative_f1.articles.Season5.Bye_Week.bye_week_thanksgiving import article as Bye_Week_Thanksgiving_Article
 from the_alternative_f1.articles.Season5.Race_Recap.suzuka_recap import article as Suzuka_Recap_Article
 from the_alternative_f1.articles.Season5.Race_Week.suzuka_race_week import article as Suzuka_Race_Week_Article
 from the_alternative_f1.articles.Season5.Race_Recap.silverstone_race_recap import article as Silverstone_Race_Recap_Article
@@ -48,6 +49,7 @@ season = {
     "rookies": {"Grayson", "Josh C.", "Randy", "Evelo"},
 
     "articles": [
+        Bye_Week_Thanksgiving_Article,
         Suzuka_Recap_Article,
         Suzuka_Race_Week_Article,
         Silverstone_Race_Recap_Article,
