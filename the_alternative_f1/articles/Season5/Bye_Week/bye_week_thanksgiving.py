@@ -36,11 +36,11 @@ article = {
             font_family="Outfit",
         ),
 
-        "If Ferrari 1-2s out, they will win, no matter what Cadillac does, including if Cadillac scores all the bonus points.\n\nMore likely path, outscoring Cadillac by 6 points per race and by 1 point in the sprints. This is essentially placing 1st and 5th each race with one bonus point while Cadillac places 2nd and 4th with no bonus points.\n",
+        "For Ferrari, the championship is still completely in their hands. If they run the table and finish 1-2 in each race and sprint, they will win the championship. No matter what Cadillac does, including if scoring all the bonus points, Ferrari will cover. Though, a more likely path is by outscoring Cadillac by 6 points per race and by 1 point in the sprints. This is essentially placing 1st and 5th each race with one bonus point while Cadillac places 2nd and 4th with no bonus points. This means Jaden needs to come out swinging with wins and Leo needs to avoid any silly contact, spins, and penalties. If Jaden does come out with a few back-to-back wins, he would become the 6th feature race winner this season, pushing this season into the outright lead in that statistic.",
 
-        "The task is taller for McLaren but similarly doable by outscoring Cadillac by 11 points per race.\n\nIn this scenario Cadillac would need to average 2nd and 5th while McLaren would need to average 1st and 4th",
+        "The task grows a bit for McLaren but is similarly doable by outscoring Cadillac by 11 points per race. In this scenario Cadillac would need to average 2nd and 5th while McLaren would need to average 1st and 4th. The Papaya can also run the table and take the win away from Cadillac. However, there is a bit more ambiguity in there since they are third and Ferrari still stands in their way. But 1-2 finishes more than likely score a championship for the dynamic veteran duo.",
 
-        "For Red Bull the task might not be possible based on previous driver records and current streakiness. However, to make it happen, the duo needs to score 12 points more than Cadillac per race. Realistically to do this, they must average 1st and at least 2 points from their second driver with Cadillac averaging 3rd place and a DNF per race.",
+        "For Red Bull, unfortunately, the task might not be possible based on previous driver records and current streakiness. However, to make it happen, the duo needs to score 12 points more than Cadillac per race. Realistically to do this, they must average 1st and at least 2 points from their second driver with Cadillac averaging 3rd place and a DNF per race. There are other permutations of this analysis that do not require Cadillac DNFs, but realistically this is the most feasible path because of both Ferrari and McLaren gaining ground over the last few races, and Eddie's likelihood to #ThinkDifferent.",
 
         rx.heading(
             "Midfield",
