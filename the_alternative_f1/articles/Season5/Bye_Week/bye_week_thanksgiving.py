@@ -25,7 +25,7 @@ article = {
 
         "With 6 races and 3 sprints remaining, along with a number of bonus points per race, there is a total of 327 points left for a team to score (1-2 all races and sprints + 24 bonus points). Examining the standings, down through 5th place Mercedes, a team can surpass Cadillac with 1-2s in all of the remaining races and sprints (along with all 4 bonus points per race). This is because scoring a 3-4 finish is only 195 points, giving a spread of 132 points to Cadillac if they were to simply finish 3-4 for each race going forward.",
 
-        "Let's take a moment to review each team's path to victory. For the most part this will be an analytical best path to win conversation. However, The Intern has requested that they provide a lookback at a few of their favorite memes per team from this season as well as a handful of new memes for those who are truly deserving.",
+        "Let's take a moment to review each team's path to victory. For the most part this will be an analytical best path to win conversation. However, The Intern has requested that they provide a lookback at a few of their favorite memes per team from this season. Additionally, for some of our beloved front running drivers, there might even be some new tomfoolery.",
 
         rx.heading(
             "Front Runners",
@@ -43,7 +43,7 @@ article = {
         "For Red Bull, unfortunately, the task might not be possible based on previous driver records and current streakiness. However, to make it happen, the duo needs to score 12 points more than Cadillac per race. Realistically to do this, they must average 1st and at least 2 points from their second driver with Cadillac averaging 3rd place and a DNF per race. There are other permutations of this analysis that do not require Cadillac DNFs, but realistically this is the most feasible path because of both Ferrari and McLaren gaining ground over the last few races, and Eddie's likelihood to #ThinkDifferent.",
 
         rx.box(
-            image_carousel(["/thealternativef1-cloudflare/Season5/Race_Recap/Brazil/b5.gif", "/thealternativef1-cloudflare/Season5/Race_Recap/Brazil/b6.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Brazil/br1.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Brazil/br10.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Imola/i2.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Imola/i9.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Miami/m4.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Monza/m4.gif", "/thealternativef1-cloudflare/Season5/Race_Recap/Silverstone/s4.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Silverstone/s1.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Spa/s2.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Spa/s3.gif", "/thealternativef1-cloudflare/Season5/Race_Recap/Spa/s7.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Suzuka/s5.gif"]),
+            image_carousel(["/thealternativef1-cloudflare/Season5/Race_Recap/Brazil/b6.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Brazil/b5.gif", "/thealternativef1-cloudflare/Season5/Race_Recap/Brazil/br1.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Imola/i2.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Brazil/br10.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Silverstone/s4.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Imola/i9.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Miami/m4.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Monza/m4.gif", "/thealternativef1-cloudflare/Season5/Race_Recap/Silverstone/s1.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Spa/s2.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Spa/s3.gif", "/thealternativef1-cloudflare/Season5/Race_Recap/Spa/s7.png", "/thealternativef1-cloudflare/Season5/Race_Recap/Suzuka/s5.gif"]),
             width="100%",
             margin_y="4",
         ),
@@ -127,7 +127,7 @@ article = {
                 border_radius="md",
             ),
             zoomable_image(
-                src="/thealternativef1-cloudflare/Season5/Race_Recap/Suzuka/s10.png",
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Brazil/br8.png",
                 width="100%",
                 height="auto",
                 object_fit="contain",
@@ -197,6 +197,38 @@ article = {
             ),
             zoomable_image(
                 src="/thealternativef1-cloudflare/Season5/Race_Recap/Australia/a5.gif",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Preseason/Vegas/V16.png",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Spa/s5.png",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Spa/s8.png",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Imola/i5.png",
                 width="100%",
                 height="auto",
                 object_fit="contain",
