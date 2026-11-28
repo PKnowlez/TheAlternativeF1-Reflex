@@ -18,6 +18,30 @@ article = {
         "For Red Bull the task might not be possible based on previous driver records and current streakiness. However, to make it happen, the duo needs to score 12 points more than Cadillac per race. Realistically to do this, they must average 1st and at least 2 points from their second driver with Cadillac averaging 3rd place and a DNF per race.",
 
         "For Mercedes, we are teetering on the requirement of a double DNF for Cadillac per race to work. The requirement is outscoring by 21 points per race and a point per sprint.",
+
+        "Haas is in a similar boat, needing to outscore Cadillac by 29 points per race. This, in the most opportunistic scenarios might be a task too tall this season. But still mathematically possible, even if the Cadillac duo finishes races low in the standings each week.",
+
+        "Outscoring Cadillac by 38.5 points per race will allow Audi to overcome the deficit. However, this is more points than any team has scored in a single race all season with both Cadillac (Australia) and McLaren (Suzuka) scoring 37 points as a team.",
+
+        "For our last place constructor, Williams, the odds are nearly impossible. The math is still on their side but they need full league DNFs and double podiums, which means days where both drivers show up and race.",
+
+        "Finally, Cadillac, our current leaders, simply can allow their opponents to outscore them, on average, by the following:",
+
+        rx.unordered_list(
+            rx.list_item("Ferrari: 5.32/race & 1.70/sprint", margin_bottom="2"),
+            rx.list_item("McLaren: 9.34/race & 2.98/sprint", margin_bottom="2"),
+            rx.list_item("Red Bull: 10.28/race & 3.28/sprint", margin_bottom="2"),
+            rx.list_item("Mercedes: 18.40/race & 5.87/sprint", margin_bottom="2"),
+            rx.list_item("Haas: 25.08/race & 8.00/sprint", margin_bottom="2"),
+            rx.list_item("Audi: 33.13/race & 10.57/sprint", margin_bottom="2"),
+            rx.list_item("Williams: 33.70/race & 10.76/sprint", margin_bottom="2"),
+            list_style_type="disc",
+            color="#E0E0E0",
+            font_size="md",
+            line_height="1.7",
+            padding_left="24px",
+            margin_bottom="4",
+        ),
     ],
     "image": "",
     "author": "A Joint Patrick & The Intern Production",
