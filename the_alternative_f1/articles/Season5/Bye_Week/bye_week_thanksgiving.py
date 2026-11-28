@@ -5,7 +5,7 @@ article = {
     "title": "What are the odds?",
     "blurb": "So you think you've got a chance to win it all? In a season unlike any other, technically you just might.",
     "content": [
-        "The league is 8 races into a historic 14 race season. With half of the sprint races complete and just over half of the feature races finalized, a few major trends have appeared. Historically, this season is tied with Season 4 for the number of unique feature race winners. In S4 it took 10 feature races, while this season it has only taken 7. Looking across other seasons, the league has reached maximum numbers of unique feature race winners in as little as 8 feature races (Season 2 and Season 3) and at most in 15 feature races (Season 1). With sprints included in this statistic, Season 5 has the most unique race winners with 6 different drivers winning races.",
+        "The league is 8 races into a historic 14 race season. With half of the sprint races complete and just over half of the feature races finalized, a few major trends have appeared. Historically, this season is tied with Season 4 for the number of unique feature race winners. In Season 4 it took 10 feature races, while this season it has only taken 7. Looking across other seasons, the league has reached maximum numbers of unique feature race winners in as little as 8 feature races (Season 2 and Season 3) and at most in 15 feature races (Season 1). With sprints included in this statistic, Season 5 has the most unique race winners with 6 different drivers winning races. This helps explain one trend this season has been holding to: Season 5 is clearly the season with the most driver and team parity the league has seen in some time.",
 
         "Comparing this season to other seasons, front runners are spread in a rather standard way that has been seen before on a number of occasions. Below, is the spread for the top four teams and full field per season:",
 
@@ -235,7 +235,7 @@ article = {
                 display="block",
                 border_radius="md",
             ),
-            columns="2",
+            columns="3",
             spacing="3",
             width="100%",
             margin_y="4",
