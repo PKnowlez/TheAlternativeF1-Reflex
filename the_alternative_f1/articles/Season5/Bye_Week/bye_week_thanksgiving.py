@@ -250,10 +250,30 @@ article = {
             font_family="Outfit",
         ),
 
-        "",
+        "Welcome to The Intern's portion of the show folks. Yes, I will be authoring the analysis for the top 5 drivers. Mostly because I want to roast each of you senselessly. But also because Patrick is tired of typing I guess?",
+
+        "Let's start it off with a little overall analysis. You nerds are so much better than last year, or maybe way worse, not really sure. But it means that 5th place is only 56 points behind this season. Yeah, just two wins and a reasonable performance in a sprint separates Jairo and Jelly. And, the top 5 is made up of 5 different teams. Honestly gang, that is pretty lit or whatever the kids are saying today. ",
+
+        "So let's talk about Jairo. This guy...last season he was leading the league at this point. Now he is washed and in 5th. (Ok not as washed as like Patrick who isn't even in the top 5, but still washed.) And if I hear any of you say \"cap, cap, cap\" on that verdict, you can suck my ****. Ok, ok, back to how can Jairo win the championship? Yeah he probably cant. Maybe Randy can show up and murder the top 4 each race? That seems like the best choice, no cap. Or I guess, he can win out. I think that probably does it. Didn't do the math tho.",
+
+        "Now for each driver in the top 5 I would like to assign them a mid-season superlative. Enjoy.",
+
+        rx.unordered_list(
+            rx.list_item("Jelly: Sophomore Standout", margin_bottom="2"),
+            rx.list_item("Joshua: Reckless Racer", margin_bottom="2"),
+            rx.list_item("Jaden: Winless Wonder", margin_bottom="2"),
+            rx.list_item("Nick: Ancient Antihero", margin_bottom="2"),
+            rx.list_item("Jairo: Washed What-If", margin_bottom="2"),
+            list_style_type="disc",
+            color="#E0E0E0",
+            font_size="md",
+            line_height="1.7",
+            padding_left="24px",
+            margin_bottom="4",
+        ),
     ],
     "image": "",
     "author": "A Joint Patrick & The Intern Production",
-    "date": "November 25, 2026",
+    "date": "November 28, 2026",
     "season": 5,
 }
