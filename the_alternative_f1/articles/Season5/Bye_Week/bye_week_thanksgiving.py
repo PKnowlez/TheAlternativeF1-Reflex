@@ -258,6 +258,10 @@ article = {
 
         "So yeah, Jairo is \"in it\" but like, not really. Now Nick on the other had, is...pretty much in the same position actually. The legend himself has been stuck in no-man's land this season. Can't consistently win, can't stop yelling about the battery, and can't stop getting touched by other drivers either. Pause. Ok, so what's he possibly got? Well only about a win behind, so maybe I guess he could get all the way up and win it all. But maybe more importantly for his legacy, getting ahead of Jaden and snubbing the controllers from a podium position. Will he listen to Palpatine, \"Good! Use your aggressive feelings, boy. Let the hate flow through you,\" or will he fall to 5th and finish the lowest he ever has in league history? My vote? Oh, I am all for the antihero controller narrative personally. Let's see what happens.",
 
+        "Ok, ok, ok, we are in the top 3 now. So let's get serious. Joshua likes racing by running into people. Jaden likes waiting for those two in the front to crash, and that Jelly guy, well he's apparently fast even though last season he wasn't? Someone check if his controller is in use or not. You know what, maybe all three of the top drivers are on controllers. Oh, wait, I said I was gonna get serious, lemme lock-in for a moment.",
+
+        "Really, if any of the top 5 run the table, they will take home the championship. Well, except Jairo. He needs one Jelly DNF to make it possible. So really, it is anyone's championship right now. But will the second half of the season yield the same drama we saw in the first? Probably, these \"drivers,\" if we can even call them that, can't help but break simple racing rules. For Jelly that means, stay ahead and stay clean. For Joshua it means, quit running into people. For Jaden it means finding new ways to get by the others to finally secure a win. For Nick, it might mean letting the rage fuel him. And finally, for Jairo, it probably means some needed luck and a new record breaking win streak.",
+
         "Now for each driver in the top 5 I would like to assign them a mid-season superlative. Enjoy.",
 
         rx.unordered_list(
