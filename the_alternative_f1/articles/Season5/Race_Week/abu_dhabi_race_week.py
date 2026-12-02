@@ -13,7 +13,7 @@ article = {
 
         rx.vstack(
             zoomable_image(
-                src="",
+                src="/thealternativef1-cloudflare/Season5/Race_Week/42862.png",
                 width="100%",
                 border_radius="md",
                 box_shadow="0 4px 12px rgba(0,0,0,0.3)",
@@ -34,7 +34,7 @@ article = {
 
         "Haas' veteran driver Brently has begun serious negotiations with FOM for rights to broadcasts going forward. So much so he has pulled himself from the race today as well as potentially the next two coming races. This opens an opportunity for the rumored return of Erick Tavera as a reserve driver sub. However, his personal commitments have ruled him out for a race tonight.",
     ],
-    "image": "",
+    "image": "/thealternativef1-cloudflare/Season5/Race_Week/42863.jpg",
     "author": "Patrick",
     "date": "December 2, 2026",
     "season": 5,
