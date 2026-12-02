@@ -9,6 +9,8 @@ article = {
 
         "So what exactly does Abu Dhabi bring as a challenge? Predominantly, tight and technical overtaking zones at the end of enormous straights. All of this is paired with the potential for high tire degradation. Meaning we may see two stops and bold one stops throughout the field. With a number of straight modes and heavy braking zones along with sweepers, the circuit will suit drivers who can remain clean side to side during an overtake. Straights pose opportunities for overtakes but battery tactics may limit the options mid-straight.",
 
+        "The most interesting overtake available is into Turn 1. Because the start/finish straight is so short and the first turn is a medium speed corner, it will require being next to one another prior to entering the corner. However, the overtake will likely not be complete until the drivers make it through turns 2 and 3 where the outside driver has to opportunity to close the door after the first turn.",
+
         rx.vstack(
             zoomable_image(
                 src="",
