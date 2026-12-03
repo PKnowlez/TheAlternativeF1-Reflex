@@ -34,7 +34,18 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python precompute_cache.py
+        run: |
+          set -euo pipefail
+          python precompute_cache.py
+          for f in \
+            the_alternative_f1/seasons/calculations_cache.pickle \
+            the_alternative_f1/all_time_stats/detailed_cache.pickle \
+            the_alternative_f1/all_time_stats/functions_cache.pickle \
+            the_alternative_f1/all_time_stats/map_cache.pickle \
+            the_alternative_f1/all_time_stats/summary_cache.pickle \
+            the_alternative_f1/all_time_stats/network_cache.pickle; do
+            test -s "$f"
+          done
 
       - name: Deploy to Reflex Cloud
         env:

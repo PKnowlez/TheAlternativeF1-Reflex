@@ -24,7 +24,19 @@ def main():
     print("STARTING LOCAL LEAGUE DATA PRECOMPUTATION & CACHING")
     print("=" * 70)
 
-    # 0. Flush any stale in-memory or on-disk caches
+    # 0. Flush any stale in-memory or on-disk caches before importing cached modules
+    stale_pickles = [
+        Path("the_alternative_f1/seasons/calculations_cache.pickle"),
+        Path("the_alternative_f1/all_time_stats/detailed_cache.pickle"),
+        Path("the_alternative_f1/all_time_stats/functions_cache.pickle"),
+        Path("the_alternative_f1/all_time_stats/map_cache.pickle"),
+        Path("the_alternative_f1/all_time_stats/summary_cache.pickle"),
+        Path("the_alternative_f1/all_time_stats/network_cache.pickle"),
+    ]
+    for p in stale_pickles:
+        if p.exists():
+            p.unlink()
+
     from the_alternative_f1.all_time_stats.Functions import clear_excel_cache
     from the_alternative_f1.seasons.Calculations import clear_calculations_cache, Calculations, save_calculations_cache
     from the_alternative_f1.all_time_stats.DetailedAllTime import clear_detailed_cache

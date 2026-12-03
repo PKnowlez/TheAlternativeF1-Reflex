@@ -167,6 +167,30 @@
         "Red Bull": 19.5,
         "Williams": 1.5
       }
+    },
+    "Bahrain Sprint": {
+      "season": 5,
+      "next_race": "Bahrain Sprint",
+      "next_main_race": "Bahrain",
+      "expected_winner": "Cadillac",
+      "expected_winner_prob": 52.6,
+      "expected_highest_score_team": "Cadillac",
+      "expected_highest_score_pts": 44,
+      "expected_podium": [
+        "Cadillac",
+        "McLaren",
+        "Ferrari"
+      ],
+      "expected_points_lines": {
+        "Audi": 2.5,
+        "Cadillac": 43.5,
+        "Ferrari": 21.5,
+        "Haas": 9.0,
+        "McLaren": 38.5,
+        "Mercedes": 4.5,
+        "Red Bull": 23.0,
+        "Williams": 2.5
+      }
     }
   },
   "4": {
