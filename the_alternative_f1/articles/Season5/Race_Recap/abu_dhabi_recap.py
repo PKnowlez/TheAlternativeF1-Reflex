@@ -15,7 +15,7 @@ article = {
             margin_y="4",
         ),
 
-        "",
+        "Ok so qualifying was hectic. But the race brought the real action. And for Bernd's biggest fans, don't worry that guy is definitely still employed by this league. Safety cars, Joshua's negative IQ tire strategy, Jelly and Nick beef, Newman with a rocketship, Randy in AI mode, oh and a whole lot of silence because king talker Eddie couldn't be bothered to hangout with the league.",
 
         rx.grid(
             zoomable_image(
