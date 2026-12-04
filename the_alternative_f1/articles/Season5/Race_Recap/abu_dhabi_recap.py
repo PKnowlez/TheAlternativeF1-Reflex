@@ -19,7 +19,7 @@ article = {
 
         "So yeah, yeah, yeah, Jairo won and Joshua couldn't convert another pole. Real talk, he's turning into the Lando Norris of this league. If he didn't have that one championship, dare I say, the George Russell of the league. But enough dragging that Joshua guy through the mud, for like two sentences. Nick hit Jelly or maybe Jelly reversed into Nick. Newman flew up the field, illegally apparently #penalties and Evelo's pace is only growing. Ok back to the Joshua slander. Little bro decided to go medium to medium tire swap in a one stop race. No cap, my dog would know better.",
 
-        "I should stop slamming this guy. Lemme glaze Jaden for a second. Homie defended Newman who was going a second faster a lap for literally forever. Now who knows what the hell his teammate was doing though. Fell off in quali and was just duking it out with the back field for most of the race.",
+        "I should stop slamming this guy. Lemme glaze Jaden for a second. Homie defended Newman who was going a second faster per lap for literally forever. Now who knows what the hell his teammate was doing though. Fell off in quali and was just duking it out with the back field for most of the race.",
 
         rx.grid(
             zoomable_image(
