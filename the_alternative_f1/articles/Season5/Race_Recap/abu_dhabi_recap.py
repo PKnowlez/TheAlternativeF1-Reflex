@@ -108,6 +108,8 @@ article = {
             margin_y="4",
         ),
 
+        "And now, it's time for me to bow out. The chuds over at ye 'ole dumbass maFIA have things to say I guess. Stay whimsical loyal readers.",
+
         rx.box(
             rx.heading(
                 "Safety Car Protocol Reminder",
