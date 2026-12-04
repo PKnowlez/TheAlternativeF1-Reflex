@@ -111,98 +111,142 @@ article = {
         "And now, it's time for me to bow out. The chuds over at ye 'ole dumbass maFIA have things to say I guess. Stay whimsical loyal readers.",
 
         rx.box(
-            rx.heading(
-                "Safety Car Protocol Reminder",
-                size="4",
-                color="black",
-                margin_top="0",
-                margin_bottom="1rem",
-                font_family="Outfit",
-            ),
-            rx.text(
-                "Upon review of the race replays due to an informal petition by McLaren Racing, the FIA has concluded a general review of Safety Car Driver Protocol. The findings include:",
-                color="black",
-                font_weight="600",
-                font_size="sm",
-            ),
-            rx.unordered_list(
-                rx.list_item(
-                    "Drivers in the front of the field have shown moments of variable speed rather than consistent speed."
+            rx.vstack(
+                rx.heading(
+                    "Safety Car Protocol Reminder",
+                    font_size="xl",
+                    font_weight="bold",
+                    color="black",
+                    flex="1",
                 ),
-                rx.list_item(
-                    "Drivers in the first two positions should continue to call out slowdowns, this was done well during the race."
+                rx.text(
+                    "For Immediate Release\nOfficial FIA Communication\n2026 Abu Dhabi - Safety Car Protocol Infringement",
+                    color="#555555",
+                    font_size="md",
+                    line_height="1.6",
+                    white_space="pre-line",
                 ),
-                rx.list_item(
-                    "Drivers trailing must maintain a safe distance."
+                rx.divider(border_color="#363635", margin_y="3", width="100%"),
+                rx.text(
+                    "Upon review of the race replays due to an informal petition by McLaren Racing, the FIA has concluded a general review of Safety Car Driver Protocol. The findings include:",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
                 ),
-                list_style_type="disc",
-                color="black",
-                font_size="md",
-                line_height="1.6",
-                padding_left="16px",
-                margin_bottom="2",
-            ),
-            rx.text(
-                "These findings were predominantly based on the incident with Cadillac driver Jelly and McLaren drive Nick, where an unexpected change in pace caused repairable damage.",
-                color="black",
-                font_weight="600",
-                font_size="sm",
+                rx.unordered_list(
+                    rx.list_item("Drivers in the front of the field have shown moments of variable speed rather than consistent speed."),
+                    rx.list_item("Drivers in the first two positions should continue to call out slowdowns, this was done well during the race."),
+                    rx.list_item("Drivers trailing must maintain a safe distance."),
+                    list_style_type="disc",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
+                    padding_left="16px",
+                    margin_bottom="2",
+                ),
+                rx.text(
+                    "These findings were predominantly based on the incident with Cadillac driver Jelly and McLaren drive Nick, where an unexpected change in pace caused repairable damage.",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
+                ),
+                rx.divider(border_color="#363635", margin_y="3", width="100%"),
+                rx.text(
+                    "THE ALTERNATIVE F1 LEAGUE",
+                    color="black",
+                    font_weight="bold",
+                    font_size="md",
+                    line_height="0.5",
+                ),
+                rx.text(
+                    "Where racing meets integrity and fair competition.",
+                    color="#555555",
+                    font_style="italic",
+                    font_size="md",
+                    line_height="0.5",
+                ),
+                spacing="3",
+                align_items="start",
+                width="100%",
             ),
             bg="white",
             padding="20px",
-            border_radius="2px",
+            border_radius="4px",
             border="1px solid #E0E0E0",
+            border_left="4px solid #00b4da",
+            font_family="sans-serif",
+            margin_y="6",
             width="100%",
-            margin_y="16px",
         ),
 
         rx.box(
-            rx.heading(
-                "Sprint Race Format Change",
-                size="4",
-                color="black",
-                margin_top="0",
-                margin_bottom="1rem",
-                font_family="Outfit",
-            ),
-            rx.text(
-                "Upon conclusion of an open F2 vehicle testing session, the FIA has determined the vehicles meet safety requirements required to host official Sprint Races. Going forward, F2 cars will be used for the remaining Sprint Races of the league's fifth season. Prior to the race in Bahrain, teams and drivers will have the option to ratify the new regulations associated with running the F2 cars in official capacity. The expected regulations include:",
-                color="black",
-                font_weight="600",
-                font_size="sm",
-            ),
-            rx.unordered_list(
-                rx.list_item(
-                    "Equal Performance and Fixed Setups (no custom setups or tire strategies)"
+            rx.vstack(
+                rx.heading(
+                    "Sprint Race Format Change",
+                    font_size="xl",
+                    font_weight="bold",
+                    color="black",
+                    flex="1",
                 ),
-                rx.list_item(
-                    "Feature Race format of \"Long\" duration"
+                rx.text(
+                    "For Immediate Release\nOfficial FIA Communication\nF2 Car Utilization in Sprint Races",
+                    color="#555555",
+                    font_size="md",
+                    line_height="1.6",
+                    white_space="pre-line",
                 ),
-                rx.list_item(
-                    "Cockpit view forced"
+                rx.divider(border_color="#363635", margin_y="3", width="100%"),
+                rx.text(
+                    "Upon conclusion of an open F2 vehicle testing session, the FIA has determined the vehicles meet safety requirements required to host official Sprint Races. Going forward, F2 cars will be used for the remaining Sprint Races of the league's fifth season. Prior to the race in Bahrain, teams and drivers will have the option to ratify the new regulations associated with running the F2 cars in official capacity. The expected regulations include:",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
                 ),
-                rx.list_item(
-                    "Standard F2 Qualifying Session (single session)"
+                rx.unordered_list(
+                    rx.list_item("Equal Performance and Fixed Setups (no custom setups or tire strategies)"),
+                    rx.list_item("Feature Race format of \"Long\" duration"),
+                    rx.list_item("Cockpit view forced"),
+                    rx.list_item("Standard F2 Qualifying Session (single session)"),
+                    list_style_type="disc",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
+                    padding_left="16px",
+                    margin_bottom="2",
                 ),
-                list_style_type="disc",
-                color="black",
-                font_size="md",
-                line_height="1.6",
-                padding_left="16px",
-                margin_bottom="2",
-            ),
-            rx.text(
-                "If regulations are not otherwise defined, the current league regulations will be used. This includes, but is not limited to, examples such as simulation damage rate and simulation car damage.",
-                color="black",
-                font_weight="600",
-                font_size="sm",
+                rx.text(
+                    "If regulations are not otherwise defined, the current league regulations will be used. This includes, but is not limited to, examples such as simulation damage rate and simulation car damage.",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
+                ),
+                rx.divider(border_color="#363635", margin_y="3", width="100%"),
+                rx.text(
+                    "THE ALTERNATIVE F1 LEAGUE",
+                    color="black",
+                    font_weight="bold",
+                    font_size="md",
+                    line_height="0.5",
+                ),
+                rx.text(
+                    "Where racing meets integrity and fair competition.",
+                    color="#555555",
+                    font_style="italic",
+                    font_size="md",
+                    line_height="0.5",
+                ),
+                spacing="3",
+                align_items="start",
+                width="100%",
             ),
             bg="white",
             padding="20px",
-            border_radius="2px",
+            border_radius="4px",
             border="1px solid #E0E0E0",
+            border_left="4px solid #00b4da",
+            font_family="sans-serif",
+            margin_y="6",
             width="100%",
-            margin_y="16px",
         ),
     ],
     "image": "/thealternativef1-cloudflare/Season5/Race_Recap/Abu Dhabi/42974.jpg",
