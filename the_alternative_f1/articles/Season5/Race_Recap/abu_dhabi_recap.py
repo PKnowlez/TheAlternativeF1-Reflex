@@ -114,7 +114,7 @@ article = {
                 font_family="Outfit",
             ),
             rx.text(
-                "",
+                "Upon review of the race replays, and by informal petition by McLaren Racing, the FIA has concluded a general review of Safety Car Driver Protocol. The findings include:\n- drivers in the front of the field have shown moments of variable speed rather than consistent speed\n- drivers in the first two positions should continue to call out slowdowns\n- drivers trailing must maintain a safe distance\n\nThese findings were predominantly based on the incident with Cadillac driver Jelly and McLaren drive Nick, where an unexpected change in pace caused repairable damage.",
                 color="black",
                 font_weight="600",
                 font_size="sm",
@@ -152,7 +152,7 @@ article = {
     ],
     "image": "/thealternativef1-cloudflare/Season5/Race_Recap/Abu Dhabi/42974.jpg",
     "author": "The Intern",
-    "date": "December 3, 2026",
+    "date": "December 4, 2026",
     "season": 5,
     "fia": True,
 }
