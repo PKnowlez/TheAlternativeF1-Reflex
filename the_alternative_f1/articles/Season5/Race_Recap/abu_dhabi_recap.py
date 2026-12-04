@@ -137,7 +137,7 @@ article = {
                 font_family="Outfit",
             ),
             rx.text(
-                "",
+                "Upon conclusion of an open F2 vehicle testing session, the FIA has determined the vehicles meet safety requirements required to host official Sprint Races. Going forward, F2 cars will be used for the remaining Sprint Races of the league's fifth season. Prior to the race in Bahrain, teams and drivers will have the option to ratify the new regulations associated with running the F2 cars in official capacity. The expected regulations include:\n- Equal Performance and Fixed Setups (no custom setups or tire strategies)\n- Feature Race format of \"Long\" duration\n- Cockpit view forced\n- Standard F2 Qualifying Session (single session)\n\nIf regulations are not otherwise defined, the current league regulations will be used. This includes, but is not limited to, examples such as simulation damage rate and simulation car damage.",
                 color="black",
                 font_weight="600",
                 font_size="sm",
