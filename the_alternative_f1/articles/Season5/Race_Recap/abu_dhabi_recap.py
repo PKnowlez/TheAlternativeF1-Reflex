@@ -189,7 +189,7 @@ article = {
                     flex="1",
                 ),
                 rx.text(
-                    "For Immediate Release\nOfficial FIA Communication\nF2 Car Utilization in Sprint Races",
+                    "For Immediate Release\nOfficial FIA Communication\nF2 Car Sprint Race Utilization",
                     color="#555555",
                     font_size="md",
                     line_height="1.6",
