@@ -17,8 +17,6 @@ article = {
 
         "",
 
-        "",
-
         rx.grid(
             zoomable_image(
                 src="/thealternativef1-cloudflare/Season5/Race_Recap/Abu Dhabi/Screenshot_2026-12-04_8.41.30_AM.png",
@@ -105,9 +103,56 @@ article = {
             width="100%",
             margin_y="4",
         ),
+
+        rx.box(
+            rx.heading(
+                "Safety Car Protocol Reminder",
+                size="4",
+                color="black",
+                margin_top="0",
+                margin_bottom="1rem",
+                font_family="Outfit",
+            ),
+            rx.text(
+                "",
+                color="black",
+                font_weight="600",
+                font_size="sm",
+            ),
+            bg="white",
+            padding="20px",
+            border_radius="2px",
+            border="1px solid #E0E0E0",
+            width="100%",
+            margin_y="16px",
+        ),
+
+        rx.box(
+            rx.heading(
+                "Sprint Race Format Change",
+                size="4",
+                color="black",
+                margin_top="0",
+                margin_bottom="1rem",
+                font_family="Outfit",
+            ),
+            rx.text(
+                "",
+                color="black",
+                font_weight="600",
+                font_size="sm",
+            ),
+            bg="white",
+            padding="20px",
+            border_radius="2px",
+            border="1px solid #E0E0E0",
+            width="100%",
+            margin_y="16px",
+        ),
     ],
     "image": "/thealternativef1-cloudflare/Season5/Race_Recap/Abu Dhabi/42974.jpg",
     "author": "The Intern",
     "date": "December 3, 2026",
     "season": 5,
+    "fia": True,
 }
