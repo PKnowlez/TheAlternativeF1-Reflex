@@ -120,7 +120,30 @@ article = {
                 font_family="Outfit",
             ),
             rx.text(
-                "Upon review of the race replays, and by informal petition by McLaren Racing, the FIA has concluded a general review of Safety Car Driver Protocol. The findings include:\n- drivers in the front of the field have shown moments of variable speed rather than consistent speed\n- drivers in the first two positions should continue to call out slowdowns\n- drivers trailing must maintain a safe distance\n\nThese findings were predominantly based on the incident with Cadillac driver Jelly and McLaren drive Nick, where an unexpected change in pace caused repairable damage.",
+                "Upon review of the race replays due to an informal petition by McLaren Racing, the FIA has concluded a general review of Safety Car Driver Protocol. The findings include:",
+                color="black",
+                font_weight="600",
+                font_size="sm",
+            ),
+            rx.unordered_list(
+                rx.list_item(
+                    "Drivers in the front of the field have shown moments of variable speed rather than consistent speed."
+                ),
+                rx.list_item(
+                    "Drivers in the first two positions should continue to call out slowdowns, this was done well during the race."
+                ),
+                rx.list_item(
+                    "Drivers trailing must maintain a safe distance."
+                ),
+                list_style_type="disc",
+                color="black",
+                font_size="md",
+                line_height="1.6",
+                padding_left="16px",
+                margin_bottom="2",
+            ),
+            rx.text(
+                "These findings were predominantly based on the incident with Cadillac driver Jelly and McLaren drive Nick, where an unexpected change in pace caused repairable damage.",
                 color="black",
                 font_weight="600",
                 font_size="sm",
@@ -143,7 +166,33 @@ article = {
                 font_family="Outfit",
             ),
             rx.text(
-                "Upon conclusion of an open F2 vehicle testing session, the FIA has determined the vehicles meet safety requirements required to host official Sprint Races. Going forward, F2 cars will be used for the remaining Sprint Races of the league's fifth season. Prior to the race in Bahrain, teams and drivers will have the option to ratify the new regulations associated with running the F2 cars in official capacity. The expected regulations include:\n- Equal Performance and Fixed Setups (no custom setups or tire strategies)\n- Feature Race format of \"Long\" duration\n- Cockpit view forced\n- Standard F2 Qualifying Session (single session)\n\nIf regulations are not otherwise defined, the current league regulations will be used. This includes, but is not limited to, examples such as simulation damage rate and simulation car damage.",
+                "Upon conclusion of an open F2 vehicle testing session, the FIA has determined the vehicles meet safety requirements required to host official Sprint Races. Going forward, F2 cars will be used for the remaining Sprint Races of the league's fifth season. Prior to the race in Bahrain, teams and drivers will have the option to ratify the new regulations associated with running the F2 cars in official capacity. The expected regulations include:",
+                color="black",
+                font_weight="600",
+                font_size="sm",
+            ),
+            rx.unordered_list(
+                rx.list_item(
+                    "Equal Performance and Fixed Setups (no custom setups or tire strategies)"
+                ),
+                rx.list_item(
+                    "Feature Race format of \"Long\" duration"
+                ),
+                rx.list_item(
+                    "Cockpit view forced"
+                ),
+                rx.list_item(
+                    "Standard F2 Qualifying Session (single session)"
+                ),
+                list_style_type="disc",
+                color="black",
+                font_size="md",
+                line_height="1.6",
+                padding_left="16px",
+                margin_bottom="2",
+            ),
+            rx.text(
+                "If regulations are not otherwise defined, the current league regulations will be used. This includes, but is not limited to, examples such as simulation damage rate and simulation car damage.",
                 color="black",
                 font_weight="600",
                 font_size="sm",
