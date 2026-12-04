@@ -204,7 +204,7 @@ article = {
                 ),
                 rx.unordered_list(
                     rx.list_item("Equal Performance and Fixed Setups (no custom setups or tire strategies)"),
-                    rx.list_item("Feature Race format of \"Long\" duration"),
+                    rx.list_item("Feature Race format Standard and Long duration"),
                     rx.list_item("Cockpit view forced"),
                     rx.list_item("Standard F2 Qualifying Session (single session)"),
                     list_style_type="disc",
