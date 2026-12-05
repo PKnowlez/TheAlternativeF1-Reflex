@@ -15,7 +15,7 @@ article = {
 
         rx.vstack(
             zoomable_image(
-                src="",
+                src="/thealternativef1-cloudflare/Season5/Race_Week/2027tracksakhirdetailed.jpg",
                 width="100%",
                 border_radius="md",
                 box_shadow="0 4px 12px rgba(0,0,0,0.3)",
@@ -38,7 +38,7 @@ article = {
 
         "Still no official word on the return of Erick or Brently. But there have been rumblings of mini offseason leagues spinning up. From a 5-6 race NASCAR serires, LMU endurance racing, and even a dedicate F2 mini series. As official word comes out about each of these, we will be sure to release articles and details.",
     ],
-    "image": "",
+    "image": "/thealternativef1-cloudflare/Season5/Race_Week/GettyImages-2180660107.jpg",
     "author": "Patrick",
     "date": "December 7, 2026",
     "season": 5,
