@@ -10,7 +10,7 @@ article = {
         rx.box(
             rx.vstack(
                 rx.heading(
-                    "F2 Decision",
+                    "Sprint Format Decision",
                     font_size="xl",
                     font_weight="bold",
                     color="black",
