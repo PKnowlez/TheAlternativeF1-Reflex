@@ -11,7 +11,21 @@ article = {
 
         "With all this said, how has the league faired at Bahrain in previuos outtings? Twice, the desert circuit has hosted races for the league, both times as a season opener. During Season 1, Bahrain hosted the first ever league race. In this event, Nick took home his first ever win and the rest is history. Surprisingly, no other driver finished on the podium in that race due to regulations allowing AI to compete and take places.",
 
-        "Fast forwarding through Seasons 2 & 3, the league next raced at Bahrain in Season 4. A tight fought battle with a late safety car and plenty of penalties lead to Patrick stealing a win off of Joshua at the line. Joshua, Nick, and Brently followed in close pursuit after all the penalty times were added up.",
+        "Fast forwarding through Seasons 2 & 3, the league next raced at Bahrain in Season 4. A tight fought battle with a late safety car and plenty of penalties lead to Patrick stealing a win off of Joshua at the line. Joshua, Nick, and Brently followed in close pursuit after all the penalty times were added up. This coming week will see Bahrain host its first ever Sprint. With the vote closed, drivers will <INSERT WHAT THE RESULT IS>. From there, the paddock will shift gears for the Feature Race where major points are up for grabs for both championships.",
+
+        rx.vstack(
+            zoomable_image(
+                src="",
+                width="100%",
+                border_radius="md",
+                box_shadow="0 4px 12px rgba(0,0,0,0.3)",
+            ),
+            align_items="center",
+            width="100%",
+            margin_y="4",
+        ),
+
+        "",
     ],
     "image": "",
     "author": "Patrick",
