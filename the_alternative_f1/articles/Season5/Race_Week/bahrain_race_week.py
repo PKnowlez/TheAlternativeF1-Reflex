@@ -24,6 +24,12 @@ article = {
                     white_space="pre-line",
                 ),
                 rx.divider(border_color="#363635", margin_y="3", width="100%"),
+                rx.text(
+                    "Upon completion of official voting, the league has determined the following",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
+                ),
                 rx.divider(border_color="#363635", margin_y="3", width="100%"),
                 rx.text(
                     "THE ALTERNATIVE F1 LEAGUE",
