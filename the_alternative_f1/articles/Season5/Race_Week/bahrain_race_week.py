@@ -7,7 +7,51 @@ article = {
     "content": [
         "The time between the podium celebration in Abu Dhabi to now has been anything but normal for the league. The Intern published one of their finest pieces of work this season, a portion of the league rioted against the FIA's announcement, and now a vote to ratify new regulations and methods for Sprint Races has come to a close. So before we get into evaluating the racing and history of the league in Bahrain, let's take a look at the results of the week's happenings.",
 
-        "INSERT RESULTS OF POLLS",
+        rx.box(
+            rx.vstack(
+                rx.heading(
+                    "F2 Decision",
+                    font_size="xl",
+                    font_weight="bold",
+                    color="black",
+                    flex="1",
+                ),
+                rx.text(
+                    "For Immediate Release\nOfficial FIA Communication",
+                    color="#555555",
+                    font_size="md",
+                    line_height="1.6",
+                    white_space="pre-line",
+                ),
+                rx.divider(border_color="#363635", margin_y="3", width="100%"),
+                rx.divider(border_color="#363635", margin_y="3", width="100%"),
+                rx.text(
+                    "THE ALTERNATIVE F1 LEAGUE",
+                    color="black",
+                    font_weight="bold",
+                    font_size="md",
+                    line_height="0.5",
+                ),
+                rx.text(
+                    "Where racing meets integrity and fair competition.",
+                    color="#555555",
+                    font_style="italic",
+                    font_size="md",
+                    line_height="0.5",
+                ),
+                spacing="3",
+                align_items="start",
+                width="100%",
+            ),
+            bg="white",
+            padding="20px",
+            border_radius="4px",
+            border="1px solid #E0E0E0",
+            border_left="4px solid #00b4da",
+            font_family="sans-serif",
+            margin_y="6",
+            width="100%",
+        ),
 
         "With all this said, how has the league faired at Bahrain in previuos outtings? Twice, the desert circuit has hosted races for the league, both times as a season opener. During Season 1, Bahrain hosted the first ever league race. In this event, Nick took home his first ever win and the rest is history. Surprisingly, no other driver finished on the podium in that race due to regulations allowing AI to compete and take places.",
 
