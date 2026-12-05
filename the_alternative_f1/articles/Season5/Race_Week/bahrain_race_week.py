@@ -25,7 +25,7 @@ article = {
             margin_y="4",
         ),
 
-        "Bahrain provides a handful of incredible overtaking opportunities at the end of all four straight modes. Along with those on track moments, the circuit also provides a challenging off-track strategy decision with respect to tire degredation. Drivers who pace themselves may come out ahead on a one-stop versus drivers who push to the limit on a two-stop strategy.",
+        "Bahrain provides a handful of incredible overtaking opportunities at the end of all four straight modes. Along with those on track moments, the circuit also provides a challenging off-track strategy decision with respect to tire degredation. Drivers who pace themselves may come out ahead on a one-stop versus drivers who push to the limit on a two-stop strategy. With the reverse grid start in play as well, these strategies may be competely irrelevant as the likelihood of a safety car increases during reverse grid races. ",
     ],
     "image": "",
     "author": "Patrick",
