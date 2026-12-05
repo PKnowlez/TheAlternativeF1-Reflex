@@ -26,6 +26,17 @@ article = {
         ),
 
         "Bahrain provides a handful of incredible overtaking opportunities at the end of all four straight modes. Along with those on track moments, the circuit also provides a challenging off-track strategy decision with respect to tire degredation. Drivers who pace themselves may come out ahead on a one-stop versus drivers who push to the limit on a two-stop strategy. With the reverse grid start in play as well, these strategies may be competely irrelevant as the likelihood of a safety car increases during reverse grid races. ",
+
+        rx.heading(
+            "Rumor Mill Round Up",
+            size="4",
+            color="#00b4da",
+            margin_top="6",
+            margin_bottom="3",
+            font_family="Outfit",
+        ),
+
+        "Still no official word on the return of Erick or Brently. But there have been rumblings of mini offseason leagues spinning up. From a 5-6 race NASCAR serires, LMU endurance racing, and even a dedicate F2 mini series. As official word comes out about each of these, we will be sure to release articles and details.",
     ],
     "image": "",
     "author": "Patrick",
