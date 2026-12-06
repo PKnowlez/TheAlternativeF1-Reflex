@@ -5,7 +5,7 @@ article = {
     "title": "Race Week: Bahrain",
     "blurb": "Regulations, Sprint Races, and Championships On the Line, Oh My!",
     "content": [
-        "The time between the podium celebration in Abu Dhabi to now has been anything but normal for the league. The Intern published one of their finest pieces of work this season, a portion of the league rioted against the FIA's announcement, and now a vote to ratify new regulations and methods for Sprint Races has come to a close. So before we get into evaluating the racing and history of the league in Bahrain, let's take a look at the results of the week's happenings.",
+        "The time between the podium celebration in Abu Dhabi and now has been anything but normal for the league. The Intern published one of their finest pieces of work this season, a portion of the league rioted against the FIA's announcement, and now a vote to ratify new regulations and methods for Sprint Races has come to a close. So before we get into evaluating the racing history of the league in Bahrain, let's take a look at the results of the week's official proceedings.",
 
         rx.box(
             rx.vstack(
@@ -75,7 +75,7 @@ article = {
             margin_y="4",
         ),
 
-        "Bahrain provides a handful of incredible overtaking opportunities at the end of all four straight modes. Along with those on track moments, the circuit also provides a challenging off-track strategy decision with respect to tire degredation. Drivers who pace themselves may come out ahead on a one-stop versus drivers who push to the limit on a two-stop strategy. With the reverse grid start in play as well, these strategies may be competely irrelevant as the likelihood of a safety car increases during reverse grid races. ",
+        "Bahrain provides a handful of incredible overtaking opportunities at the end of all four straight modes. Along with those on track moments, the circuit also provides a challenging off-track strategy decision with respect to tire degredation. Drivers who pace themselves may come out ahead on a one-stop versus drivers who push to the limit on a two-stop strategy. With the reverse grid start in play as well, these strategies may be competely irrelevant as the likelihood of a safety car increases during reverse grid races.",
 
         rx.heading(
             "Rumor Mill Round Up",
@@ -86,7 +86,7 @@ article = {
             font_family="Outfit",
         ),
 
-        "Still no official word on the return of Erick or Brently. But there have been rumblings of mini offseason leagues spinning up. From a 5-6 race NASCAR serires, LMU endurance racing, and even a dedicate F2 mini series. As official word comes out about each of these, we will be sure to release articles and details.",
+        "Still no official word on the return of Erick or Brently. But there have been rumblings of mini offseason leagues spinning up. Including series such as a 5 or 6 race NASCAR serires, LMU endurance racing, and even a dedicate F2 mini series. As official word comes out about each of these, we will be sure to release articles and details.",
     ],
     "image": "/thealternativef1-cloudflare/Season5/Race_Week/GettyImages-2180660107.jpg",
     "author": "Patrick",
