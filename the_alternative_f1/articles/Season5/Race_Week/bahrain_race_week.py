@@ -31,13 +31,15 @@ article = {
                     line_height="1.6",
                 ),
                 rx.text(
-                    "Initial Vote: F2 cars will be used for Sprint Races.",
+                    rx.text("Initial Vote:", as_="span", font_weight="bold"),
+                    " F2 cars will be used for Sprint Races.",
                     color="black",
                     font_size="md",
                     line_height="1.6",
                 ),
                 rx.text(
-                    "Secondary Vote: Settings for F2 cars will be:",
+                    rx.text("Secondary Vote:", as_="span", font_weight="bold"),
+                    " Settings for F2 cars will be:",
                     color="black",
                     font_size="md",
                     line_height="1.6",
