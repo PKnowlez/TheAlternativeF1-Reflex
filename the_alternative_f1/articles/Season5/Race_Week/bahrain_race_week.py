@@ -25,10 +25,31 @@ article = {
                 ),
                 rx.divider(border_color="#363635", margin_y="3", width="100%"),
                 rx.text(
-                    "Upon completion of official voting, the league has determined the following",
+                    "Upon completion of official voting, the league has determined the following:",
                     color="black",
                     font_size="md",
                     line_height="1.6",
+                ),
+                rx.text(
+                    "Initial Vote: F2 cars will be used for Sprint Races.",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
+                ),
+                rx.text(
+                    "Secondary Vote: Settings for F2 cars will be:",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
+                ),
+                rx.unordered_list(
+                    rx.list_item("Equal Performance and Fixed Setups"),
+                    list_style_type="disc",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
+                    padding_left="16px",
+                    margin_bottom="2",
                 ),
                 rx.divider(border_color="#363635", margin_y="3", width="100%"),
                 rx.text(
