@@ -32,14 +32,14 @@ article = {
                 ),
                 rx.text(
                     rx.text("Initial Vote:", as_="span", font_weight="bold"),
-                    " F2 cars will be used for Sprint Races.",
+                    "F2 cars will be used for Sprint Races.",
                     color="black",
                     font_size="md",
                     line_height="1.6",
                 ),
                 rx.text(
                     rx.text("Secondary Vote:", as_="span", font_weight="bold"),
-                    " Settings for F2 cars will be:",
+                    "Settings for F2 cars will be:",
                     color="black",
                     font_size="md",
                     line_height="1.6",
@@ -98,7 +98,7 @@ article = {
             margin_y="4",
         ),
 
-        "Bahrain provides a handful of incredible overtaking opportunities at the end of all four straight modes. Along with those on track moments, the circuit also provides a challenging off-track strategy decision with respect to tire degredation. Drivers who pace themselves may come out ahead on a one-stop versus drivers who push to the limit on a two-stop strategy. With the reverse grid start in play as well, these strategies may be competely irrelevant as the likelihood of a safety car increases during reverse grid races.",
+        "Bahrain provides a handful of incredible overtaking opportunities at the end of all four straight modes. Along with those on track moments, the circuit also provides a challenging off-track strategy decision with respect to tire degredation. Drivers who pace themselves may come out ahead on a one-stop versus drivers who push to the limit on a two-stop strategy. With the reverse grid start in play as well, these strategies might be completely irrelevant as the likelihood of a safety car increases during reverse grid races. Regardless of strategy decisions and recent results, still every single constructor is technically still in contention. While teams like Williams and Audi need true miracles, many others are still firmly in the proverbial driver seat to secure a championship or final standings podium finish.",
 
         rx.heading(
             "Rumor Mill Round Up",
