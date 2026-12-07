@@ -46,12 +46,27 @@ article = {
                 ),
                 rx.unordered_list(
                     rx.list_item("Equal Performance and Fixed Setups"),
+                    rx.list_item("Short Qualifying (single session)"),
+                    rx.list_item("Standard Feature Race"),
+                    rx.list_item("Long Duration"),
                     list_style_type="disc",
                     color="black",
                     font_size="md",
                     line_height="1.6",
                     padding_left="16px",
                     margin_bottom="2",
+                ),
+                rx.text(
+                    "Upon agreement with drivers who voted no, forced cockpit view has been removed from the settings.",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
+                ),
+                rx.text(
+                    "These changes go into effect in Bahrain on December 16th, 2026.",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
                 ),
                 rx.divider(border_color="#363635", margin_y="3", width="100%"),
                 rx.text(
