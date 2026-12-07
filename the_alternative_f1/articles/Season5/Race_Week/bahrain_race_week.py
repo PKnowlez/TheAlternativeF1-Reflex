@@ -57,7 +57,7 @@ article = {
                     margin_bottom="2",
                 ),
                 rx.text(
-                    "Upon agreement with drivers who voted no, forced cockpit view has been removed from the settings.",
+                    "Upon agreement with dissenting drivers, forced cockpit view has been removed from the settings.",
                     color="black",
                     font_size="md",
                     line_height="1.6",
@@ -68,54 +68,14 @@ article = {
                     font_size="md",
                     line_height="1.6",
                 ),
-                rx.divider(border_color="#363635", margin_y="3", width="100%"),
                 rx.text(
-                    "THE ALTERNATIVE F1 LEAGUE",
+                    "Both the F2 format and settings will be re-evaluated after the Bahrain GP to confirm no major issues occurred.",
                     color="black",
-                    font_weight="bold",
-                    font_size="md",
-                    line_height="0.5",
-                ),
-                rx.text(
-                    "Where racing meets integrity and fair competition.",
-                    color="#555555",
-                    font_style="italic",
-                    font_size="md",
-                    line_height="0.5",
-                ),
-                spacing="3",
-                align_items="start",
-                width="100%",
-            ),
-            bg="white",
-            padding="20px",
-            border_radius="4px",
-            border="1px solid #E0E0E0",
-            border_left="4px solid #00b4da",
-            font_family="sans-serif",
-            margin_y="6",
-            width="100%",
-        ),
-
-        rx.box(
-            rx.vstack(
-                rx.heading(
-                    "Bahrain Sprint and Race Rescheduled",
-                    font_size="xl",
-                    font_weight="bold",
-                    color="black",
-                    flex="1",
-                ),
-                rx.text(
-                    "For Immediate Release\nOfficial FIA Communication",
-                    color="#555555",
                     font_size="md",
                     line_height="1.6",
-                    white_space="pre-line",
                 ),
-                rx.divider(border_color="#363635", margin_y="3", width="100%"),
                 rx.text(
-                    "The Bahrain GP and Sprint will be moved from Wednesday 12/9 to Wednesday 12/16 to allow for adjustments to the regulations and to avoid conflicts with a number of teams and drivers.",
+                    "Finally, the Bahrain GP and Sprint will be moved from Wednesday 12/9 to Wednesday 12/16 to allow for adjustments to the regulations and to avoid conflicts with a number of teams and drivers.",
                     color="black",
                     font_size="md",
                     line_height="1.6",
@@ -151,7 +111,7 @@ article = {
 
         "With all this said, how has the league faired at Bahrain in previuos outtings? Twice, the desert circuit has hosted races for the league, both times as a season opener. During Season 1, Bahrain hosted the first ever league race. In this event, Nick took home his first ever win and the rest is history. Surprisingly, no other driver finished on the podium in that race due to regulations allowing AI to compete and take places.",
 
-        "Fast forwarding through Seasons 2 & 3, the league next raced at Bahrain in Season 4. A tight fought battle with a late safety car and plenty of penalties lead to Patrick stealing a win off of Joshua at the line. Joshua, Nick, and Brently followed in close pursuit after all the penalty times were added up. This coming week will see Bahrain host its first ever Sprint. With the vote closed, drivers will <INSERT WHAT THE RESULT IS>. From there, the paddock will shift gears for the Feature Race where major points are up for grabs for both championships.",
+        "Fast forwarding through Seasons 2 & 3, the league next raced at Bahrain in Season 4. A tight fought battle with a late safety car and plenty of penalties lead to Patrick stealing a win off of Joshua at the line. Joshua, Nick, and Brently followed in close pursuit after all the penalty times were added up. This coming week will see Bahrain host its first ever Sprint. With the vote closed, drivers will take their first official laps in F2 cars and race for both points and starting position. From there, the paddock will shift gears for the Feature Race where major points are up for grabs for both championships.",
 
         rx.vstack(
             zoomable_image(
@@ -176,7 +136,7 @@ article = {
             font_family="Outfit",
         ),
 
-        "Still no official word on the return of Erick or Brently. But there have been rumblings of mini offseason leagues spinning up. Including series such as a 5 or 6 race NASCAR serires, LMU endurance racing, and even a dedicate F2 mini series. As official word comes out about each of these, we will be sure to release articles and details.",
+        "Still no official word on the return of Erick or Brently. However, some league pundits did notice Erick react to confirmation of the change of date for the Bahrain GP. Is this a potential signal that he is nearing a return? There have also been rumblings of mini offseason leagues spinning up. Including series such as a 5 or 6 race NASCAR series, LMU endurance racing, and even a dedicate F2 mini series. As official word comes out about each of these, we will be sure to release articles and details.",
     ],
     "image": "/thealternativef1-cloudflare/Season5/Race_Week/GettyImages-2180660107.jpg",
     "author": "Patrick",
