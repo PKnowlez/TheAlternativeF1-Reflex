@@ -1,7 +1,6 @@
 from .Season5.Race_Week.bahrain_race_week import article as Bahrain_Race_Week_Article
 from .Season5.Race_Recap.abu_dhabi_recap import article as Abu_Dhabi_Recap_Article
 from .Season5.Race_Week.abu_dhabi_race_week import article as Abu_Dhabi_Race_Week_Article
-from .Season5.Bye_Week.bye_week_thanksgiving import article as Bye_Week_Thanksgiving_Article
 from .Season5.Race_Recap.suzuka_recap import article as Suzuka_Recap_Article
 from .Season5.Race_Week.suzuka_race_week import article as Suzuka_Race_Week_Article
 from .Season5.Race_Recap.silverstone_race_recap import article as Silverstone_Race_Recap_Article
@@ -47,7 +46,6 @@ articles = [
     Bahrain_Race_Week_Article,
     Abu_Dhabi_Recap_Article,
     Abu_Dhabi_Race_Week_Article,
-    Bye_Week_Thanksgiving_Article,
     Suzuka_Recap_Article,
     Suzuka_Race_Week_Article,
     Silverstone_Race_Recap_Article,
