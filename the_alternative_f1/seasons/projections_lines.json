@@ -191,6 +191,30 @@
         "Red Bull": 23.0,
         "Williams": 2.5
       }
+    },
+    "COTA": {
+      "season": 5,
+      "next_race": "COTA",
+      "next_main_race": "COTA",
+      "expected_winner": "McLaren",
+      "expected_winner_prob": 47.2,
+      "expected_highest_score_team": "Cadillac",
+      "expected_highest_score_pts": 35,
+      "expected_podium": [
+        "McLaren",
+        "Cadillac",
+        "Ferrari"
+      ],
+      "expected_points_lines": {
+        "Audi": 1.5,
+        "Cadillac": 34.5,
+        "Ferrari": 15.5,
+        "Haas": 1.5,
+        "McLaren": 32.5,
+        "Mercedes": 7.5,
+        "Red Bull": 10.5,
+        "Williams": 1.5
+      }
     }
   },
   "4": {

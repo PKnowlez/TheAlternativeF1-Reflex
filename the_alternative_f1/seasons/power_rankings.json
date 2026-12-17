@@ -632,7 +632,9 @@
       "Silverstone Sprint",
       "Silverstone",
       "Suzuka",
-      "Abu Dhabi"
+      "Abu Dhabi",
+      "Bahrain Sprint",
+      "Bahrain"
     ],
     "rankings": {
       "Preseason": [
@@ -766,6 +768,26 @@
         "Williams"
       ],
       "Abu Dhabi": [
+        "Cadillac",
+        "Ferrari",
+        "McLaren",
+        "Mercedes",
+        "Red Bull",
+        "Haas",
+        "Audi",
+        "Williams"
+      ],
+      "Bahrain Sprint": [
+        "Cadillac",
+        "McLaren",
+        "Ferrari",
+        "Red Bull",
+        "Mercedes",
+        "Haas",
+        "Audi",
+        "Williams"
+      ],
+      "Bahrain": [
         "Cadillac",
         "Ferrari",
         "McLaren",
