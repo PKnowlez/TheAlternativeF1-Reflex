@@ -90,6 +90,82 @@ article = {
             margin_y="4",
         ),
 
+        rx.heading(
+            "MEMES - The Race?",
+            size="4",
+            color="#00b4da",
+            margin_top="6",
+            margin_bottom="3",
+            font_family="Outfit",
+        ),
+
+        rx.vstack(
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b11.gif",
+                width="100%",
+                border_radius="md",
+                box_shadow="0 4px 12px rgba(0,0,0,0.3)",
+            ),
+            align_items="center",
+            width="100%",
+            margin_y="4",
+        ),
+
+        rx.grid(
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b6.png",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b7.png",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b8.png",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b12.gif",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b10.gif",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b9.gif",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            columns="3",
+            spacing="3",
+            width="100%",
+            margin_y="4",
+        ),
+
         rx.box(
             rx.vstack(
                 rx.heading(
