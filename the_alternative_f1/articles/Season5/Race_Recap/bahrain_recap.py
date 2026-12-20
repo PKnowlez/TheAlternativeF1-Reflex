@@ -21,7 +21,7 @@ article = {
             rx.text(
                 "Ok, so yeah it was a bit ass. And yeah, maybe there were some exploits. And yeah maybe the maFIA is being weird. And yeah I do miss Eddie. ",
                 rx.text("Wait wtf.", as_="em"),
-                " Did I just say that? Ruh roh. A race with no Taveras really is a disappointing day tbh. So Imma try and salvage that miserable excuse for a race with some memes.",
+                " Did I just say that? Ruh roh. A race with no Taveras really is a disappointing day tbh. Alright, so Imma try and salvage that miserable excuse for a race with some memes.",
                 color="#E0E0E0",
                 font_size="md",
                 line_height="1.7",
@@ -40,9 +40,52 @@ article = {
         ),
 
         rx.grid(
-
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b1.png",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b3.png",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b2.png",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b4.png",
+                width="100%",
+                height="auto",
+                object_fit="contain",
+                display="block",
+                border_radius="md",
+            ),
             columns="2",
             spacing="3",
+            width="100%",
+            margin_y="4",
+        ),
+
+        rx.vstack(
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b5.png",
+                width="100%",
+                border_radius="md",
+                box_shadow="0 4px 12px rgba(0,0,0,0.3)",
+            ),
+            align_items="center",
             width="100%",
             margin_y="4",
         ),
