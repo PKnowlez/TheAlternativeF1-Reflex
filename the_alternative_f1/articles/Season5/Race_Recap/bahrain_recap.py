@@ -19,7 +19,9 @@ article = {
                 box_shadow="0 4px 12px rgba(0,0,0,0.3)",
             ),
             rx.text(
-                "Ok, so yeah it was a bit ass. And yeah, maybe there were some exploits. And yeah maybe the maFIA is being weird. And yeah I do miss Eddie. *Wait wtf.* Did I just say that? Ruh roh. A race with no Taveras really is a disappointing day tbh. So Imma try and salvage that miserable excuse for a race with some memes.",
+                "Ok, so yeah it was a bit ass. And yeah, maybe there were some exploits. And yeah maybe the maFIA is being weird. And yeah I do miss Eddie. ",
+                rx.text("Wait wtf.", as_="em"),
+                " Did I just say that? Ruh roh. A race with no Taveras really is a disappointing day tbh. So Imma try and salvage that miserable excuse for a race with some memes.",
                 color="#E0E0E0",
                 font_size="md",
                 line_height="1.7",
