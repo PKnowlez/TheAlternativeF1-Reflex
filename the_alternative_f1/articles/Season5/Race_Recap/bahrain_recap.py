@@ -26,6 +26,14 @@ article = {
             font_family="Outfit",
         ),
 
+        rx.grid(
+
+            columns="2",
+            spacing="3",
+            width="100%",
+            margin_y="4",
+        ),
+
         rx.box(
             rx.vstack(
                 rx.heading(
