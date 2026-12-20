@@ -11,7 +11,7 @@ article = {
             zoomable_image(
                 src="/thealternativef1-cloudflare/Season4/Images/Mexico Missing.png",
                 float="right",
-                width="238px",
+                width="272px",
                 margin_left="16px",
                 margin_bottom="8px",
                 margin_top="8px",
