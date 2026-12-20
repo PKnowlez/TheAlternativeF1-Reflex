@@ -121,7 +121,7 @@ article = {
                 border_radius="md",
             ),
             zoomable_image(
-                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b7.png",
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b8.png",
                 width="100%",
                 height="auto",
                 object_fit="contain",
@@ -129,7 +129,7 @@ article = {
                 border_radius="md",
             ),
             zoomable_image(
-                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b8.png",
+                src="/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/b7.png",
                 width="100%",
                 height="auto",
                 object_fit="contain",
@@ -160,7 +160,7 @@ article = {
                 display="block",
                 border_radius="md",
             ),
-            columns="3",
+            columns="2",
             spacing="3",
             width="100%",
             margin_y="4",
