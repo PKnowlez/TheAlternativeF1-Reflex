@@ -192,7 +192,7 @@ article = {
                     line_height="1.6",
                 ),
                 rx.text(
-                    "First, upon surveying the entire field, numerous off track exploits occurred. Due to the number of exploits that occurred, any possible ruling would likely shuffle the league nearly back into the same order. Therefore, this announcement serves as a league wide warning. If off track exploits are used to avoid penalties and gain meaningful and lasting advantages on cars behind in future races, more severe verdicts will be provided to offending drivers.",
+                    "First, upon surveying the entire field, numerous off track exploits occurred. Due to the number of exploits that occurred, any possible ruling would likely shuffle the league nearly back into the same order. Therefore, this announcement serves as a league wide warning. If off track exploits are used to avoid penalties and gain meaningful and lasting advantages in future races, more severe verdicts will come down on offending drivers.",
                     color="black",
                     font_size="md",
                     line_height="1.6",
