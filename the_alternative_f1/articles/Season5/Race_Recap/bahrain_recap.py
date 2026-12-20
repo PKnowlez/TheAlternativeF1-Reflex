@@ -7,6 +7,25 @@ article = {
     "content": [
         "So let's get things straight. That was kinda mid racing. Maybe if Eddie and Evelo would show up the heat would turn up and we'd see some true racing. But instead we just watched Jairo and Jaden run away with things...it's like Season 4 all over again. Honestly, that Jaden win is late in the season. Slacking? Probably.",
 
+        rx.text(
+            "Ok, so yeah it was a bit ass. And yeah, maybe there were some exploits. And yeah maybe the maFIA is being weird. And yeah I do miss Eddie. ",
+            rx.text("Wait wtf.", as_="em"),
+            " Did I just say that? Ruh roh. A race with no Taveras really is a disappointing day tbh. So Imma try and salvage that miserable excuse for a race with some memes.",
+            color="#E0E0E0",
+            font_size="md",
+            line_height="1.7",
+            margin_bottom="4",
+        ),
+
+        rx.heading(
+            "MEMES - Sprint Shit",
+            size="4",
+            color="#00b4da",
+            margin_top="6",
+            margin_bottom="3",
+            font_family="Outfit",
+        ),
+
         rx.box(
             rx.vstack(
                 rx.heading(
