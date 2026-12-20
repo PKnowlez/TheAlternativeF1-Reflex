@@ -28,6 +28,12 @@ jobs:
           pip install -r requirements.txt
           pip install --upgrade reflex-hosting-cli
 
+      - name: Clear stale caches
+        run: |
+          rm -rf .web __pycache__
+          find the_alternative_f1 -type d -name "__pycache__" -exec rm -rf {} +
+          find the_alternative_f1 -type f -name "*.pickle" -delete
+
       - name: Precompute static caches
         env:
           REFLEX_SSR: "false"
