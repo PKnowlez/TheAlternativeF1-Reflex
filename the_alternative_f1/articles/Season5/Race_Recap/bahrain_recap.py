@@ -166,6 +166,8 @@ article = {
             margin_y="4",
         ),
 
+        "And there ya have it folks. That is the race. Jaden and Jairo showing their pure form again. Jairo with all that complaining and then winning in the F2 cars. And maybe a little bit of suspicion on a couple drivers for some shady things. Oh, wait, you don't know about that yet... Read below for some maFIA drama.",
+
         rx.box(
             rx.vstack(
                 rx.heading(
