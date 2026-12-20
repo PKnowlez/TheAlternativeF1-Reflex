@@ -2,7 +2,7 @@ import reflex as rx
 from the_alternative_f1.articles.components import zoomable_image, image_carousel
 
 article = {
-    "title": "Desert Dry Racing",
+    "title": "Racing so Dry the Desert Looked Moist",
     "blurb": "Jaden wins, but at what cost. The sleepiest race of the season? Some are even saying, lower ratings than the Doomsday premier on Rotten Tomatoes. Yikes...",
     "content": [
         "So let's get things straight. That was kinda mid racing. Maybe if Eddie and Evelo would show up the heat would turn up and we'd see some true racing. But instead we just watched Jairo and Jaden run away with things...it's like Season 4 all over again. Honestly, that Jaden win is late in the season. Slacking? Probably.",
