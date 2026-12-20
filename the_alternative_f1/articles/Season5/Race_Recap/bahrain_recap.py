@@ -3,7 +3,7 @@ from the_alternative_f1.articles.components import zoomable_image, image_carouse
 
 article = {
     "title": "Racing so Dry the Desert Looked Moist",
-    "blurb": "Jaden wins, but at what cost. The sleepiest race of the season? Some are even saying, lower ratings than the Doomsday premier on Rotten Tomatoes. Yikes...",
+    "blurb": "Jaden wins, but at what cost? The sleepiest race of the season. Some are even saying, lower ratings than the Doomsday premier on Rotten Tomatoes. Yikes...",
     "content": [
         "So let's get things straight. That was kinda mid racing. Maybe if Eddie and Evelo would show up the heat would turn up and we'd see some true racing. But instead we just watched Jairo and Jaden run away with things...it's like Season 4 all over again. Honestly, that Jaden win is late in the season. Slacking? Probably.",
 
@@ -91,7 +91,7 @@ article = {
         ),
 
         rx.heading(
-            "MEMES - The Race?",
+            "MEMES - The \"Race\"",
             size="4",
             color="#00b4da",
             margin_top="6",
@@ -166,7 +166,7 @@ article = {
             margin_y="4",
         ),
 
-        "And there ya have it folks. That is the race. Jaden and Jairo showing their pure form again. Jairo with all that complaining and then winning in the F2 cars. And maybe a little bit of suspicion on a couple drivers for some shady things. Oh, wait, you don't know about that yet... Read below for some maFIA drama.",
+        "And there ya have it folks. That is the race. Jaden and Jairo showing their pure form again. Jairo with all that complaining and then winning in the F2 cars. Maybe he isn't washed? And maybe a little bit of suspicion on a couple drivers for some shady things. Oh, wait, you don't know about that yet... Read below for some maFIA drama.",
 
         rx.box(
             rx.vstack(
