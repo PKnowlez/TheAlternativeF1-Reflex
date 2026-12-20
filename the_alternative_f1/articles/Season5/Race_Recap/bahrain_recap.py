@@ -7,7 +7,7 @@ article = {
     "content": [
         "Start writing your article here...",
     ],
-    "image": "",
+    "image": "/thealternativef1-cloudflare/Season5/Race_Recap/Bahrain/bahrain_cover.png",
     "author": "The Intern",
     "date": "December 19, 2026",
     "season": 5,
