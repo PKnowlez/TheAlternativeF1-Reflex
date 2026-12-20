@@ -24,6 +24,24 @@ article = {
                     white_space="pre-line",
                 ),
                 rx.divider(border_color="#363635", margin_y="3", width="100%"),
+                rx.text(
+                    "Upon review of the Sprint Race in Bahrain, league officials have noted two potential lapses in racing integrity from the league.",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
+                ),
+                rx.text(
+                    "First, upon surveying the entire field, numerous off track exploits occurred. Due to the number of exploits that occurred, any possible ruling would likely shuffle the league nearly back into the same order. Therefore, this announcement serves as a league wide warning. If off track exploits are used to avoid penalties and gain meaningful and lasting advantages on cars behind in future races, more severe verdicts will be provided to offending drivers.",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
+                ),
+                rx.text(
+                    "Second, upon review of the pit timing of each driver within the Sprint Race, one stands out as an outlier. One driver chose to pit near and around Lap 4 of the Sprint Race for soft tires. Inevitably, this driver's pace suffered tremendously near the end of the race, dropping them down the final finishing order. Due to this being the first F2 car utilization in league history, this has been assumed as a mistake. Going forward, if any driver uses this form of strategy to exploit the reverse grid Feature Race, league officials will rectify the scenario prior to the start of the Feature Race.",
+                    color="black",
+                    font_size="md",
+                    line_height="1.6",
+                ),
                 rx.divider(border_color="#363635", margin_y="3", width="100%"),
                 rx.text(
                     "THE ALTERNATIVE F1 LEAGUE",
