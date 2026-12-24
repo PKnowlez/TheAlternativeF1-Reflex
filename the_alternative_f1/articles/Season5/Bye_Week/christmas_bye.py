@@ -61,6 +61,16 @@ article = {
         ),
 
         "With all this said, what other unique statistics are lying around in the shadows of this season?",
+
+        rx.unordered_list(
+            rx.list_item("Season 5 has the most number of unique winners of feature races, with six drivers stepping all the way up the podium. Season 4 previously held this record with five unique winners.", margin_bottom="2"),
+            list_style_type="disc",
+            color="#E0E0E0",
+            font_size="md",
+            line_height="1.7",
+            padding_left="24px",
+            margin_bottom="4",
+        ),
     ],
     "image": "",
     "author": "Patrick",
