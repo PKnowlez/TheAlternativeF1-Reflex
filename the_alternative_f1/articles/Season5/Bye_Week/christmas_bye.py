@@ -38,6 +38,27 @@ article = {
             width="100%",
             margin_bottom="4",
         ),
+
+        rx.box(
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44251.jpg",
+                float="left",
+                width="238px",
+                margin_right="16px",
+                margin_bottom="8px",
+                margin_top="8px",
+                border_radius="md",
+                box_shadow="0 4px 12px rgba(0,0,0,0.3)",
+            ),
+            rx.text(
+                "Only six drivers have ever lead the championship, and of those six, only two have ever secured a title. Nick and Joshua stand alone as giants of the league. This season, like many others, has seen lead changes as well for this side of the championship. Seemingly, unless Nick has a miraculous final stint here, a new statistic will be driven out of this season. That is, no championship has ever been won without Joshua or Nick having lead it for at least one race. If Nick manages to take back the lead even just for a moment, then that statistic becomes even more tight with simply, no championship has ever been won without Nick contesting it.",
+                color="#E0E0E0",
+                font_size="md",
+                line_height="1.7",
+            ),
+            width="100%",
+            margin_bottom="4",
+        ),
     ],
     "image": "",
     "author": "Patrick",
