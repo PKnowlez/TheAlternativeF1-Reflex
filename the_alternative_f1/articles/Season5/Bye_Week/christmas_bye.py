@@ -132,7 +132,7 @@ article = {
 
         "Finally, with the season beginning its proverbial fourth quarter, many drivers are claiming to lock in. Will these reignited commitments allow for shakeups up and down the grid? Could Boz enable an Audi resurgence? Could Joshua potentially return to preseason form? From Jelly to Nick, the driver championship really is still mathematically open. With a DNF here or there, things really could shift between now and the chequered flag in Singapore.",
     ],
-    "image": "",
+    "image": "/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44255.jpg",
     "author": "Patrick",
     "date": "December 23, 2026",
     "season": 5,
