@@ -78,6 +78,50 @@ article = {
             padding_left="24px",
             margin_bottom="4",
         ),
+
+        rx.heading(
+            "So Who is Still in Contention?",
+            size="4",
+            color="#00b4da",
+            margin_top="6",
+            margin_bottom="3",
+            font_family="Outfit",
+        ),
+
+        "The championships are still rather wide open. The podium for the constructor championship is still accessible for every single constructor. Yes, Audi and Williams will need nothing short of a virgin birth type miracle, but 'tis the season. For the driver championship, we do have a few drivers who can no longer stand on the podium and secure a trophy. All four rookies, along with Boz, Eddie, and Brently are unfortunately eliminated from the driver championship contention. However, their teams are not out just yet so all efforts must be all hands on deck.",
+
+        rx.box(
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44233.jpg",
+                float="right",
+                width="238px",
+                margin_left="16px",
+                margin_bottom="8px",
+                margin_top="8px",
+                border_radius="md",
+                box_shadow="0 4px 12px rgba(0,0,0,0.3)",
+            ),
+            rx.text(
+                "Speaking of trophies, they are well underway for production. Digital displays allow drivers to review each race, along with their season totals for both their team and themselves. All modelled after modern F1 steering wheels, and allowing for display of a model F1 car on the integrated trophy stand. See below for an example of Jelly's Imola GP display.",
+                color="#E0E0E0",
+                font_size="md",
+                line_height="1.7",
+            ),
+            width="100%",
+            margin_bottom="4",
+        ),
+
+        rx.vstack(
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44252.jpg",
+                width="100%",
+                border_radius="md",
+                box_shadow="0 4px 12px rgba(0,0,0,0.3)",
+            ),
+            align_items="center",
+            width="100%",
+            margin_y="4",
+        ),
     ],
     "image": "",
     "author": "Patrick",
