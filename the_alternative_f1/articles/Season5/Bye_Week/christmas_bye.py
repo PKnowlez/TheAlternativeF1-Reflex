@@ -17,6 +17,27 @@ article = {
         ),
 
         "So far, Season 5 has been intriguing for a number of reasons. Most of those reasons are centered around one crucial aspect, the battery. The league has been challenged to find time to practice both circuits and strategies. With many drivers voting for the utilization of F2 cars to simply avoid the battery altogether. But if we take a look at the macro level, we'll see that Season 5 has some similarities to other seasons and a few potentially groundbreaking statistics that are unique to only this season.",
+
+        rx.box(
+            zoomable_image(
+                src="/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44250.jpg",
+                float="right",
+                width="238px",
+                margin_left="16px",
+                margin_bottom="8px",
+                margin_top="8px",
+                border_radius="md",
+                box_shadow="0 4px 12px rgba(0,0,0,0.3)",
+            ),
+            rx.text(
+                "What stands out most, is Cadillac. The team has, so far, been unstoppable. When they miss the top step of the podium, they still come home with larger than average points totals. A number of factors have come together for the team to find this success, but what makes the success notable is the consistency and dominance. There has never been a constructor to run a championship from lights out to chequered flag. This could be the season it happens. In fact, there has only been one championship in league history where the winner lead from start to finish. That was Nick in Season 2 for the driver's championship.",
+                color="#E0E0E0",
+                font_size="md",
+                line_height="1.7",
+            ),
+            width="100%",
+            margin_bottom="4",
+        ),
     ],
     "image": "",
     "author": "Patrick",
