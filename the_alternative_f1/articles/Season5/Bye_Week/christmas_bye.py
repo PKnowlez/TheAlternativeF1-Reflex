@@ -122,6 +122,21 @@ article = {
             width="100%",
             margin_y="4",
         ),
+
+        rx.heading(
+            "Rumor Mill Round Up",
+            size="4",
+            color="#00b4da",
+            margin_top="6",
+            margin_bottom="3",
+            font_family="Outfit",
+        ),
+
+        "There are a number of rumors circulating around the league this time of year. Silly season seems to have awoken itself as Jelly and Patrick have both begun talks with teammates. Both are on a one-year contract with Cadillac, so it is not unexpected. However, with their current success it is a bit unusual.",
+
+        "Other rumors around the league continue to persist around the Tavera brothers and Brently. Will any of them make an appearance in the great state of Texas? Will Erick may a full time comeback next season? Will Brently secure the league's broadcasting rights? No answers just yet, but speculation continues to circle.",
+
+        "Finally, with the season beginning its proverbial fourth quarter, many drivers are claiming to lock in. Will these reignited commitments allow for shakeups up and down the grid? Could Boz enable an Audi resurgence? Could Joshua potentially return to preseason form? From Jelly to Nick, the driver championship really is still mathematically open. With a DNF here or there, things really could shift between now and the chequered flag in Singapore.",
     ],
     "image": "",
     "author": "Patrick",
