@@ -102,7 +102,7 @@ article = {
                 box_shadow="0 4px 12px rgba(0,0,0,0.3)",
             ),
             rx.text(
-                "Speaking of trophies, they are well underway for production. Digital displays allow drivers to review each race, along with their season totals for both their team and themselves. All modelled after modern F1 steering wheels, and allowing for display of a model F1 car on the integrated trophy stand. See below for an example of Jelly's Imola GP display.",
+                "Speaking of trophies, they are well underway for production. Digital displays allow drivers to review each race, along with their season totals for both their team and themselves. All modelled after modern F1 steering wheels, and allowing for display of a model F1 car on the integrated trophy stand. See below for an example of Jelly's Imola GP display and the loading display.",
                 color="#E0E0E0",
                 font_size="md",
                 line_height="1.7",
@@ -111,14 +111,8 @@ article = {
             margin_bottom="4",
         ),
 
-        rx.vstack(
-            zoomable_image(
-                src="/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44252.jpg",
-                width="100%",
-                border_radius="md",
-                box_shadow="0 4px 12px rgba(0,0,0,0.3)",
-            ),
-            align_items="center",
+        rx.box(
+            image_carousel(["/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44253.gif", "/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44252.jpg"]),
             width="100%",
             margin_y="4",
         ),
