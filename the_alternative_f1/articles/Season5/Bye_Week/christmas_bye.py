@@ -69,6 +69,7 @@ article = {
             rx.list_item("Double the sprints, double the madness. This season will host six sprints, twice the amount any other season has hosted.", margin_bottom="2"),
             rx.list_item("Six of eight constructors have held a trophy on the podium this season, with only Audi and Williams missing out so far.", margin_bottom="2"),
             rx.list_item("Five drivers have secured a fastest lap, besting Season 2, 3, and 4's tied record of four.", margin_bottom="2"),
+            rx.list_item("Jairo has moved into second all time in total wins with nine, surpassing Joshua who has eight.", margin_bottom="2"),
             rx.list_item("Finally, with 15 drivers assembled on the grid for the season opener, the league set the most drivers in a race.", margin_bottom="2"),
             list_style_type="disc",
             color="#E0E0E0",
