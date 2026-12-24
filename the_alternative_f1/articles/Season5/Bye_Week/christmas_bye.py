@@ -3,7 +3,7 @@ from the_alternative_f1.articles.components import zoomable_image, image_carouse
 
 article = {
     "title": "'Twas the Week Without a Race",
-    "blurb": "One last \"where are we at,\" along with a sneak peak of trophy manufacturing you won't want to miss.",
+    "blurb": "One last standings update, alongside league wide statistics and analysis. Who will come out on top in the new year and what rumors might become reality?",
     "content": [
         "Four races and two sprints to go. Has Joshua sold completely? Can he defend his title? Are Ferrari heating up just at the right time to take home the crown? What about Nick, Jairo, and Jaden? Can they contend? Does the mighty McLaren squad, a preseason favorite, have a chance to take a position or maybe two before the season ends? We will dive into each of these topics as well as a handful of new spicy rumors.",
 
@@ -22,7 +22,7 @@ article = {
             zoomable_image(
                 src="/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44250.jpg",
                 float="right",
-                width="272px",
+                width="680px",
                 margin_left="16px",
                 margin_bottom="8px",
                 margin_top="8px",
@@ -43,7 +43,7 @@ article = {
             zoomable_image(
                 src="/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44251.jpg",
                 float="left",
-                width="272px",
+                width="680px",
                 margin_right="16px",
                 margin_bottom="8px",
                 margin_top="8px",
@@ -94,7 +94,7 @@ article = {
             zoomable_image(
                 src="/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44233.jpg",
                 float="right",
-                width="238px",
+                width="680px",
                 margin_left="16px",
                 margin_bottom="8px",
                 margin_top="8px",
@@ -128,7 +128,7 @@ article = {
 
         "There are a number of rumors circulating around the league this time of year. Silly season seems to have awoken itself as Jelly and Patrick have both begun talks with potential teammates. Both are on a one-year contract with Cadillac, so it is not unexpected. However, with their current success it is a bit unusual.",
 
-        "Other rumors around the league continue to persist around the Tavera brothers, Boz,  and Brently. Will any of them make an appearance in the great state of Texas? Will Erick make a full time comeback next season? Will Brently secure the league's broadcasting rights? No answers just yet, but speculation continues to circle.",
+        "Other rumors around the league continue to persist around the Tavera brothers, Boz, and Brently. Will any of them make an appearance in the great state of Texas? Will Erick make a full time comeback next season? Will Brently secure the league's broadcasting rights? No answers just yet, but speculation continues to circle.",
 
         "Finally, with the season beginning its proverbial fourth quarter, many drivers are claiming to lock in. Will these reignited commitments allow for shakeups up and down the grid? Could Boz enable an Audi resurgence? Could Joshua potentially return to preseason form? From Jelly to Nick, the driver championship really is still mathematically open. With a DNF here or there, things really could shift between now and the chequered flag in Singapore.",
     ],
