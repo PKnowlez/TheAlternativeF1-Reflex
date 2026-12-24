@@ -64,6 +64,12 @@ article = {
 
         rx.unordered_list(
             rx.list_item("Season 5 has the most number of unique winners of feature races, with six drivers stepping all the way up the podium. Season 4 previously held this record with five unique winners.", margin_bottom="2"),
+            rx.list_item("Additionally, all six have won in consecutive nature starting with Leo in Spa and ending with Jaden in Bahrain.", margin_bottom="2"),
+            rx.list_item("Joshua has climbed into second all time, surpassing league co-founder Erick.", margin_bottom="2"),
+            rx.list_item("Double the sprints, double the madness. This season will host six sprints, twice the amount any other season has hosted.", margin_bottom="2"),
+            rx.list_item("Six of eight constructors have held a trophy on the podium this season, with only Audi and Williams missing out so far.", margin_bottom="2"),
+            rx.list_item("Five drivers have secured a fastest lap, besting Season 2, 3, and 4's tied record of four.", margin_bottom="2"),
+            rx.list_item("Finally, with 15 drivers assembled on the grid for the season opener, the league set the most drivers in a race.", margin_bottom="2"),
             list_style_type="disc",
             color="#E0E0E0",
             font_size="md",
