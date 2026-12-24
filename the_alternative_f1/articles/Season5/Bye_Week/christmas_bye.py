@@ -22,7 +22,7 @@ article = {
             zoomable_image(
                 src="/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44250.jpg",
                 float="right",
-                width="238px",
+                width="272px",
                 margin_left="16px",
                 margin_bottom="8px",
                 margin_top="8px",
@@ -43,7 +43,7 @@ article = {
             zoomable_image(
                 src="/thealternativef1-cloudflare/Season5/Bye_Week/Christmas/44251.jpg",
                 float="left",
-                width="238px",
+                width="272px",
                 margin_right="16px",
                 margin_bottom="8px",
                 margin_top="8px",
