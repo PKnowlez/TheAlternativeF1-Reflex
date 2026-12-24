@@ -1,4 +1,5 @@
 from the_alternative_f1.constructor_colors import CONSTRUCTOR_COLORS
+from the_alternative_f1.articles.Season5.Bye_Week.christmas_bye import article as Christmas_Bye_Article
 from the_alternative_f1.articles.Season5.Race_Recap.bahrain_recap import article as Bahrain_Recap_Article
 from the_alternative_f1.articles.Season5.Race_Week.bahrain_race_week import article as Bahrain_Race_Week_Article
 from the_alternative_f1.articles.Season5.Race_Recap.abu_dhabi_recap import article as Abu_Dhabi_Recap_Article
@@ -53,6 +54,7 @@ season = {
     "rookies": {"Grayson", "Josh C.", "Randy", "Evelo"},
 
     "articles": [
+        Christmas_Bye_Article,
         Bahrain_Recap_Article,
         Bahrain_Race_Week_Article,
         Abu_Dhabi_Recap_Article,
