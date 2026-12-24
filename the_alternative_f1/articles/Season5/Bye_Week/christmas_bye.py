@@ -134,6 +134,6 @@ article = {
     ],
     "image": "",
     "author": "Patrick",
-    "date": "December 25, 2026",
+    "date": "December 23, 2026",
     "season": 5,
 }
