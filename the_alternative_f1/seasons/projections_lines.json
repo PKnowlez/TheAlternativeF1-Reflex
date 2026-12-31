@@ -215,6 +215,30 @@
         "Red Bull": 17.5,
         "Williams": 1.5
       }
+    },
+    "Zandvoort Sprint": {
+      "season": 5,
+      "next_race": "Zandvoort Sprint",
+      "next_main_race": "Zandvoort",
+      "expected_winner": "Cadillac",
+      "expected_winner_prob": 54.0,
+      "expected_highest_score_team": "Red Bull",
+      "expected_highest_score_pts": 41,
+      "expected_podium": [
+        "Cadillac",
+        "McLaren",
+        "Red Bull"
+      ],
+      "expected_points_lines": {
+        "Audi": 2.5,
+        "Cadillac": 37.5,
+        "Ferrari": 17.0,
+        "Haas": 6.0,
+        "McLaren": 35.5,
+        "Mercedes": 3.5,
+        "Red Bull": 40.5,
+        "Williams": 2.5
+      }
     }
   },
   "4": {

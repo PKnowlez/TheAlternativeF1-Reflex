@@ -634,7 +634,8 @@
       "Suzuka",
       "Abu Dhabi",
       "Bahrain Sprint",
-      "Bahrain"
+      "Bahrain",
+      "COTA"
     ],
     "rankings": {
       "Preseason": [
@@ -793,6 +794,16 @@
         "McLaren",
         "Mercedes",
         "Red Bull",
+        "Haas",
+        "Audi",
+        "Williams"
+      ],
+      "COTA": [
+        "Cadillac",
+        "McLaren",
+        "Red Bull",
+        "Ferrari",
+        "Mercedes",
         "Haas",
         "Audi",
         "Williams"

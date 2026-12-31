@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-31T04:13:55Z",
-    "excel_mtime": 1798690382.811575,
+    "generated_at": "2026-12-31T04:28:09Z",
+    "excel_mtime": 1798691181.3490067,
     "num_seasons": 5,
     "latest_season": 5,
     "latest_completed_round": "Season 5 Spa",
@@ -2888,15 +2888,15 @@
             "rank": 1
           },
           {
-            "driver": "Erick",
-            "team": "Mercedes",
-            "rating": 39.0,
+            "driver": "Nick",
+            "team": "McLaren",
+            "rating": 40.7,
             "rank": 2
           },
           {
-            "driver": "Nick",
-            "team": "McLaren",
-            "rating": 30.3,
+            "driver": "Erick",
+            "team": "Mercedes",
+            "rating": 39.0,
             "rank": 3
           },
           {
@@ -2957,9 +2957,9 @@
           },
           {
             "constructor": "McLaren",
-            "rating": 24.8,
+            "rating": 30.0,
             "drivers": {
-              "Nick": 30.3,
+              "Nick": 40.7,
               "Travis": 19.2
             },
             "rank": 3
@@ -3924,7 +3924,7 @@
           {
             "driver": "Nick",
             "team": "McLaren",
-            "rating": 39.3,
+            "rating": 40.0,
             "rank": 1
           },
           {
@@ -3988,9 +3988,9 @@
           },
           {
             "constructor": "McLaren",
-            "rating": 26.4,
+            "rating": 26.7,
             "drivers": {
-              "Nick": 39.3,
+              "Nick": 40.0,
               "Travis": 13.5
             },
             "rank": 2
@@ -4570,15 +4570,15 @@
             "rank": 7
           },
           {
-            "driver": "David",
-            "team": "Ferrari",
-            "rating": 11.8,
+            "driver": "Eddie",
+            "team": "Alpine",
+            "rating": 11.9,
             "rank": 8
           },
           {
-            "driver": "Eddie",
-            "team": "Alpine",
-            "rating": 11.6,
+            "driver": "David",
+            "team": "Ferrari",
+            "rating": 11.8,
             "rank": 9
           },
           {
@@ -4627,10 +4627,10 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 19.8,
+            "rating": 20.0,
             "drivers": {
               "Joshua": 28.1,
-              "Eddie": 11.6
+              "Eddie": 11.9
             },
             "rank": 3
           },
@@ -5702,27 +5702,27 @@
             "rank": 1
           },
           {
-            "driver": "Erick",
-            "team": "Ferrari",
-            "rating": 39.0,
+            "driver": "Nick",
+            "team": "McLaren",
+            "rating": 40.7,
             "rank": 2
           },
           {
-            "driver": "Del",
-            "team": "Mercedes",
-            "rating": 34.2,
+            "driver": "Erick",
+            "team": "Ferrari",
+            "rating": 39.0,
             "rank": 3
           },
           {
             "driver": "Joshua",
             "team": "Alpine",
-            "rating": 32.1,
+            "rating": 38.1,
             "rank": 4
           },
           {
-            "driver": "Nick",
-            "team": "McLaren",
-            "rating": 30.3,
+            "driver": "Del",
+            "team": "Mercedes",
+            "rating": 34.2,
             "rank": 5
           },
           {
@@ -5732,15 +5732,15 @@
             "rank": 6
           },
           {
-            "driver": "David",
-            "team": "Ferrari",
-            "rating": 21.7,
+            "driver": "Eddie",
+            "team": "Alpine",
+            "rating": 23.4,
             "rank": 7
           },
           {
-            "driver": "Eddie",
-            "team": "Alpine",
-            "rating": 20.4,
+            "driver": "David",
+            "team": "Ferrari",
+            "rating": 21.7,
             "rank": 8
           },
           {
@@ -5785,22 +5785,31 @@
             "rank": 1
           },
           {
+            "constructor": "Alpine",
+            "rating": 30.8,
+            "drivers": {
+              "Joshua": 38.1,
+              "Eddie": 23.4
+            },
+            "rank": 2
+          },
+          {
             "constructor": "Ferrari",
             "rating": 30.3,
             "drivers": {
               "Erick": 39.0,
               "David": 21.7
             },
-            "rank": 2
+            "rank": 3
           },
           {
-            "constructor": "Alpine",
-            "rating": 26.3,
+            "constructor": "McLaren",
+            "rating": 24.7,
             "drivers": {
-              "Joshua": 32.1,
-              "Eddie": 20.4
+              "Nick": 40.7,
+              "Gary": 8.6
             },
-            "rank": 3
+            "rank": 4
           },
           {
             "constructor": "Mercedes",
@@ -5808,15 +5817,6 @@
             "drivers": {
               "Del": 34.2,
               "Boz": 14.2
-            },
-            "rank": 4
-          },
-          {
-            "constructor": "McLaren",
-            "rating": 19.5,
-            "drivers": {
-              "Nick": 30.3,
-              "Gary": 8.6
             },
             "rank": 5
           },
@@ -6008,7 +6008,7 @@
           {
             "driver": "Joshua",
             "team": "Alpine",
-            "rating": 36.2,
+            "rating": 36.7,
             "rank": 4
           },
           {
@@ -6050,7 +6050,7 @@
           {
             "driver": "Eddie",
             "team": "Alpine",
-            "rating": 11.6,
+            "rating": 11.9,
             "rank": 11
           },
           {
@@ -6105,10 +6105,10 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 23.9,
+            "rating": 24.3,
             "drivers": {
-              "Joshua": 36.2,
-              "Eddie": 11.6
+              "Joshua": 36.7,
+              "Eddie": 11.9
             },
             "rank": 5
           },
@@ -6142,7 +6142,7 @@
           {
             "driver": "Joshua",
             "team": "Alpine",
-            "rating": 36.2,
+            "rating": 36.7,
             "rank": 2
           },
           {
@@ -6178,7 +6178,7 @@
           {
             "driver": "Eddie",
             "team": "Alpine",
-            "rating": 11.6,
+            "rating": 11.9,
             "rank": 8
           },
           {
@@ -6224,10 +6224,10 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 23.9,
+            "rating": 24.3,
             "drivers": {
-              "Joshua": 36.2,
-              "Eddie": 11.6
+              "Joshua": 36.7,
+              "Eddie": 11.9
             },
             "rank": 2
           },
@@ -6768,7 +6768,7 @@
           {
             "driver": "Eddie",
             "team": "Alpine",
-            "rating": 11.6,
+            "rating": 11.9,
             "rank": 9
           },
           {
@@ -6808,10 +6808,10 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 23.9,
+            "rating": 24.0,
             "drivers": {
               "Joshua": 36.2,
-              "Eddie": 11.6
+              "Eddie": 11.9
             },
             "rank": 2
           },
@@ -7158,13 +7158,13 @@
           {
             "driver": "Nick",
             "team": "McLaren",
-            "rating": 39.3,
+            "rating": 40.0,
             "rank": 1
           },
           {
             "driver": "Joshua",
             "team": "Alpine",
-            "rating": 36.2,
+            "rating": 36.7,
             "rank": 2
           },
           {
@@ -7204,15 +7204,15 @@
             "rank": 8
           },
           {
-            "driver": "David",
-            "team": "Ferrari",
-            "rating": 11.8,
+            "driver": "Eddie",
+            "team": "Alpine",
+            "rating": 11.9,
             "rank": 9
           },
           {
-            "driver": "Eddie",
-            "team": "Alpine",
-            "rating": 11.6,
+            "driver": "David",
+            "team": "Ferrari",
+            "rating": 11.8,
             "rank": 10
           },
           {
@@ -7246,18 +7246,18 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 23.9,
+            "rating": 24.3,
             "drivers": {
-              "Joshua": 36.2,
-              "Eddie": 11.6
+              "Joshua": 36.7,
+              "Eddie": 11.9
             },
             "rank": 2
           },
           {
             "constructor": "McLaren",
-            "rating": 23.2,
+            "rating": 23.6,
             "drivers": {
-              "Nick": 39.3,
+              "Nick": 40.0,
               "Gary": 7.2
             },
             "rank": 3
@@ -7504,7 +7504,7 @@
           {
             "driver": "Eddie",
             "team": "Alpine",
-            "rating": 11.6,
+            "rating": 11.9,
             "rank": 10
           },
           {
@@ -7547,10 +7547,10 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 19.4,
+            "rating": 19.5,
             "drivers": {
               "Joshua": 27.2,
-              "Eddie": 11.6
+              "Eddie": 11.9
             },
             "rank": 3
           },
@@ -7914,7 +7914,7 @@
           {
             "driver": "Eddie",
             "team": "Alpine",
-            "rating": 11.6,
+            "rating": 11.9,
             "rank": 9
           },
           {
@@ -7948,9 +7948,9 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 19.8,
+            "rating": 20.0,
             "drivers": {
-              "Eddie": 11.6,
+              "Eddie": 11.9,
               "Joshua": 28.1
             },
             "rank": 2
@@ -8942,45 +8942,45 @@
             "rank": 1
           },
           {
-            "driver": "Erick",
-            "team": "Ferrari",
-            "rating": 39.0,
+            "driver": "Nick",
+            "team": "McLaren",
+            "rating": 40.7,
             "rank": 2
           },
           {
-            "driver": "Del",
-            "team": "Aston Martin",
-            "rating": 34.2,
+            "driver": "Erick",
+            "team": "Ferrari",
+            "rating": 39.0,
             "rank": 3
           },
           {
             "driver": "Joshua",
             "team": "Alpine",
-            "rating": 32.1,
+            "rating": 38.1,
             "rank": 4
           },
           {
-            "driver": "Nick",
-            "team": "McLaren",
-            "rating": 30.3,
+            "driver": "Del",
+            "team": "Aston Martin",
+            "rating": 34.2,
             "rank": 5
+          },
+          {
+            "driver": "Patrick",
+            "team": "VCARB",
+            "rating": 23.4,
+            "rank": 6
           },
           {
             "driver": "Eddie",
             "team": "Alpine",
-            "rating": 20.4,
-            "rank": 6
+            "rating": 23.4,
+            "rank": 7
           },
           {
             "driver": "Travis",
             "team": "McLaren",
             "rating": 19.2,
-            "rank": 7
-          },
-          {
-            "driver": "Patrick",
-            "team": "VCARB",
-            "rating": 15.4,
             "rank": 8
           },
           {
@@ -9031,18 +9031,18 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 26.3,
+            "rating": 30.8,
             "drivers": {
-              "Eddie": 20.4,
-              "Joshua": 32.1
+              "Eddie": 23.4,
+              "Joshua": 38.1
             },
             "rank": 3
           },
           {
             "constructor": "McLaren",
-            "rating": 24.8,
+            "rating": 30.0,
             "drivers": {
-              "Nick": 30.3,
+              "Nick": 40.7,
               "Travis": 19.2
             },
             "rank": 4
@@ -9058,9 +9058,9 @@
           },
           {
             "constructor": "VCARB",
-            "rating": 8.1,
+            "rating": 12.1,
             "drivers": {
-              "Patrick": 15.4,
+              "Patrick": 23.4,
               "Brently": 0.7
             },
             "rank": 6
@@ -9224,7 +9224,7 @@
           {
             "driver": "Joshua",
             "team": "Alpine",
-            "rating": 36.2,
+            "rating": 36.7,
             "rank": 4
           },
           {
@@ -9242,7 +9242,7 @@
           {
             "driver": "Patrick",
             "team": "VCARB",
-            "rating": 22.5,
+            "rating": 23.0,
             "rank": 7
           },
           {
@@ -9258,14 +9258,14 @@
             "rank": 9
           },
           {
-            "driver": "Brently",
-            "team": "VCARB",
-            "rating": 11.6,
+            "driver": "Eddie",
+            "team": "Alpine",
+            "rating": 11.9,
             "rank": 10
           },
           {
-            "driver": "Eddie",
-            "team": "Alpine",
+            "driver": "Brently",
+            "team": "VCARB",
             "rating": 11.6,
             "rank": 11
           },
@@ -9308,10 +9308,10 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 23.9,
+            "rating": 24.3,
             "drivers": {
-              "Eddie": 11.6,
-              "Joshua": 36.2
+              "Eddie": 11.9,
+              "Joshua": 36.7
             },
             "rank": 4
           },
@@ -9326,9 +9326,9 @@
           },
           {
             "constructor": "VCARB",
-            "rating": 17.0,
+            "rating": 17.3,
             "drivers": {
-              "Patrick": 22.5,
+              "Patrick": 23.0,
               "Brently": 11.6
             },
             "rank": 6
@@ -9346,7 +9346,7 @@
           {
             "driver": "Joshua",
             "team": "Alpine",
-            "rating": 36.2,
+            "rating": 36.7,
             "rank": 2
           },
           {
@@ -9358,7 +9358,7 @@
           {
             "driver": "Patrick",
             "team": "VCARB",
-            "rating": 22.5,
+            "rating": 23.0,
             "rank": 4
           },
           {
@@ -9386,14 +9386,14 @@
             "rank": 8
           },
           {
-            "driver": "Brently",
-            "team": "VCARB",
-            "rating": 11.6,
+            "driver": "Eddie",
+            "team": "Alpine",
+            "rating": 11.9,
             "rank": 9
           },
           {
-            "driver": "Eddie",
-            "team": "Alpine",
+            "driver": "Brently",
+            "team": "VCARB",
             "rating": 11.6,
             "rank": 10
           },
@@ -9423,10 +9423,10 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 23.9,
+            "rating": 24.3,
             "drivers": {
-              "Eddie": 11.6,
-              "Joshua": 36.2
+              "Eddie": 11.9,
+              "Joshua": 36.7
             },
             "rank": 2
           },
@@ -9442,9 +9442,9 @@
           },
           {
             "constructor": "VCARB",
-            "rating": 17.0,
+            "rating": 17.3,
             "drivers": {
-              "Patrick": 22.5,
+              "Patrick": 23.0,
               "Brently": 11.6
             },
             "rank": 4
@@ -9922,14 +9922,14 @@
             "rank": 8
           },
           {
-            "driver": "Brently",
-            "team": "VCARB",
-            "rating": 11.6,
+            "driver": "Eddie",
+            "team": "Alpine",
+            "rating": 11.9,
             "rank": 9
           },
           {
-            "driver": "Eddie",
-            "team": "Alpine",
+            "driver": "Brently",
+            "team": "VCARB",
             "rating": 11.6,
             "rank": 10
           },
@@ -9967,9 +9967,9 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 23.9,
+            "rating": 24.0,
             "drivers": {
-              "Eddie": 11.6,
+              "Eddie": 11.9,
               "Joshua": 36.2
             },
             "rank": 3
@@ -10278,13 +10278,13 @@
           {
             "driver": "Nick",
             "team": "McLaren",
-            "rating": 39.3,
+            "rating": 40.0,
             "rank": 1
           },
           {
             "driver": "Joshua",
             "team": "Alpine",
-            "rating": 36.2,
+            "rating": 36.7,
             "rank": 2
           },
           {
@@ -10308,7 +10308,7 @@
           {
             "driver": "Patrick",
             "team": "VCARB",
-            "rating": 22.5,
+            "rating": 23.0,
             "rank": 6
           },
           {
@@ -10324,14 +10324,14 @@
             "rank": 8
           },
           {
-            "driver": "Brently",
-            "team": "VCARB",
-            "rating": 11.6,
+            "driver": "Eddie",
+            "team": "Alpine",
+            "rating": 11.9,
             "rank": 9
           },
           {
-            "driver": "Eddie",
-            "team": "Alpine",
+            "driver": "Brently",
+            "team": "VCARB",
             "rating": 11.6,
             "rank": 10
           },
@@ -10361,19 +10361,19 @@
           },
           {
             "constructor": "McLaren",
-            "rating": 26.4,
+            "rating": 26.7,
             "drivers": {
-              "Nick": 39.3,
+              "Nick": 40.0,
               "Travis": 13.5
             },
             "rank": 2
           },
           {
             "constructor": "Alpine",
-            "rating": 23.9,
+            "rating": 24.3,
             "drivers": {
-              "Eddie": 11.6,
-              "Joshua": 36.2
+              "Eddie": 11.9,
+              "Joshua": 36.7
             },
             "rank": 3
           },
@@ -10389,9 +10389,9 @@
           },
           {
             "constructor": "VCARB",
-            "rating": 17.0,
+            "rating": 17.3,
             "drivers": {
-              "Patrick": 22.5,
+              "Patrick": 23.0,
               "Brently": 11.6
             },
             "rank": 5
@@ -10422,15 +10422,15 @@
             "rank": 2
           },
           {
-            "driver": "Nick",
-            "team": "McLaren",
-            "rating": 22.7,
+            "driver": "Patrick",
+            "team": "VCARB",
+            "rating": 23.0,
             "rank": 3
           },
           {
-            "driver": "Patrick",
-            "team": "VCARB",
-            "rating": 22.5,
+            "driver": "Nick",
+            "team": "McLaren",
+            "rating": 22.7,
             "rank": 4
           },
           {
@@ -10504,9 +10504,9 @@
           },
           {
             "constructor": "VCARB",
-            "rating": 17.0,
+            "rating": 17.3,
             "drivers": {
-              "Patrick": 22.5,
+              "Patrick": 23.0,
               "Brently": 11.6
             },
             "rank": 3
@@ -10606,7 +10606,7 @@
           {
             "driver": "Eddie",
             "team": "Alpine",
-            "rating": 11.6,
+            "rating": 11.9,
             "rank": 11
           },
           {
@@ -10657,9 +10657,9 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 19.4,
+            "rating": 19.5,
             "drivers": {
-              "Eddie": 11.6,
+              "Eddie": 11.9,
               "Joshua": 27.2
             },
             "rank": 5
@@ -11036,7 +11036,7 @@
           {
             "driver": "Eddie",
             "team": "Alpine",
-            "rating": 11.6,
+            "rating": 11.9,
             "rank": 9
           },
           {
@@ -11091,10 +11091,10 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 19.8,
+            "rating": 20.0,
             "drivers": {
               "Joshua": 28.1,
-              "Eddie": 11.6
+              "Eddie": 11.9
             },
             "rank": 3
           },
@@ -12210,75 +12210,75 @@
       "COTA": {
         "driver_ratings": [
           {
+            "driver": "Jairo",
+            "team": "Mercedes",
+            "rating": 44.8,
+            "rank": 1
+          },
+          {
+            "driver": "Nick",
+            "team": "McLaren",
+            "rating": 40.7,
+            "rank": 2
+          },
+          {
+            "driver": "Jelly",
+            "team": "VCARB",
+            "rating": 39.0,
+            "rank": 3
+          },
+          {
             "driver": "Erick",
             "team": "Ferrari",
             "rating": 39.0,
-            "rank": 1
+            "rank": 4
+          },
+          {
+            "driver": "Joshua",
+            "team": "Alpine",
+            "rating": 38.1,
+            "rank": 5
           },
           {
             "driver": "Del",
             "team": "Aston Martin",
             "rating": 34.2,
-            "rank": 2
-          },
-          {
-            "driver": "Joshua",
-            "team": "Alpine",
-            "rating": 32.1,
-            "rank": 3
-          },
-          {
-            "driver": "Nick",
-            "team": "McLaren",
-            "rating": 30.3,
-            "rank": 4
-          },
-          {
-            "driver": "Eddie",
-            "team": "Alpine",
-            "rating": 20.4,
-            "rank": 5
-          },
-          {
-            "driver": "Travis",
-            "team": "McLaren",
-            "rating": 19.2,
             "rank": 6
           },
           {
             "driver": "Patrick",
             "team": "VCARB",
-            "rating": 15.4,
+            "rating": 23.4,
             "rank": 7
+          },
+          {
+            "driver": "Eddie",
+            "team": "Alpine",
+            "rating": 23.4,
+            "rank": 8
+          },
+          {
+            "driver": "Matthew",
+            "team": "Red Bull",
+            "rating": 19.3,
+            "rank": 9
+          },
+          {
+            "driver": "Travis",
+            "team": "McLaren",
+            "rating": 19.2,
+            "rank": 10
           },
           {
             "driver": "Boz",
             "team": "Aston Martin",
             "rating": 14.2,
-            "rank": 8
+            "rank": 11
           },
           {
             "driver": "Leo",
             "team": "Ferrari",
             "rating": 11.6,
-            "rank": 9
-          },
-          {
-            "driver": "Jelly",
-            "team": "VCARB",
-            "rating": 9.0,
-            "rank": 10
-          },
-          {
-            "driver": "Jairo",
-            "team": "Mercedes",
-            "rating": 6.8,
-            "rank": 11
-          },
-          {
-            "driver": "Matthew",
-            "team": "Red Bull",
-            "rating": 3.3,
             "rank": 12
           },
           {
@@ -12296,13 +12296,31 @@
         ],
         "constructor_ratings": [
           {
-            "constructor": "Alpine",
-            "rating": 26.3,
+            "constructor": "VCARB",
+            "rating": 31.2,
             "drivers": {
-              "Joshua": 32.1,
-              "Eddie": 20.4
+              "Patrick": 23.4,
+              "Jelly": 39.0
             },
             "rank": 1
+          },
+          {
+            "constructor": "Alpine",
+            "rating": 30.8,
+            "drivers": {
+              "Joshua": 38.1,
+              "Eddie": 23.4
+            },
+            "rank": 2
+          },
+          {
+            "constructor": "McLaren",
+            "rating": 30.0,
+            "drivers": {
+              "Nick": 40.7,
+              "Travis": 19.2
+            },
+            "rank": 3
           },
           {
             "constructor": "Ferrari",
@@ -12311,16 +12329,7 @@
               "Erick": 39.0,
               "Leo": 11.6
             },
-            "rank": 2
-          },
-          {
-            "constructor": "McLaren",
-            "rating": 24.8,
-            "drivers": {
-              "Nick": 30.3,
-              "Travis": 19.2
-            },
-            "rank": 3
+            "rank": 4
           },
           {
             "constructor": "Aston Martin",
@@ -12329,32 +12338,23 @@
               "Del": 34.2,
               "Boz": 14.2
             },
-            "rank": 4
-          },
-          {
-            "constructor": "VCARB",
-            "rating": 12.2,
-            "drivers": {
-              "Patrick": 15.4,
-              "Jelly": 9.0
-            },
             "rank": 5
           },
           {
             "constructor": "Mercedes",
-            "rating": 4.3,
+            "rating": 23.3,
             "drivers": {
               "Jaden": 1.9,
-              "Jairo": 6.8
+              "Jairo": 44.8
             },
             "rank": 6
           },
           {
             "constructor": "Red Bull",
-            "rating": 2.0,
+            "rating": 10.0,
             "drivers": {
               "Brently": 0.7,
-              "Matthew": 3.3
+              "Matthew": 19.3
             },
             "rank": 7
           }
@@ -12530,7 +12530,7 @@
           {
             "driver": "Joshua",
             "team": "Alpine",
-            "rating": 36.2,
+            "rating": 36.7,
             "rank": 3
           },
           {
@@ -12542,7 +12542,7 @@
           {
             "driver": "Jairo",
             "team": "Mercedes",
-            "rating": 29.3,
+            "rating": 30.4,
             "rank": 5
           },
           {
@@ -12554,7 +12554,7 @@
           {
             "driver": "Jelly",
             "team": "VCARB",
-            "rating": 25.7,
+            "rating": 26.6,
             "rank": 7
           },
           {
@@ -12566,7 +12566,7 @@
           {
             "driver": "Patrick",
             "team": "VCARB",
-            "rating": 22.5,
+            "rating": 23.0,
             "rank": 9
           },
           {
@@ -12576,27 +12576,27 @@
             "rank": 10
           },
           {
-            "driver": "Leo",
-            "team": "Ferrari",
-            "rating": 11.6,
+            "driver": "Eddie",
+            "team": "Alpine",
+            "rating": 11.9,
             "rank": 11
           },
           {
-            "driver": "Brently",
-            "team": "Red Bull",
+            "driver": "Leo",
+            "team": "Ferrari",
             "rating": 11.6,
             "rank": 12
           },
           {
-            "driver": "Eddie",
-            "team": "Alpine",
+            "driver": "Brently",
+            "team": "Red Bull",
             "rating": 11.6,
             "rank": 13
           },
           {
             "driver": "Matthew",
             "team": "Red Bull",
-            "rating": 8.8,
+            "rating": 9.3,
             "rank": 14
           }
         ],
@@ -12620,47 +12620,47 @@
             "rank": 2
           },
           {
+            "constructor": "Mercedes",
+            "rating": 28.5,
+            "drivers": {
+              "Jaden": 26.6,
+              "Jairo": 30.4
+            },
+            "rank": 3
+          },
+          {
             "constructor": "Aston Martin",
             "rating": 28.3,
             "drivers": {
               "Del": 23.6,
               "Boz": 33.0
             },
-            "rank": 3
-          },
-          {
-            "constructor": "Mercedes",
-            "rating": 27.9,
-            "drivers": {
-              "Jaden": 26.6,
-              "Jairo": 29.3
-            },
             "rank": 4
           },
           {
             "constructor": "VCARB",
-            "rating": 24.1,
+            "rating": 24.8,
             "drivers": {
-              "Patrick": 22.5,
-              "Jelly": 25.7
+              "Patrick": 23.0,
+              "Jelly": 26.6
             },
             "rank": 5
           },
           {
             "constructor": "Alpine",
-            "rating": 23.9,
+            "rating": 24.3,
             "drivers": {
-              "Joshua": 36.2,
-              "Eddie": 11.6
+              "Joshua": 36.7,
+              "Eddie": 11.9
             },
             "rank": 6
           },
           {
             "constructor": "Red Bull",
-            "rating": 10.2,
+            "rating": 10.5,
             "drivers": {
               "Brently": 11.6,
-              "Matthew": 8.8
+              "Matthew": 9.3
             },
             "rank": 7
           }
@@ -12677,13 +12677,13 @@
           {
             "driver": "Joshua",
             "team": "Alpine",
-            "rating": 36.2,
+            "rating": 36.7,
             "rank": 2
           },
           {
             "driver": "Jairo",
             "team": "Mercedes",
-            "rating": 29.3,
+            "rating": 30.4,
             "rank": 3
           },
           {
@@ -12695,7 +12695,7 @@
           {
             "driver": "Jelly",
             "team": "VCARB",
-            "rating": 25.7,
+            "rating": 26.6,
             "rank": 5
           },
           {
@@ -12707,7 +12707,7 @@
           {
             "driver": "Patrick",
             "team": "VCARB",
-            "rating": 22.5,
+            "rating": 23.0,
             "rank": 7
           },
           {
@@ -12723,27 +12723,27 @@
             "rank": 9
           },
           {
-            "driver": "Leo",
-            "team": "Ferrari",
-            "rating": 11.6,
+            "driver": "Eddie",
+            "team": "Alpine",
+            "rating": 11.9,
             "rank": 10
           },
           {
-            "driver": "Brently",
-            "team": "Red Bull",
+            "driver": "Leo",
+            "team": "Ferrari",
             "rating": 11.6,
             "rank": 11
           },
           {
-            "driver": "Eddie",
-            "team": "Alpine",
+            "driver": "Brently",
+            "team": "Red Bull",
             "rating": 11.6,
             "rank": 12
           },
           {
             "driver": "Matthew",
             "team": "Red Bull",
-            "rating": 8.8,
+            "rating": 9.3,
             "rank": 13
           },
           {
@@ -12765,28 +12765,28 @@
           },
           {
             "constructor": "Mercedes",
-            "rating": 27.9,
+            "rating": 28.5,
             "drivers": {
               "Jaden": 26.6,
-              "Jairo": 29.3
+              "Jairo": 30.4
             },
             "rank": 2
           },
           {
             "constructor": "VCARB",
-            "rating": 24.1,
+            "rating": 24.8,
             "drivers": {
-              "Patrick": 22.5,
-              "Jelly": 25.7
+              "Patrick": 23.0,
+              "Jelly": 26.6
             },
             "rank": 3
           },
           {
             "constructor": "Alpine",
-            "rating": 23.9,
+            "rating": 24.3,
             "drivers": {
-              "Joshua": 36.2,
-              "Eddie": 11.6
+              "Joshua": 36.7,
+              "Eddie": 11.9
             },
             "rank": 4
           },
@@ -12810,10 +12810,10 @@
           },
           {
             "constructor": "Red Bull",
-            "rating": 10.2,
+            "rating": 10.5,
             "drivers": {
               "Brently": 11.6,
-              "Matthew": 8.8
+              "Matthew": 9.3
             },
             "rank": 7
           }
@@ -13142,7 +13142,7 @@
           {
             "driver": "Jairo",
             "team": "Mercedes",
-            "rating": 29.3,
+            "rating": 30.4,
             "rank": 3
           },
           {
@@ -13154,7 +13154,7 @@
           {
             "driver": "Jelly",
             "team": "VCARB",
-            "rating": 25.7,
+            "rating": 26.6,
             "rank": 5
           },
           {
@@ -13202,7 +13202,7 @@
           {
             "driver": "Matthew",
             "team": "Red Bull",
-            "rating": 8.8,
+            "rating": 9.3,
             "rank": 13
           },
           {
@@ -13233,19 +13233,19 @@
           },
           {
             "constructor": "Mercedes",
-            "rating": 27.9,
+            "rating": 28.5,
             "drivers": {
               "Jaden": 26.6,
-              "Jairo": 29.3
+              "Jairo": 30.4
             },
             "rank": 3
           },
           {
             "constructor": "VCARB",
-            "rating": 24.8,
+            "rating": 25.3,
             "drivers": {
               "Patrick": 24.0,
-              "Jelly": 25.7
+              "Jelly": 26.6
             },
             "rank": 4
           },
@@ -13269,10 +13269,10 @@
           },
           {
             "constructor": "Red Bull",
-            "rating": 9.4,
+            "rating": 9.6,
             "drivers": {
               "Brently": 9.9,
-              "Matthew": 8.8
+              "Matthew": 9.3
             },
             "rank": 7
           }
@@ -13341,14 +13341,14 @@
             "rank": 10
           },
           {
-            "driver": "Brently",
-            "team": "Red Bull",
-            "rating": 11.6,
+            "driver": "Eddie",
+            "team": "Alpine",
+            "rating": 11.9,
             "rank": 11
           },
           {
-            "driver": "Eddie",
-            "team": "Alpine",
+            "driver": "Brently",
+            "team": "Red Bull",
             "rating": 11.6,
             "rank": 12
           },
@@ -13395,10 +13395,10 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 23.9,
+            "rating": 24.0,
             "drivers": {
               "Joshua": 36.2,
-              "Eddie": 11.6
+              "Eddie": 11.9
             },
             "rank": 4
           },
@@ -13601,7 +13601,7 @@
           {
             "driver": "Jairo",
             "team": "Mercedes",
-            "rating": 29.3,
+            "rating": 30.4,
             "rank": 3
           },
           {
@@ -13625,7 +13625,7 @@
           {
             "driver": "Jelly",
             "team": "VCARB",
-            "rating": 25.7,
+            "rating": 26.6,
             "rank": 7
           },
           {
@@ -13667,7 +13667,7 @@
           {
             "driver": "Matthew",
             "team": "Red Bull",
-            "rating": 8.8,
+            "rating": 9.3,
             "rank": 14
           }
         ],
@@ -13692,19 +13692,19 @@
           },
           {
             "constructor": "Mercedes",
-            "rating": 27.9,
+            "rating": 28.5,
             "drivers": {
               "Jaden": 26.6,
-              "Jairo": 29.3
+              "Jairo": 30.4
             },
             "rank": 3
           },
           {
             "constructor": "VCARB",
-            "rating": 27.1,
+            "rating": 27.6,
             "drivers": {
               "Patrick": 28.6,
-              "Jelly": 25.7
+              "Jelly": 26.6
             },
             "rank": 4
           },
@@ -13728,10 +13728,10 @@
           },
           {
             "constructor": "Red Bull",
-            "rating": 13.9,
+            "rating": 14.1,
             "drivers": {
               "Brently": 18.9,
-              "Matthew": 8.8
+              "Matthew": 9.3
             },
             "rank": 7
           }
@@ -13742,13 +13742,13 @@
           {
             "driver": "Nick",
             "team": "McLaren",
-            "rating": 39.3,
+            "rating": 40.0,
             "rank": 1
           },
           {
             "driver": "Joshua",
             "team": "Alpine",
-            "rating": 36.2,
+            "rating": 36.7,
             "rank": 2
           },
           {
@@ -13760,7 +13760,7 @@
           {
             "driver": "Jairo",
             "team": "Mercedes",
-            "rating": 29.3,
+            "rating": 30.4,
             "rank": 4
           },
           {
@@ -13772,7 +13772,7 @@
           {
             "driver": "Jelly",
             "team": "VCARB",
-            "rating": 25.7,
+            "rating": 26.6,
             "rank": 6
           },
           {
@@ -13784,7 +13784,7 @@
           {
             "driver": "Patrick",
             "team": "VCARB",
-            "rating": 22.5,
+            "rating": 23.0,
             "rank": 8
           },
           {
@@ -13794,20 +13794,20 @@
             "rank": 9
           },
           {
-            "driver": "Leo",
-            "team": "Ferrari",
-            "rating": 11.6,
+            "driver": "Eddie",
+            "team": "Alpine",
+            "rating": 11.9,
             "rank": 10
           },
           {
-            "driver": "Brently",
-            "team": "Red Bull",
+            "driver": "Leo",
+            "team": "Ferrari",
             "rating": 11.6,
             "rank": 11
           },
           {
-            "driver": "Eddie",
-            "team": "Alpine",
+            "driver": "Brently",
+            "team": "Red Bull",
             "rating": 11.6,
             "rank": 12
           },
@@ -13820,44 +13820,44 @@
           {
             "driver": "Matthew",
             "team": "Red Bull",
-            "rating": 8.8,
+            "rating": 9.3,
             "rank": 14
           }
         ],
         "constructor_ratings": [
           {
             "constructor": "Mercedes",
-            "rating": 27.9,
+            "rating": 28.5,
             "drivers": {
               "Jaden": 26.6,
-              "Jairo": 29.3
+              "Jairo": 30.4
             },
             "rank": 1
           },
           {
             "constructor": "McLaren",
-            "rating": 26.4,
+            "rating": 26.7,
             "drivers": {
-              "Nick": 39.3,
+              "Nick": 40.0,
               "Travis": 13.5
             },
             "rank": 2
           },
           {
             "constructor": "VCARB",
-            "rating": 24.1,
+            "rating": 24.8,
             "drivers": {
-              "Patrick": 22.5,
-              "Jelly": 25.7
+              "Patrick": 23.0,
+              "Jelly": 26.6
             },
             "rank": 3
           },
           {
             "constructor": "Alpine",
-            "rating": 23.9,
+            "rating": 24.3,
             "drivers": {
-              "Joshua": 36.2,
-              "Eddie": 11.6
+              "Joshua": 36.7,
+              "Eddie": 11.9
             },
             "rank": 4
           },
@@ -13881,10 +13881,10 @@
           },
           {
             "constructor": "Red Bull",
-            "rating": 10.2,
+            "rating": 10.5,
             "drivers": {
               "Brently": 11.6,
-              "Matthew": 8.8
+              "Matthew": 9.3
             },
             "rank": 7
           }
@@ -13895,7 +13895,7 @@
           {
             "driver": "Jairo",
             "team": "Mercedes",
-            "rating": 29.3,
+            "rating": 30.4,
             "rank": 1
           },
           {
@@ -13913,25 +13913,25 @@
           {
             "driver": "Jelly",
             "team": "VCARB",
-            "rating": 25.7,
+            "rating": 26.6,
             "rank": 4
+          },
+          {
+            "driver": "Patrick",
+            "team": "VCARB",
+            "rating": 23.0,
+            "rank": 5
           },
           {
             "driver": "Del",
             "team": "Aston Martin",
             "rating": 23.0,
-            "rank": 5
+            "rank": 6
           },
           {
             "driver": "Nick",
             "team": "McLaren",
             "rating": 22.7,
-            "rank": 6
-          },
-          {
-            "driver": "Patrick",
-            "team": "VCARB",
-            "rating": 22.5,
             "rank": 7
           },
           {
@@ -13961,7 +13961,7 @@
           {
             "driver": "Matthew",
             "team": "Red Bull",
-            "rating": 8.8,
+            "rating": 9.3,
             "rank": 12
           },
           {
@@ -13980,19 +13980,19 @@
         "constructor_ratings": [
           {
             "constructor": "Mercedes",
-            "rating": 27.9,
+            "rating": 28.5,
             "drivers": {
               "Jaden": 26.6,
-              "Jairo": 29.3
+              "Jairo": 30.4
             },
             "rank": 1
           },
           {
             "constructor": "VCARB",
-            "rating": 24.1,
+            "rating": 24.8,
             "drivers": {
-              "Patrick": 22.5,
-              "Jelly": 25.7
+              "Patrick": 23.0,
+              "Jelly": 26.6
             },
             "rank": 2
           },
@@ -14025,10 +14025,10 @@
           },
           {
             "constructor": "Red Bull",
-            "rating": 10.2,
+            "rating": 10.5,
             "drivers": {
               "Brently": 11.6,
-              "Matthew": 8.8
+              "Matthew": 9.3
             },
             "rank": 6
           },
@@ -14114,7 +14114,7 @@
           {
             "driver": "Eddie",
             "team": "Alpine",
-            "rating": 11.6,
+            "rating": 11.9,
             "rank": 12
           },
           {
@@ -14160,10 +14160,10 @@
           },
           {
             "constructor": "Alpine",
-            "rating": 19.4,
+            "rating": 19.5,
             "drivers": {
               "Joshua": 27.2,
-              "Eddie": 11.6
+              "Eddie": 11.9
             },
             "rank": 4
           },
@@ -14587,7 +14587,7 @@
           {
             "driver": "Eddie",
             "team": "Red Bull",
-            "rating": 11.6,
+            "rating": 11.9,
             "rank": 7
           },
           {
@@ -14657,10 +14657,10 @@
           },
           {
             "constructor": "Red Bull",
-            "rating": 19.8,
+            "rating": 20.0,
             "drivers": {
               "Joshua": 28.1,
-              "Eddie": 11.6
+              "Eddie": 11.9
             },
             "rank": 2
           },
@@ -15941,69 +15941,69 @@
       "COTA": {
         "driver_ratings": [
           {
-            "driver": "Del",
-            "team": "McLaren",
-            "rating": 34.2,
+            "driver": "Jairo",
+            "team": "Mercedes",
+            "rating": 44.8,
             "rank": 1
-          },
-          {
-            "driver": "Joshua",
-            "team": "Red Bull",
-            "rating": 32.1,
-            "rank": 2
           },
           {
             "driver": "Nick",
             "team": "McLaren",
-            "rating": 30.3,
+            "rating": 40.7,
+            "rank": 2
+          },
+          {
+            "driver": "Jelly",
+            "team": "Cadillac",
+            "rating": 39.0,
             "rank": 3
           },
           {
-            "driver": "Eddie",
+            "driver": "Joshua",
             "team": "Red Bull",
-            "rating": 20.4,
+            "rating": 38.1,
             "rank": 4
+          },
+          {
+            "driver": "Del",
+            "team": "McLaren",
+            "rating": 34.2,
+            "rank": 5
           },
           {
             "driver": "Patrick",
             "team": "Cadillac",
-            "rating": 15.4,
-            "rank": 5
+            "rating": 23.4,
+            "rank": 6
+          },
+          {
+            "driver": "Eddie",
+            "team": "Red Bull",
+            "rating": 23.4,
+            "rank": 7
+          },
+          {
+            "driver": "Matthew",
+            "team": "Haas",
+            "rating": 19.3,
+            "rank": 8
           },
           {
             "driver": "Boz",
             "team": "Audi",
             "rating": 14.2,
-            "rank": 6
+            "rank": 9
           },
           {
             "driver": "Leo",
             "team": "Ferrari",
             "rating": 11.6,
-            "rank": 7
-          },
-          {
-            "driver": "Jelly",
-            "team": "Cadillac",
-            "rating": 9.0,
-            "rank": 8
-          },
-          {
-            "driver": "Jairo",
-            "team": "Mercedes",
-            "rating": 6.8,
-            "rank": 9
+            "rank": 10
           },
           {
             "driver": "Randy",
             "team": "Mercedes",
             "rating": 5.2,
-            "rank": 10
-          },
-          {
-            "driver": "Matthew",
-            "team": "Haas",
-            "rating": 3.3,
             "rank": 11
           },
           {
@@ -16040,30 +16040,48 @@
         "constructor_ratings": [
           {
             "constructor": "McLaren",
-            "rating": 32.3,
+            "rating": 37.5,
             "drivers": {
-              "Nick": 30.3,
+              "Nick": 40.7,
               "Del": 34.2
             },
             "rank": 1
           },
           {
-            "constructor": "Red Bull",
-            "rating": 26.3,
+            "constructor": "Cadillac",
+            "rating": 31.2,
             "drivers": {
-              "Joshua": 32.1,
-              "Eddie": 20.4
+              "Patrick": 23.4,
+              "Jelly": 39.0
             },
             "rank": 2
           },
           {
-            "constructor": "Cadillac",
-            "rating": 12.2,
+            "constructor": "Red Bull",
+            "rating": 30.8,
             "drivers": {
-              "Patrick": 15.4,
-              "Jelly": 9.0
+              "Joshua": 38.1,
+              "Eddie": 23.4
             },
             "rank": 3
+          },
+          {
+            "constructor": "Mercedes",
+            "rating": 25.0,
+            "drivers": {
+              "Jairo": 44.8,
+              "Randy": 5.2
+            },
+            "rank": 4
+          },
+          {
+            "constructor": "Haas",
+            "rating": 10.0,
+            "drivers": {
+              "Brently": 0.7,
+              "Matthew": 19.3
+            },
+            "rank": 5
           },
           {
             "constructor": "Audi",
@@ -16072,7 +16090,7 @@
               "Boz": 14.2,
               "Evelo": 2.3
             },
-            "rank": 4
+            "rank": 6
           },
           {
             "constructor": "Ferrari",
@@ -16081,16 +16099,7 @@
               "Jaden": 1.9,
               "Leo": 11.6
             },
-            "rank": 5
-          },
-          {
-            "constructor": "Mercedes",
-            "rating": 6.0,
-            "drivers": {
-              "Jairo": 6.8,
-              "Randy": 5.2
-            },
-            "rank": 6
+            "rank": 7
           },
           {
             "constructor": "Williams",
@@ -16098,15 +16107,6 @@
             "drivers": {
               "Grayson": 1.7,
               "Josh C.": 3.0
-            },
-            "rank": 7
-          },
-          {
-            "constructor": "Haas",
-            "rating": 2.0,
-            "drivers": {
-              "Brently": 0.7,
-              "Matthew": 3.3
             },
             "rank": 8
           }
@@ -16297,7 +16297,7 @@
           {
             "driver": "Joshua",
             "team": "Red Bull",
-            "rating": 36.2,
+            "rating": 36.7,
             "rank": 2
           },
           {
@@ -16309,19 +16309,19 @@
           {
             "driver": "Jairo",
             "team": "Mercedes",
-            "rating": 29.3,
+            "rating": 30.4,
             "rank": 4
+          },
+          {
+            "driver": "Jelly",
+            "team": "Cadillac",
+            "rating": 26.6,
+            "rank": 5
           },
           {
             "driver": "Jaden",
             "team": "Ferrari",
             "rating": 26.6,
-            "rank": 5
-          },
-          {
-            "driver": "Jelly",
-            "team": "Cadillac",
-            "rating": 25.7,
             "rank": 6
           },
           {
@@ -16333,31 +16333,31 @@
           {
             "driver": "Patrick",
             "team": "Cadillac",
-            "rating": 22.5,
+            "rating": 23.0,
             "rank": 8
+          },
+          {
+            "driver": "Eddie",
+            "team": "Red Bull",
+            "rating": 11.9,
+            "rank": 9
           },
           {
             "driver": "Leo",
             "team": "Ferrari",
             "rating": 11.6,
-            "rank": 9
+            "rank": 10
           },
           {
             "driver": "Brently",
             "team": "Haas",
-            "rating": 11.6,
-            "rank": 10
-          },
-          {
-            "driver": "Eddie",
-            "team": "Red Bull",
             "rating": 11.6,
             "rank": 11
           },
           {
             "driver": "Matthew",
             "team": "Haas",
-            "rating": 8.8,
+            "rating": 9.3,
             "rank": 12
           },
           {
@@ -16397,19 +16397,19 @@
           },
           {
             "constructor": "Cadillac",
-            "rating": 24.1,
+            "rating": 24.8,
             "drivers": {
-              "Patrick": 22.5,
-              "Jelly": 25.7
+              "Patrick": 23.0,
+              "Jelly": 26.6
             },
             "rank": 2
           },
           {
             "constructor": "Red Bull",
-            "rating": 23.9,
+            "rating": 24.3,
             "drivers": {
-              "Joshua": 36.2,
-              "Eddie": 11.6
+              "Joshua": 36.7,
+              "Eddie": 11.9
             },
             "rank": 3
           },
@@ -16423,29 +16423,29 @@
             "rank": 4
           },
           {
+            "constructor": "Mercedes",
+            "rating": 17.8,
+            "drivers": {
+              "Jairo": 30.4,
+              "Randy": 5.2
+            },
+            "rank": 5
+          },
+          {
             "constructor": "Audi",
             "rating": 17.6,
             "drivers": {
               "Boz": 33.0,
               "Evelo": 2.3
             },
-            "rank": 5
-          },
-          {
-            "constructor": "Mercedes",
-            "rating": 17.2,
-            "drivers": {
-              "Jairo": 29.3,
-              "Randy": 5.2
-            },
             "rank": 6
           },
           {
             "constructor": "Haas",
-            "rating": 10.2,
+            "rating": 10.5,
             "drivers": {
               "Brently": 11.6,
-              "Matthew": 8.8
+              "Matthew": 9.3
             },
             "rank": 7
           },
@@ -16465,25 +16465,25 @@
           {
             "driver": "Joshua",
             "team": "Red Bull",
-            "rating": 36.2,
+            "rating": 36.7,
             "rank": 1
           },
           {
             "driver": "Jairo",
             "team": "Mercedes",
-            "rating": 29.3,
+            "rating": 30.4,
             "rank": 2
+          },
+          {
+            "driver": "Jelly",
+            "team": "Cadillac",
+            "rating": 26.6,
+            "rank": 3
           },
           {
             "driver": "Jaden",
             "team": "Ferrari",
             "rating": 26.6,
-            "rank": 3
-          },
-          {
-            "driver": "Jelly",
-            "team": "Cadillac",
-            "rating": 25.7,
             "rank": 4
           },
           {
@@ -16495,7 +16495,7 @@
           {
             "driver": "Patrick",
             "team": "Cadillac",
-            "rating": 22.5,
+            "rating": 23.0,
             "rank": 6
           },
           {
@@ -16505,27 +16505,27 @@
             "rank": 7
           },
           {
-            "driver": "Leo",
-            "team": "Ferrari",
-            "rating": 11.6,
+            "driver": "Eddie",
+            "team": "Red Bull",
+            "rating": 11.9,
             "rank": 8
           },
           {
-            "driver": "Brently",
-            "team": "Haas",
+            "driver": "Leo",
+            "team": "Ferrari",
             "rating": 11.6,
             "rank": 9
           },
           {
-            "driver": "Eddie",
-            "team": "Red Bull",
+            "driver": "Brently",
+            "team": "Haas",
             "rating": 11.6,
             "rank": 10
           },
           {
             "driver": "Matthew",
             "team": "Haas",
-            "rating": 8.8,
+            "rating": 9.3,
             "rank": 11
           },
           {
@@ -16562,19 +16562,19 @@
         "constructor_ratings": [
           {
             "constructor": "Cadillac",
-            "rating": 24.1,
+            "rating": 24.8,
             "drivers": {
-              "Patrick": 22.5,
-              "Jelly": 25.7
+              "Patrick": 23.0,
+              "Jelly": 26.6
             },
             "rank": 1
           },
           {
             "constructor": "Red Bull",
-            "rating": 23.9,
+            "rating": 24.3,
             "drivers": {
-              "Joshua": 36.2,
-              "Eddie": 11.6
+              "Joshua": 36.7,
+              "Eddie": 11.9
             },
             "rank": 2
           },
@@ -16598,19 +16598,19 @@
           },
           {
             "constructor": "Mercedes",
-            "rating": 17.2,
+            "rating": 17.8,
             "drivers": {
-              "Jairo": 29.3,
+              "Jairo": 30.4,
               "Randy": 5.2
             },
             "rank": 5
           },
           {
             "constructor": "Haas",
-            "rating": 10.2,
+            "rating": 10.5,
             "drivers": {
               "Brently": 11.6,
-              "Matthew": 8.8
+              "Matthew": 9.3
             },
             "rank": 6
           },
@@ -16999,19 +16999,19 @@
           {
             "driver": "Jairo",
             "team": "Mercedes",
-            "rating": 29.3,
+            "rating": 30.4,
             "rank": 3
+          },
+          {
+            "driver": "Jelly",
+            "team": "Cadillac",
+            "rating": 26.6,
+            "rank": 4
           },
           {
             "driver": "Jaden",
             "team": "Ferrari",
             "rating": 26.6,
-            "rank": 4
-          },
-          {
-            "driver": "Jelly",
-            "team": "Cadillac",
-            "rating": 25.7,
             "rank": 5
           },
           {
@@ -17047,7 +17047,7 @@
           {
             "driver": "Matthew",
             "team": "Haas",
-            "rating": 8.8,
+            "rating": 9.3,
             "rank": 11
           },
           {
@@ -17102,10 +17102,10 @@
           },
           {
             "constructor": "Cadillac",
-            "rating": 24.8,
+            "rating": 25.3,
             "drivers": {
               "Patrick": 24.0,
-              "Jelly": 25.7
+              "Jelly": 26.6
             },
             "rank": 3
           },
@@ -17120,19 +17120,19 @@
           },
           {
             "constructor": "Mercedes",
-            "rating": 17.2,
+            "rating": 17.8,
             "drivers": {
-              "Jairo": 29.3,
+              "Jairo": 30.4,
               "Randy": 5.2
             },
             "rank": 5
           },
           {
             "constructor": "Haas",
-            "rating": 9.4,
+            "rating": 9.6,
             "drivers": {
               "Brently": 9.9,
-              "Matthew": 8.8
+              "Matthew": 9.3
             },
             "rank": 6
           },
@@ -17207,14 +17207,14 @@
             "rank": 8
           },
           {
-            "driver": "Brently",
-            "team": "Haas",
-            "rating": 11.6,
+            "driver": "Eddie",
+            "team": "Red Bull",
+            "rating": 11.9,
             "rank": 9
           },
           {
-            "driver": "Eddie",
-            "team": "Red Bull",
+            "driver": "Brently",
+            "team": "Haas",
             "rating": 11.6,
             "rank": 10
           },
@@ -17285,10 +17285,10 @@
           },
           {
             "constructor": "Red Bull",
-            "rating": 23.9,
+            "rating": 24.0,
             "drivers": {
               "Joshua": 36.2,
-              "Eddie": 11.6
+              "Eddie": 11.9
             },
             "rank": 4
           },
@@ -17521,7 +17521,7 @@
           {
             "driver": "Jairo",
             "team": "Mercedes",
-            "rating": 29.3,
+            "rating": 30.4,
             "rank": 3
           },
           {
@@ -17531,15 +17531,15 @@
             "rank": 4
           },
           {
-            "driver": "Jaden",
-            "team": "Ferrari",
+            "driver": "Jelly",
+            "team": "Cadillac",
             "rating": 26.6,
             "rank": 5
           },
           {
-            "driver": "Jelly",
-            "team": "Cadillac",
-            "rating": 25.7,
+            "driver": "Jaden",
+            "team": "Ferrari",
+            "rating": 26.6,
             "rank": 6
           },
           {
@@ -17575,7 +17575,7 @@
           {
             "driver": "Matthew",
             "team": "Haas",
-            "rating": 8.8,
+            "rating": 9.3,
             "rank": 12
           },
           {
@@ -17615,10 +17615,10 @@
           },
           {
             "constructor": "Cadillac",
-            "rating": 27.1,
+            "rating": 27.6,
             "drivers": {
               "Patrick": 28.6,
-              "Jelly": 25.7
+              "Jelly": 26.6
             },
             "rank": 2
           },
@@ -17642,19 +17642,19 @@
           },
           {
             "constructor": "Mercedes",
-            "rating": 17.2,
+            "rating": 17.8,
             "drivers": {
-              "Jairo": 29.3,
+              "Jairo": 30.4,
               "Randy": 5.2
             },
             "rank": 5
           },
           {
             "constructor": "Haas",
-            "rating": 13.9,
+            "rating": 14.1,
             "drivers": {
               "Brently": 18.9,
-              "Matthew": 8.8
+              "Matthew": 9.3
             },
             "rank": 6
           },
@@ -17683,31 +17683,31 @@
           {
             "driver": "Nick",
             "team": "McLaren",
-            "rating": 39.3,
+            "rating": 40.0,
             "rank": 1
           },
           {
             "driver": "Joshua",
             "team": "Red Bull",
-            "rating": 36.2,
+            "rating": 36.7,
             "rank": 2
           },
           {
             "driver": "Jairo",
             "team": "Mercedes",
-            "rating": 29.3,
+            "rating": 30.4,
             "rank": 3
+          },
+          {
+            "driver": "Jelly",
+            "team": "Cadillac",
+            "rating": 26.6,
+            "rank": 4
           },
           {
             "driver": "Jaden",
             "team": "Ferrari",
             "rating": 26.6,
-            "rank": 4
-          },
-          {
-            "driver": "Jelly",
-            "team": "Cadillac",
-            "rating": 25.7,
             "rank": 5
           },
           {
@@ -17719,24 +17719,24 @@
           {
             "driver": "Patrick",
             "team": "Cadillac",
-            "rating": 22.5,
+            "rating": 23.0,
             "rank": 7
+          },
+          {
+            "driver": "Eddie",
+            "team": "Red Bull",
+            "rating": 11.9,
+            "rank": 8
           },
           {
             "driver": "Leo",
             "team": "Ferrari",
             "rating": 11.6,
-            "rank": 8
+            "rank": 9
           },
           {
             "driver": "Brently",
             "team": "Haas",
-            "rating": 11.6,
-            "rank": 9
-          },
-          {
-            "driver": "Eddie",
-            "team": "Red Bull",
             "rating": 11.6,
             "rank": 10
           },
@@ -17749,7 +17749,7 @@
           {
             "driver": "Matthew",
             "team": "Haas",
-            "rating": 8.8,
+            "rating": 9.3,
             "rank": 12
           },
           {
@@ -17780,28 +17780,28 @@
         "constructor_ratings": [
           {
             "constructor": "McLaren",
-            "rating": 31.5,
+            "rating": 31.8,
             "drivers": {
-              "Nick": 39.3,
+              "Nick": 40.0,
               "Del": 23.6
             },
             "rank": 1
           },
           {
             "constructor": "Cadillac",
-            "rating": 24.1,
+            "rating": 24.8,
             "drivers": {
-              "Patrick": 22.5,
-              "Jelly": 25.7
+              "Patrick": 23.0,
+              "Jelly": 26.6
             },
             "rank": 2
           },
           {
             "constructor": "Red Bull",
-            "rating": 23.9,
+            "rating": 24.3,
             "drivers": {
-              "Joshua": 36.2,
-              "Eddie": 11.6
+              "Joshua": 36.7,
+              "Eddie": 11.9
             },
             "rank": 3
           },
@@ -17816,19 +17816,19 @@
           },
           {
             "constructor": "Mercedes",
-            "rating": 17.2,
+            "rating": 17.8,
             "drivers": {
-              "Jairo": 29.3,
+              "Jairo": 30.4,
               "Randy": 5.2
             },
             "rank": 5
           },
           {
             "constructor": "Haas",
-            "rating": 10.2,
+            "rating": 10.5,
             "drivers": {
               "Brently": 11.6,
-              "Matthew": 8.8
+              "Matthew": 9.3
             },
             "rank": 6
           },
@@ -17857,37 +17857,37 @@
           {
             "driver": "Jairo",
             "team": "Mercedes",
-            "rating": 29.3,
+            "rating": 30.4,
             "rank": 1
+          },
+          {
+            "driver": "Jelly",
+            "team": "Cadillac",
+            "rating": 26.6,
+            "rank": 2
           },
           {
             "driver": "Jaden",
             "team": "Ferrari",
             "rating": 26.6,
-            "rank": 2
+            "rank": 3
           },
           {
-            "driver": "Jelly",
+            "driver": "Patrick",
             "team": "Cadillac",
-            "rating": 25.7,
-            "rank": 3
+            "rating": 23.0,
+            "rank": 4
           },
           {
             "driver": "Del",
             "team": "McLaren",
             "rating": 23.0,
-            "rank": 4
+            "rank": 5
           },
           {
             "driver": "Nick",
             "team": "McLaren",
             "rating": 22.7,
-            "rank": 5
-          },
-          {
-            "driver": "Patrick",
-            "team": "Cadillac",
-            "rating": 22.5,
             "rank": 6
           },
           {
@@ -17911,7 +17911,7 @@
           {
             "driver": "Matthew",
             "team": "Haas",
-            "rating": 8.8,
+            "rating": 9.3,
             "rank": 10
           },
           {
@@ -17954,10 +17954,10 @@
         "constructor_ratings": [
           {
             "constructor": "Cadillac",
-            "rating": 24.1,
+            "rating": 24.8,
             "drivers": {
-              "Patrick": 22.5,
-              "Jelly": 25.7
+              "Patrick": 23.0,
+              "Jelly": 26.6
             },
             "rank": 1
           },
@@ -17981,19 +17981,19 @@
           },
           {
             "constructor": "Mercedes",
-            "rating": 17.2,
+            "rating": 17.8,
             "drivers": {
-              "Jairo": 29.3,
+              "Jairo": 30.4,
               "Randy": 5.2
             },
             "rank": 4
           },
           {
             "constructor": "Haas",
-            "rating": 10.2,
+            "rating": 10.5,
             "drivers": {
               "Brently": 11.6,
-              "Matthew": 8.8
+              "Matthew": 9.3
             },
             "rank": 5
           },
@@ -18085,7 +18085,7 @@
           {
             "driver": "Eddie",
             "team": "Red Bull",
-            "rating": 11.6,
+            "rating": 11.9,
             "rank": 10
           },
           {
@@ -18164,10 +18164,10 @@
           },
           {
             "constructor": "Red Bull",
-            "rating": 19.4,
+            "rating": 19.5,
             "drivers": {
               "Joshua": 27.2,
-              "Eddie": 11.6
+              "Eddie": 11.9
             },
             "rank": 5
           },
@@ -18726,7 +18726,7 @@
         {
           "driver": "Eddie",
           "team": "Red Bull",
-          "rating": 11.6,
+          "rating": 11.9,
           "rank": 7
         },
         {
@@ -18796,10 +18796,10 @@
         },
         {
           "constructor": "Red Bull",
-          "rating": 19.8,
+          "rating": 20.0,
           "drivers": {
             "Joshua": 28.1,
-            "Eddie": 11.6
+            "Eddie": 11.9
           },
           "rank": 2
         },
@@ -20616,69 +20616,69 @@
     "COTA": {
       "driver_ratings": [
         {
-          "driver": "Del",
-          "team": "McLaren",
-          "rating": 34.2,
+          "driver": "Jairo",
+          "team": "Mercedes",
+          "rating": 44.8,
           "rank": 1
-        },
-        {
-          "driver": "Joshua",
-          "team": "Red Bull",
-          "rating": 32.1,
-          "rank": 2
         },
         {
           "driver": "Nick",
           "team": "McLaren",
-          "rating": 30.3,
+          "rating": 40.7,
+          "rank": 2
+        },
+        {
+          "driver": "Jelly",
+          "team": "Cadillac",
+          "rating": 39.0,
           "rank": 3
         },
         {
-          "driver": "Eddie",
+          "driver": "Joshua",
           "team": "Red Bull",
-          "rating": 20.4,
+          "rating": 38.1,
           "rank": 4
+        },
+        {
+          "driver": "Del",
+          "team": "McLaren",
+          "rating": 34.2,
+          "rank": 5
         },
         {
           "driver": "Patrick",
           "team": "Cadillac",
-          "rating": 15.4,
-          "rank": 5
+          "rating": 23.4,
+          "rank": 6
+        },
+        {
+          "driver": "Eddie",
+          "team": "Red Bull",
+          "rating": 23.4,
+          "rank": 7
+        },
+        {
+          "driver": "Matthew",
+          "team": "Haas",
+          "rating": 19.3,
+          "rank": 8
         },
         {
           "driver": "Boz",
           "team": "Audi",
           "rating": 14.2,
-          "rank": 6
+          "rank": 9
         },
         {
           "driver": "Leo",
           "team": "Ferrari",
           "rating": 11.6,
-          "rank": 7
-        },
-        {
-          "driver": "Jelly",
-          "team": "Cadillac",
-          "rating": 9.0,
-          "rank": 8
-        },
-        {
-          "driver": "Jairo",
-          "team": "Mercedes",
-          "rating": 6.8,
-          "rank": 9
+          "rank": 10
         },
         {
           "driver": "Randy",
           "team": "Mercedes",
           "rating": 5.2,
-          "rank": 10
-        },
-        {
-          "driver": "Matthew",
-          "team": "Haas",
-          "rating": 3.3,
           "rank": 11
         },
         {
@@ -20715,30 +20715,48 @@
       "constructor_ratings": [
         {
           "constructor": "McLaren",
-          "rating": 32.3,
+          "rating": 37.5,
           "drivers": {
-            "Nick": 30.3,
+            "Nick": 40.7,
             "Del": 34.2
           },
           "rank": 1
         },
         {
-          "constructor": "Red Bull",
-          "rating": 26.3,
+          "constructor": "Cadillac",
+          "rating": 31.2,
           "drivers": {
-            "Joshua": 32.1,
-            "Eddie": 20.4
+            "Patrick": 23.4,
+            "Jelly": 39.0
           },
           "rank": 2
         },
         {
-          "constructor": "Cadillac",
-          "rating": 12.2,
+          "constructor": "Red Bull",
+          "rating": 30.8,
           "drivers": {
-            "Patrick": 15.4,
-            "Jelly": 9.0
+            "Joshua": 38.1,
+            "Eddie": 23.4
           },
           "rank": 3
+        },
+        {
+          "constructor": "Mercedes",
+          "rating": 25.0,
+          "drivers": {
+            "Jairo": 44.8,
+            "Randy": 5.2
+          },
+          "rank": 4
+        },
+        {
+          "constructor": "Haas",
+          "rating": 10.0,
+          "drivers": {
+            "Brently": 0.7,
+            "Matthew": 19.3
+          },
+          "rank": 5
         },
         {
           "constructor": "Audi",
@@ -20747,7 +20765,7 @@
             "Boz": 14.2,
             "Evelo": 2.3
           },
-          "rank": 4
+          "rank": 6
         },
         {
           "constructor": "Ferrari",
@@ -20756,16 +20774,7 @@
             "Jaden": 1.9,
             "Leo": 11.6
           },
-          "rank": 5
-        },
-        {
-          "constructor": "Mercedes",
-          "rating": 6.0,
-          "drivers": {
-            "Jairo": 6.8,
-            "Randy": 5.2
-          },
-          "rank": 6
+          "rank": 7
         },
         {
           "constructor": "Williams",
@@ -20773,15 +20782,6 @@
           "drivers": {
             "Grayson": 1.7,
             "Josh C.": 3.0
-          },
-          "rank": 7
-        },
-        {
-          "constructor": "Haas",
-          "rating": 2.0,
-          "drivers": {
-            "Brently": 0.7,
-            "Matthew": 3.3
           },
           "rank": 8
         }
@@ -20793,48 +20793,48 @@
           "rank": 1
         },
         {
-          "constructor": "McLaren",
-          "rating": 39.0,
+          "constructor": "Cadillac",
+          "rating": 59.2,
           "rank": 2
+        },
+        {
+          "constructor": "McLaren",
+          "rating": 49.4,
+          "rank": 3
+        },
+        {
+          "constructor": "Mercedes",
+          "rating": 42.7,
+          "rank": 4
         },
         {
           "constructor": "Ferrari",
           "rating": 38.0,
-          "rank": 3
+          "rank": 5
         },
         {
           "constructor": "Aston Martin",
           "rating": 32.6,
-          "rank": 4
-        },
-        {
-          "constructor": "Mercedes",
-          "rating": 30.0,
-          "rank": 5
-        },
-        {
-          "constructor": "VCARB",
-          "rating": 19.6,
           "rank": 6
         },
         {
           "constructor": "Red Bull",
-          "rating": 15.8,
+          "rating": 23.0,
           "rank": 7
+        },
+        {
+          "constructor": "VCARB",
+          "rating": 19.6,
+          "rank": 8
+        },
+        {
+          "constructor": "Haas",
+          "rating": 19.3,
+          "rank": 9
         },
         {
           "constructor": "Alfa Romeo",
           "rating": 14.5,
-          "rank": 8
-        },
-        {
-          "constructor": "Cadillac",
-          "rating": 5.2,
-          "rank": 9
-        },
-        {
-          "constructor": "Haas",
-          "rating": 3.3,
           "rank": 10
         },
         {
@@ -21106,7 +21106,7 @@
         {
           "driver": "Joshua",
           "team": "Red Bull",
-          "rating": 36.2,
+          "rating": 36.7,
           "rank": 2
         },
         {
@@ -21118,19 +21118,19 @@
         {
           "driver": "Jairo",
           "team": "Mercedes",
-          "rating": 29.3,
+          "rating": 30.4,
           "rank": 4
+        },
+        {
+          "driver": "Jelly",
+          "team": "Cadillac",
+          "rating": 26.6,
+          "rank": 5
         },
         {
           "driver": "Jaden",
           "team": "Ferrari",
           "rating": 26.6,
-          "rank": 5
-        },
-        {
-          "driver": "Jelly",
-          "team": "Cadillac",
-          "rating": 25.7,
           "rank": 6
         },
         {
@@ -21142,31 +21142,31 @@
         {
           "driver": "Patrick",
           "team": "Cadillac",
-          "rating": 22.5,
+          "rating": 23.0,
           "rank": 8
+        },
+        {
+          "driver": "Eddie",
+          "team": "Red Bull",
+          "rating": 11.9,
+          "rank": 9
         },
         {
           "driver": "Leo",
           "team": "Ferrari",
           "rating": 11.6,
-          "rank": 9
+          "rank": 10
         },
         {
           "driver": "Brently",
           "team": "Haas",
-          "rating": 11.6,
-          "rank": 10
-        },
-        {
-          "driver": "Eddie",
-          "team": "Red Bull",
           "rating": 11.6,
           "rank": 11
         },
         {
           "driver": "Matthew",
           "team": "Haas",
-          "rating": 8.8,
+          "rating": 9.3,
           "rank": 12
         },
         {
@@ -21206,19 +21206,19 @@
         },
         {
           "constructor": "Cadillac",
-          "rating": 24.1,
+          "rating": 24.8,
           "drivers": {
-            "Patrick": 22.5,
-            "Jelly": 25.7
+            "Patrick": 23.0,
+            "Jelly": 26.6
           },
           "rank": 2
         },
         {
           "constructor": "Red Bull",
-          "rating": 23.9,
+          "rating": 24.3,
           "drivers": {
-            "Joshua": 36.2,
-            "Eddie": 11.6
+            "Joshua": 36.7,
+            "Eddie": 11.9
           },
           "rank": 3
         },
@@ -21232,29 +21232,29 @@
           "rank": 4
         },
         {
+          "constructor": "Mercedes",
+          "rating": 17.8,
+          "drivers": {
+            "Jairo": 30.4,
+            "Randy": 5.2
+          },
+          "rank": 5
+        },
+        {
           "constructor": "Audi",
           "rating": 17.6,
           "drivers": {
             "Boz": 33.0,
             "Evelo": 2.3
           },
-          "rank": 5
-        },
-        {
-          "constructor": "Mercedes",
-          "rating": 17.2,
-          "drivers": {
-            "Jairo": 29.3,
-            "Randy": 5.2
-          },
           "rank": 6
         },
         {
           "constructor": "Haas",
-          "rating": 10.2,
+          "rating": 10.5,
           "drivers": {
             "Brently": 11.6,
-            "Matthew": 8.8
+            "Matthew": 9.3
           },
           "rank": 7
         },
@@ -21341,25 +21341,25 @@
         {
           "driver": "Joshua",
           "team": "Red Bull",
-          "rating": 36.2,
+          "rating": 36.7,
           "rank": 1
         },
         {
           "driver": "Jairo",
           "team": "Mercedes",
-          "rating": 29.3,
+          "rating": 30.4,
           "rank": 2
+        },
+        {
+          "driver": "Jelly",
+          "team": "Cadillac",
+          "rating": 26.6,
+          "rank": 3
         },
         {
           "driver": "Jaden",
           "team": "Ferrari",
           "rating": 26.6,
-          "rank": 3
-        },
-        {
-          "driver": "Jelly",
-          "team": "Cadillac",
-          "rating": 25.7,
           "rank": 4
         },
         {
@@ -21371,7 +21371,7 @@
         {
           "driver": "Patrick",
           "team": "Cadillac",
-          "rating": 22.5,
+          "rating": 23.0,
           "rank": 6
         },
         {
@@ -21381,27 +21381,27 @@
           "rank": 7
         },
         {
-          "driver": "Leo",
-          "team": "Ferrari",
-          "rating": 11.6,
+          "driver": "Eddie",
+          "team": "Red Bull",
+          "rating": 11.9,
           "rank": 8
         },
         {
-          "driver": "Brently",
-          "team": "Haas",
+          "driver": "Leo",
+          "team": "Ferrari",
           "rating": 11.6,
           "rank": 9
         },
         {
-          "driver": "Eddie",
-          "team": "Red Bull",
+          "driver": "Brently",
+          "team": "Haas",
           "rating": 11.6,
           "rank": 10
         },
         {
           "driver": "Matthew",
           "team": "Haas",
-          "rating": 8.8,
+          "rating": 9.3,
           "rank": 11
         },
         {
@@ -21438,19 +21438,19 @@
       "constructor_ratings": [
         {
           "constructor": "Cadillac",
-          "rating": 24.1,
+          "rating": 24.8,
           "drivers": {
-            "Patrick": 22.5,
-            "Jelly": 25.7
+            "Patrick": 23.0,
+            "Jelly": 26.6
           },
           "rank": 1
         },
         {
           "constructor": "Red Bull",
-          "rating": 23.9,
+          "rating": 24.3,
           "drivers": {
-            "Joshua": 36.2,
-            "Eddie": 11.6
+            "Joshua": 36.7,
+            "Eddie": 11.9
           },
           "rank": 2
         },
@@ -21474,19 +21474,19 @@
         },
         {
           "constructor": "Mercedes",
-          "rating": 17.2,
+          "rating": 17.8,
           "drivers": {
-            "Jairo": 29.3,
+            "Jairo": 30.4,
             "Randy": 5.2
           },
           "rank": 5
         },
         {
           "constructor": "Haas",
-          "rating": 10.2,
+          "rating": 10.5,
           "drivers": {
             "Brently": 11.6,
-            "Matthew": 8.8
+            "Matthew": 9.3
           },
           "rank": 6
         },
@@ -22076,19 +22076,19 @@
         {
           "driver": "Jairo",
           "team": "Mercedes",
-          "rating": 29.3,
+          "rating": 30.4,
           "rank": 3
+        },
+        {
+          "driver": "Jelly",
+          "team": "Cadillac",
+          "rating": 26.6,
+          "rank": 4
         },
         {
           "driver": "Jaden",
           "team": "Ferrari",
           "rating": 26.6,
-          "rank": 4
-        },
-        {
-          "driver": "Jelly",
-          "team": "Cadillac",
-          "rating": 25.7,
           "rank": 5
         },
         {
@@ -22124,7 +22124,7 @@
         {
           "driver": "Matthew",
           "team": "Haas",
-          "rating": 8.8,
+          "rating": 9.3,
           "rank": 11
         },
         {
@@ -22179,10 +22179,10 @@
         },
         {
           "constructor": "Cadillac",
-          "rating": 24.8,
+          "rating": 25.3,
           "drivers": {
             "Patrick": 24.0,
-            "Jelly": 25.7
+            "Jelly": 26.6
           },
           "rank": 3
         },
@@ -22197,19 +22197,19 @@
         },
         {
           "constructor": "Mercedes",
-          "rating": 17.2,
+          "rating": 17.8,
           "drivers": {
-            "Jairo": 29.3,
+            "Jairo": 30.4,
             "Randy": 5.2
           },
           "rank": 5
         },
         {
           "constructor": "Haas",
-          "rating": 9.4,
+          "rating": 9.6,
           "drivers": {
             "Brently": 9.9,
-            "Matthew": 8.8
+            "Matthew": 9.3
           },
           "rank": 6
         },
@@ -22351,14 +22351,14 @@
           "rank": 8
         },
         {
-          "driver": "Brently",
-          "team": "Haas",
-          "rating": 11.6,
+          "driver": "Eddie",
+          "team": "Red Bull",
+          "rating": 11.9,
           "rank": 9
         },
         {
-          "driver": "Eddie",
-          "team": "Red Bull",
+          "driver": "Brently",
+          "team": "Haas",
           "rating": 11.6,
           "rank": 10
         },
@@ -22429,10 +22429,10 @@
         },
         {
           "constructor": "Red Bull",
-          "rating": 23.9,
+          "rating": 24.0,
           "drivers": {
             "Joshua": 36.2,
-            "Eddie": 11.6
+            "Eddie": 11.9
           },
           "rank": 4
         },
@@ -22799,7 +22799,7 @@
         {
           "driver": "Jairo",
           "team": "Mercedes",
-          "rating": 29.3,
+          "rating": 30.4,
           "rank": 3
         },
         {
@@ -22809,15 +22809,15 @@
           "rank": 4
         },
         {
-          "driver": "Jaden",
-          "team": "Ferrari",
+          "driver": "Jelly",
+          "team": "Cadillac",
           "rating": 26.6,
           "rank": 5
         },
         {
-          "driver": "Jelly",
-          "team": "Cadillac",
-          "rating": 25.7,
+          "driver": "Jaden",
+          "team": "Ferrari",
+          "rating": 26.6,
           "rank": 6
         },
         {
@@ -22853,7 +22853,7 @@
         {
           "driver": "Matthew",
           "team": "Haas",
-          "rating": 8.8,
+          "rating": 9.3,
           "rank": 12
         },
         {
@@ -22893,10 +22893,10 @@
         },
         {
           "constructor": "Cadillac",
-          "rating": 27.1,
+          "rating": 27.6,
           "drivers": {
             "Patrick": 28.6,
-            "Jelly": 25.7
+            "Jelly": 26.6
           },
           "rank": 2
         },
@@ -22920,19 +22920,19 @@
         },
         {
           "constructor": "Mercedes",
-          "rating": 17.2,
+          "rating": 17.8,
           "drivers": {
-            "Jairo": 29.3,
+            "Jairo": 30.4,
             "Randy": 5.2
           },
           "rank": 5
         },
         {
           "constructor": "Haas",
-          "rating": 13.9,
+          "rating": 14.1,
           "drivers": {
             "Brently": 18.9,
-            "Matthew": 8.8
+            "Matthew": 9.3
           },
           "rank": 6
         },
@@ -23028,31 +23028,31 @@
         {
           "driver": "Nick",
           "team": "McLaren",
-          "rating": 39.3,
+          "rating": 40.0,
           "rank": 1
         },
         {
           "driver": "Joshua",
           "team": "Red Bull",
-          "rating": 36.2,
+          "rating": 36.7,
           "rank": 2
         },
         {
           "driver": "Jairo",
           "team": "Mercedes",
-          "rating": 29.3,
+          "rating": 30.4,
           "rank": 3
+        },
+        {
+          "driver": "Jelly",
+          "team": "Cadillac",
+          "rating": 26.6,
+          "rank": 4
         },
         {
           "driver": "Jaden",
           "team": "Ferrari",
           "rating": 26.6,
-          "rank": 4
-        },
-        {
-          "driver": "Jelly",
-          "team": "Cadillac",
-          "rating": 25.7,
           "rank": 5
         },
         {
@@ -23064,24 +23064,24 @@
         {
           "driver": "Patrick",
           "team": "Cadillac",
-          "rating": 22.5,
+          "rating": 23.0,
           "rank": 7
+        },
+        {
+          "driver": "Eddie",
+          "team": "Red Bull",
+          "rating": 11.9,
+          "rank": 8
         },
         {
           "driver": "Leo",
           "team": "Ferrari",
           "rating": 11.6,
-          "rank": 8
+          "rank": 9
         },
         {
           "driver": "Brently",
           "team": "Haas",
-          "rating": 11.6,
-          "rank": 9
-        },
-        {
-          "driver": "Eddie",
-          "team": "Red Bull",
           "rating": 11.6,
           "rank": 10
         },
@@ -23094,7 +23094,7 @@
         {
           "driver": "Matthew",
           "team": "Haas",
-          "rating": 8.8,
+          "rating": 9.3,
           "rank": 12
         },
         {
@@ -23125,28 +23125,28 @@
       "constructor_ratings": [
         {
           "constructor": "McLaren",
-          "rating": 31.5,
+          "rating": 31.8,
           "drivers": {
-            "Nick": 39.3,
+            "Nick": 40.0,
             "Del": 23.6
           },
           "rank": 1
         },
         {
           "constructor": "Cadillac",
-          "rating": 24.1,
+          "rating": 24.8,
           "drivers": {
-            "Patrick": 22.5,
-            "Jelly": 25.7
+            "Patrick": 23.0,
+            "Jelly": 26.6
           },
           "rank": 2
         },
         {
           "constructor": "Red Bull",
-          "rating": 23.9,
+          "rating": 24.3,
           "drivers": {
-            "Joshua": 36.2,
-            "Eddie": 11.6
+            "Joshua": 36.7,
+            "Eddie": 11.9
           },
           "rank": 3
         },
@@ -23161,19 +23161,19 @@
         },
         {
           "constructor": "Mercedes",
-          "rating": 17.2,
+          "rating": 17.8,
           "drivers": {
-            "Jairo": 29.3,
+            "Jairo": 30.4,
             "Randy": 5.2
           },
           "rank": 5
         },
         {
           "constructor": "Haas",
-          "rating": 10.2,
+          "rating": 10.5,
           "drivers": {
             "Brently": 11.6,
-            "Matthew": 8.8
+            "Matthew": 9.3
           },
           "rank": 6
         },
@@ -23269,37 +23269,37 @@
         {
           "driver": "Jairo",
           "team": "Mercedes",
-          "rating": 29.3,
+          "rating": 30.4,
           "rank": 1
+        },
+        {
+          "driver": "Jelly",
+          "team": "Cadillac",
+          "rating": 26.6,
+          "rank": 2
         },
         {
           "driver": "Jaden",
           "team": "Ferrari",
           "rating": 26.6,
-          "rank": 2
+          "rank": 3
         },
         {
-          "driver": "Jelly",
+          "driver": "Patrick",
           "team": "Cadillac",
-          "rating": 25.7,
-          "rank": 3
+          "rating": 23.0,
+          "rank": 4
         },
         {
           "driver": "Del",
           "team": "McLaren",
           "rating": 23.0,
-          "rank": 4
+          "rank": 5
         },
         {
           "driver": "Nick",
           "team": "McLaren",
           "rating": 22.7,
-          "rank": 5
-        },
-        {
-          "driver": "Patrick",
-          "team": "Cadillac",
-          "rating": 22.5,
           "rank": 6
         },
         {
@@ -23323,7 +23323,7 @@
         {
           "driver": "Matthew",
           "team": "Haas",
-          "rating": 8.8,
+          "rating": 9.3,
           "rank": 10
         },
         {
@@ -23366,10 +23366,10 @@
       "constructor_ratings": [
         {
           "constructor": "Cadillac",
-          "rating": 24.1,
+          "rating": 24.8,
           "drivers": {
-            "Patrick": 22.5,
-            "Jelly": 25.7
+            "Patrick": 23.0,
+            "Jelly": 26.6
           },
           "rank": 1
         },
@@ -23393,19 +23393,19 @@
         },
         {
           "constructor": "Mercedes",
-          "rating": 17.2,
+          "rating": 17.8,
           "drivers": {
-            "Jairo": 29.3,
+            "Jairo": 30.4,
             "Randy": 5.2
           },
           "rank": 4
         },
         {
           "constructor": "Haas",
-          "rating": 10.2,
+          "rating": 10.5,
           "drivers": {
             "Brently": 11.6,
-            "Matthew": 8.8
+            "Matthew": 9.3
           },
           "rank": 5
         },
@@ -23564,7 +23564,7 @@
         {
           "driver": "Eddie",
           "team": "Red Bull",
-          "rating": 11.6,
+          "rating": 11.9,
           "rank": 10
         },
         {
@@ -23643,10 +23643,10 @@
         },
         {
           "constructor": "Red Bull",
-          "rating": 19.4,
+          "rating": 19.5,
           "drivers": {
             "Joshua": 27.2,
-            "Eddie": 11.6
+            "Eddie": 11.9
           },
           "rank": 5
         },
@@ -24543,12 +24543,12 @@
     },
     "Eddie": {
       "driver": "Eddie",
-      "total_points": 207.5,
+      "total_points": 213.5,
       "points_by_season": [
         "S2: 56pts",
         "S3: 85pts",
         "S4: 50pts",
-        "S5: 16.5pts"
+        "S5: 22.5pts"
       ],
       "feature_wins": 0,
       "sprint_wins": 0,
@@ -24649,9 +24649,9 @@
           "avg_pos_change": 0.0
         },
         "COTA": {
-          "score": 20.4,
-          "total_points": 29.0,
-          "avg_points": 7.2,
+          "score": 23.4,
+          "total_points": 35.0,
+          "avg_points": 8.8,
           "avg_pos_change": 4.2
         },
         "Canada": {
@@ -25468,10 +25468,10 @@
     },
     "Jairo": {
       "driver": "Jairo",
-      "total_points": 394.0,
+      "total_points": 413.0,
       "points_by_season": [
         "S4: 241pts",
-        "S5: 153pts"
+        "S5: 172pts"
       ],
       "feature_wins": 9,
       "sprint_wins": 0,
@@ -25614,9 +25614,9 @@
           "avg_pos_change": 5.0
         },
         "COTA": {
-          "score": 6.8,
-          "total_points": 0.0,
-          "avg_points": 0.0,
+          "score": 44.8,
+          "total_points": 19.0,
+          "avg_points": 19.0,
           "avg_pos_change": 2.0
         },
         "Imola": {
@@ -25689,10 +25689,10 @@
     },
     "Jelly": {
       "driver": "Jelly",
-      "total_points": 343.0,
+      "total_points": 358.0,
       "points_by_season": [
         "S4: 141pts",
-        "S5: 202pts"
+        "S5: 217pts"
       ],
       "feature_wins": 4,
       "sprint_wins": 0,
@@ -25826,9 +25826,9 @@
           "avg_pos_change": 1.7
         },
         "COTA": {
-          "score": 9.0,
-          "total_points": 0.0,
-          "avg_points": 0.0,
+          "score": 39.0,
+          "total_points": 15.0,
+          "avg_points": 15.0,
           "avg_pos_change": -1.0
         },
         "Imola": {
@@ -26043,12 +26043,12 @@
     },
     "Joshua": {
       "driver": "Joshua",
-      "total_points": 824.0,
+      "total_points": 836.0,
       "points_by_season": [
         "S2: 170pts",
         "S3: 227pts",
         "S4: 256pts",
-        "S5: 171pts"
+        "S5: 183pts"
       ],
       "feature_wins": 8,
       "sprint_wins": 0,
@@ -26250,9 +26250,9 @@
           "avg_pos_change": 4.7
         },
         "COTA": {
-          "score": 32.1,
-          "total_points": 52.0,
-          "avg_points": 13.0,
+          "score": 38.1,
+          "total_points": 64.0,
+          "avg_points": 16.0,
           "avg_pos_change": 2.8
         },
         "Canada": {
@@ -26692,10 +26692,10 @@
     },
     "Matthew": {
       "driver": "Matthew",
-      "total_points": 119.5,
+      "total_points": 127.5,
       "points_by_season": [
         "S4: 60.5pts",
-        "S5: 59pts"
+        "S5: 67pts"
       ],
       "feature_wins": 0,
       "sprint_wins": 0,
@@ -26789,9 +26789,9 @@
           "avg_pos_change": -4.7
         },
         "COTA": {
-          "score": 3.3,
-          "total_points": 0.0,
-          "avg_points": 0.0,
+          "score": 19.3,
+          "total_points": 8.0,
+          "avg_points": 8.0,
           "avg_pos_change": 0.0
         },
         "Imola": {
@@ -26864,13 +26864,13 @@
     },
     "Nick": {
       "driver": "Nick",
-      "total_points": 1280.0,
+      "total_points": 1306.0,
       "points_by_season": [
         "S1: 434pts",
         "S2: 248pts",
         "S3: 262pts",
         "S4: 178pts",
-        "S5: 158pts"
+        "S5: 184pts"
       ],
       "feature_wins": 25,
       "sprint_wins": 0,
@@ -27035,7 +27035,7 @@
         "S2: P1 at Abu Dhabi (31pts)",
         "S3: P1 at Baku (26pts)",
         "S4: P1 at Miami (26pts)",
-        "S5: P1 at Silverstone (25pts)"
+        "S5: P1 at COTA (26pts)"
       ],
       "poles_count": 19,
       "poles_list": [
@@ -27115,9 +27115,9 @@
           "avg_pos_change": 2.2
         },
         "COTA": {
-          "score": 30.3,
-          "total_points": 59.0,
-          "avg_points": 11.8,
+          "score": 40.7,
+          "total_points": 85.0,
+          "avg_points": 17.0,
           "avg_pos_change": 4.0
         },
         "Canada": {
@@ -27220,11 +27220,11 @@
     },
     "Patrick": {
       "driver": "Patrick",
-      "total_points": 436.5,
+      "total_points": 448.5,
       "points_by_season": [
         "S3: 117.5pts",
         "S4: 215pts",
-        "S5: 104pts"
+        "S5: 116pts"
       ],
       "feature_wins": 3,
       "sprint_wins": 0,
@@ -27345,9 +27345,9 @@
           "avg_pos_change": 2.0
         },
         "COTA": {
-          "score": 15.4,
-          "total_points": 15.0,
-          "avg_points": 5.0,
+          "score": 23.4,
+          "total_points": 27.0,
+          "avg_points": 9.0,
           "avg_pos_change": 3.3
         },
         "Canada": {
@@ -28741,7 +28741,7 @@
     },
     "Cadillac": {
       "constructor": "Cadillac",
-      "total_points": 306.0,
+      "total_points": 333.0,
       "feature_wins": 4,
       "sprint_wins": 0,
       "feature_podiums": 9,
@@ -28801,9 +28801,9 @@
           "avg_place": 5.0
         },
         "COTA": {
-          "score": 5.203,
-          "total_points": 0.0,
-          "avg_points": 0.0,
+          "score": 59.203,
+          "total_points": 27.0,
+          "avg_points": 27.0,
           "avg_pos_change": -0.5,
           "avg_qual": 3.5,
           "avg_place": 4.0
@@ -29079,7 +29079,7 @@
     },
     "Haas": {
       "constructor": "Haas",
-      "total_points": 81.5,
+      "total_points": 89.5,
       "feature_wins": 0,
       "sprint_wins": 0,
       "feature_podiums": 1,
@@ -29134,9 +29134,9 @@
           "avg_place": 9.5
         },
         "COTA": {
-          "score": 3.3,
-          "total_points": 0.0,
-          "avg_points": 0.0,
+          "score": 19.3,
+          "total_points": 8.0,
+          "avg_points": 8.0,
           "avg_pos_change": 0.0,
           "avg_qual": 6.0,
           "avg_place": 6.0
@@ -29193,7 +29193,7 @@
     },
     "McLaren": {
       "constructor": "McLaren",
-      "total_points": 1497.5,
+      "total_points": 1523.5,
       "feature_wins": 25,
       "sprint_wins": 0,
       "feature_podiums": 48,
@@ -29296,9 +29296,9 @@
           "avg_place": 3.5
         },
         "COTA": {
-          "score": 38.953,
-          "total_points": 83.0,
-          "avg_points": 16.6,
+          "score": 49.353,
+          "total_points": 109.0,
+          "avg_points": 21.8,
           "avg_pos_change": 3.5,
           "avg_qual": 7.7,
           "avg_place": 4.2
@@ -29435,7 +29435,7 @@
     },
     "Mercedes": {
       "constructor": "Mercedes",
-      "total_points": 1363.0,
+      "total_points": 1382.0,
       "feature_wins": 19,
       "sprint_wins": 0,
       "feature_podiums": 45,
@@ -29532,9 +29532,9 @@
           "avg_place": 5.62
         },
         "COTA": {
-          "score": 29.994,
-          "total_points": 38.0,
-          "avg_points": 12.67,
+          "score": 42.661,
+          "total_points": 57.0,
+          "avg_points": 19.0,
           "avg_pos_change": 1.17,
           "avg_qual": 5.5,
           "avg_place": 4.33
@@ -29671,7 +29671,7 @@
     },
     "Red Bull": {
       "constructor": "Red Bull",
-      "total_points": 641.0,
+      "total_points": 659.0,
       "feature_wins": 1,
       "sprint_wins": 0,
       "feature_podiums": 11,
@@ -29748,9 +29748,9 @@
           "avg_place": 7.5
         },
         "COTA": {
-          "score": 15.766,
-          "total_points": 34.5,
-          "avg_points": 6.9,
+          "score": 22.966,
+          "total_points": 52.5,
+          "avg_points": 10.5,
           "avg_pos_change": -0.4,
           "avg_qual": 8.5,
           "avg_place": 8.9
