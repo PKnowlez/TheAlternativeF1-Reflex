@@ -1,3 +1,4 @@
+from .Season5.Race_Week.cota_race_week.pk import article as Cota_Race_Week_Pk_Article
 from .Season5.Bye_Week.christmas_bye import article as Christmas_Bye_Article
 from .Season5.Race_Recap.bahrain_recap import article as Bahrain_Recap_Article
 from .Season5.Race_Week.bahrain_race_week import article as Bahrain_Race_Week_Article
@@ -46,6 +47,7 @@ from .Season5.Grid_Announcements.Haas import article as Haas_Article
 from .app_intro import article as App_Intro_Article
 
 articles = [
+    Cota_Race_Week_Pk_Article,
     Christmas_Bye_Article,
     Bahrain_Recap_Article,
     Bahrain_Race_Week_Article,
