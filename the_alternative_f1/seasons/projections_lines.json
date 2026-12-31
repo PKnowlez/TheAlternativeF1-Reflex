@@ -197,22 +197,22 @@
       "next_race": "COTA",
       "next_main_race": "COTA",
       "expected_winner": "McLaren",
-      "expected_winner_prob": 47.2,
-      "expected_highest_score_team": "Cadillac",
-      "expected_highest_score_pts": 35,
+      "expected_winner_prob": 45.1,
+      "expected_highest_score_team": "McLaren",
+      "expected_highest_score_pts": 43,
       "expected_podium": [
         "McLaren",
         "Cadillac",
-        "Ferrari"
+        "Red Bull"
       ],
       "expected_points_lines": {
         "Audi": 1.5,
-        "Cadillac": 34.5,
-        "Ferrari": 15.5,
+        "Cadillac": 24.5,
+        "Ferrari": 11.5,
         "Haas": 1.5,
-        "McLaren": 32.5,
-        "Mercedes": 7.5,
-        "Red Bull": 10.5,
+        "McLaren": 42.5,
+        "Mercedes": 4.5,
+        "Red Bull": 17.5,
         "Williams": 1.5
       }
     }
